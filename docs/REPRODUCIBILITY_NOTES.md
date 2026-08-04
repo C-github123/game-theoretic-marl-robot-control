@@ -36,6 +36,16 @@ must not be treated as corrected aggregates.
 ## Evaluation semantics
 
 - All 18 evaluations use three different training seeds and a fixed environment seed of 1.
+- The retained historical robustness launchers did not pass reward-allocation flags. With the
+  retained source this selects `adv_q_scale=0.001`, `kappa=0.10`, `q_clip=0.03`, warmup 100 and
+  ramp end 500 for both labels instead of disabling `q_t` for Cooperative and using the paper-final
+  settings for Ours. The exact source snapshot used for those evaluations was not preserved.
+  Therefore the retained `role_gap_std` values, including their reported improvement, are
+  **UNCERTAIN** with respect to the paper-final allocation parameters.
+- `scripts/eval_paper_3seed.sh` deliberately fixes that historical omission for new evaluations:
+  it disables `q_t` for Cooperative and passes `0.0015/0.20/0.03/80/140` for Ours. Checkpoint
+  policy actions and action-derived tracking, survival, pitch, slip, settling and recovery metrics
+  do not depend on reward recomputation; reward-derived role-gap diagnostics do.
 - `pitch_rms` is `sqrt(mean(projected_gravity_x ** 2))`, not a direct Euler-angle RMS.
 - `role_gap_std` is a population standard deviation over 1500 per-step cross-environment means.
 - `recovery_time` averages successful recoveries only; failures do not enter as timeout values.
@@ -51,4 +61,3 @@ must not be treated as corrected aggregates.
   action mask.
 - A historical document claimed non-role joint-state masking, but the retained local observation
   implementation exposes the full joint state plus a role mask.
-

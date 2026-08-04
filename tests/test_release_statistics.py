@@ -30,7 +30,22 @@ def test_canonical_robustness_statistics():
     assert math.isclose(MODULE.sample_std(command_lengths), 96.41763900402827)
 
 
+def test_evaluation_launcher_pins_reward_allocation():
+    launcher = (ROOT / "scripts" / "eval_paper_3seed.sh").read_text()
+    for option in (
+        "--adv-q-scale=0.0",
+        "--disable-zero-sum-reward",
+        "--adv-q-scale=0.0015",
+        "--q-kappa=0.20",
+        "--q-clip=0.03",
+        "--zero-sum-warmup-iter=80",
+        "--zero-sum-ramp-end-iter=140",
+        '"${reward_args[@]}"',
+    ):
+        assert option in launcher
+
+
 if __name__ == "__main__":
     test_canonical_robustness_statistics()
+    test_evaluation_launcher_pins_reward_allocation()
     print("PASS  canonical robustness statistics")
-

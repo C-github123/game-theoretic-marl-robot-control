@@ -45,6 +45,21 @@ labels=(baseline_s1 zero_sum_q0015_s1 baseline_s2 zero_sum_q0015_s2 baseline_s3 
 scenarios=(low_friction push command_change)
 
 for label in "${labels[@]}"; do
+  if [[ "${label}" == baseline_* ]]; then
+    reward_args=(
+      --adv-q-scale=0.0
+      --disable-zero-sum-reward
+    )
+  else
+    reward_args=(
+      --adv-q-scale=0.0015
+      --q-kappa=0.20
+      --q-clip=0.03
+      --zero-sum-warmup-iter=80
+      --zero-sum-ramp-end-iter=140
+    )
+  fi
+
   for scenario in "${scenarios[@]}"; do
     echo "Evaluating ${label} / ${scenario}"
     "${PYTHON_BIN}" legged_gym/scripts/eval_mappo_robustness.py \
@@ -61,9 +76,9 @@ for label in "${labels[@]}"; do
       --eval-steps=1500 \
       --eval-out="${OUT_CSV}" \
       --eval-run-label="${label}" \
+      "${reward_args[@]}" \
       2>&1 | tee "${LOG_DIR}/${label}_${scenario}.log"
   done
 done
 
 echo "Results written to ${OUT_CSV}"
-

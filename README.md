@@ -92,14 +92,17 @@ bash scripts/eval_paper_3seed.sh
 
 The evaluator uses 512 environments for 1500 policy steps (about 30 seconds), a fixed paired
 environment seed of 1, low friction 0.35/0.30, alternating pushes every two seconds, and command
-resampling every second.
+resampling every second. The release launcher explicitly disables `q_t` for Cooperative and pins
+the paper-final `0.0015/0.20/0.03/80/140` allocation parameters for Ours.
 
 ## Results and reproducibility status
 
 The canonical robustness source is
 [`paper_results/robustness/robustness_eval.csv`](paper_results/robustness/robustness_eval.csv):
-18 rows covering three scenarios, two methods and three training seeds. The released evaluator
-logs were checked against this CSV field by field before packaging.
+18 rows covering three scenarios, two methods and three training seeds. The retained historical
+evaluator logs were checked against this CSV field by field before packaging. Those historical
+launchers omitted the allocation CLI flags, however, so a paper-final rerun should not be expected
+to reproduce the retained reward-derived `role_gap_std` exactly.
 
 Known provenance limitations are documented in
 [`docs/REPRODUCIBILITY_NOTES.md`](docs/REPRODUCIBILITY_NOTES.md). Important points:
@@ -109,6 +112,7 @@ Known provenance limitations are documented in
 - the stored nominal `97.9% ± 0.3%` reward ratio used a mismatched seed-2 denominator;
 - command-change episode length has raw sample standard deviation 96.4, not the reported 45.1;
 - all robustness evaluations used three training seeds but a fixed evaluation seed of 1.
+- the paper-final parameter provenance of the retained `role_gap_std` values is uncertain.
 
 Accordingly, the method implementation and robustness raw data are preserved, while unresolved
 nominal aggregates are clearly marked as provenance rather than canonical truth.
@@ -120,4 +124,3 @@ Additional upstream notices are retained in [`THIRD_PARTY_NOTICES.md`](THIRD_PAR
 and `licenses/`. The Go2 asset-specific license files referenced by the historical upstream tree
 were not present in the available snapshot. Keep this repository private until those asset and
 dependency redistribution terms have been confirmed.
-
