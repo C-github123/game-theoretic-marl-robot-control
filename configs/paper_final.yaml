@@ -1,0 +1,78 @@
+paper:
+  title: Game-theoretic Reward Allocation for Multi-agent Reinforcement Learning in Robotic Control
+  source_candidate: new/mappo_zero
+  source_provenance: likely
+
+training:
+  task: go2_mappo
+  seeds: [1, 2, 3]
+  max_iterations: 3000
+  num_steps_per_env: 24
+  checkpoint: 3000
+
+architecture:
+  actor_observations: 54
+  critic_observations: 54
+  actions_per_actor: 12
+  actors: [swing, stance]
+  critics: [swing, stance]
+  hidden_dims: [512, 256, 128]
+  critic_target: role
+
+reward_allocation:
+  cooperative_role_scale: 1.0
+  q_scale: 0.0015
+  kappa: 0.20
+  q_clip: 0.03
+  warmup_iteration: 80
+  ramp_end_iteration: 140
+  alpha1: 0.3
+  velocity_clip: 1.0
+  ema_normalization: true
+  ema_decay: 0.999
+  one_sided_zero_sum: false
+  q_raw: S1_bar - kappa * S2_bar
+  q_t: clip(q_scale * alpha_k * q_raw, -q_clip, q_clip)
+  stance_reward: shared_reward + cooperative_reward + q_t
+  swing_reward: shared_reward + cooperative_reward - q_t
+
+environment:
+  gait_period_seconds: 0.5
+  stance_phase_threshold: 0.55
+  swing_height_target_m: 0.08
+  base_height_target_m: 0.32
+  action_smoothing_phase_window: 0.04
+
+ppo:
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_parameter: 0.2
+  entropy_coefficient: 0.01
+  value_loss_coefficient: 1.0
+  clipped_value_loss: true
+  learning_rate: 0.001
+  learning_epochs: 5
+  mini_batches: 4
+
+evaluation:
+  training_seeds: [1, 2, 3]
+  environment_seed: 1
+  parallel_environments: 512
+  policy_steps: 1500
+  policy_dt_seconds: 0.02
+  duration_seconds: 30
+  scenarios:
+    low_friction:
+      static_friction: 0.35
+      dynamic_friction: 0.30
+    push:
+      interval_seconds: 2.0
+      vx_m_per_s: 1.2
+      vy_m_per_s: -0.6
+      alternate_sign: true
+    command_change:
+      resampling_seconds: 1.0
+      lin_vel_x: [0.20, 0.75]
+      lin_vel_y: [-0.15, 0.15]
+      ang_vel_yaw: [-0.4, 0.4]
+

@@ -1,0 +1,9 @@
+# Install a CUDA-compatible PyTorch build separately.
+# NVIDIA Isaac Gym Preview 4 is also required and is not distributed here.
+numpy>=1.21,<2
+scipy>=1.8,<2
+matplotlib>=3.5,<4
+pillow>=9,<12
+tensorboard>=2.10,<3
+PyYAML>=6,<7
+

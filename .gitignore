@@ -1,0 +1,46 @@
+# Training and evaluation outputs
+logs/
+videos/
+checkpoints/
+artifacts/
+experiments/
+paper_results/reproduced/
+
+# Large model and TensorBoard files
+*.pt
+*.pth
+*.ckpt
+events.out.tfevents.*
+
+# Compiled and local caches
+.torch_extensions/
+*.so
+*.o
+*.a
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local environments and tools
+.venv/
+venv/
+.env
+.env.*
+.agents/
+.claude/
+.codex/
+.idea/
+.vscode/
+
+# Plot/cache/temp output
+.cache/
+tmp/
+*.tmp
+.DS_Store
