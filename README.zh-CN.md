@@ -1,23 +1,157 @@
-# 论文代码说明（中文）
+# Unitree Go2 博弈式多智能体强化学习
 
-本仓库从实验目录 `new/mappo_zero` 中提取论文主线代码，保留双角色 actor、双角色
-centralized critic、CTDE/MAPPO、EMA 标准化零和奖励、最终 robustness evaluator 和三 seed
-结果。15 GB 训练日志、4.3 GB 视频、中间权重及缓存均未进入 Git 历史。
+[English](README.md)
 
-最终参数见 [`configs/paper_final.yaml`](configs/paper_final.yaml)，训练与评估入口分别是：
+本仓库提供 Unitree Go2 双角色 MAPPO 的训练、播放、评估和指标检查代码，仿真平台为
+NVIDIA Isaac Gym。
+
+## 视频展示
+
+点击预览图播放 MP4。
+
+| 正常行走 | 低摩擦行走 |
+|---|---|
+| [![正常行走](media/demos/normal_walk.jpg)](media/demos/normal_walk.mp4) | [![低摩擦行走](media/demos/low_friction.jpg)](media/demos/low_friction.mp4) |
+| 推力扰动 | 速度指令切换 |
+| [![推力扰动](media/demos/push_disturbance.jpg)](media/demos/push_disturbance.mp4) | [![速度指令切换](media/demos/command_change.jpg)](media/demos/command_change.mp4) |
+
+## 1. 环境要求
+
+- Linux
+- Python 3.8–3.10
+- NVIDIA GPU 和与 CUDA 匹配的 PyTorch
+- 单独安装 NVIDIA Isaac Gym Preview 4
+
+本仓库不包含 Isaac Gym。运行仿真前，请把 Isaac Gym 安装到同一个 Python 环境中。
+
+## 2. 安装项目
 
 ```bash
+git clone https://github.com/C-github123/game-theoretic-marl-robot-control.git
+cd game-theoretic-marl-robot-control
+
+python -m pip install -r requirements.txt
+python -m pip install -e . --no-deps
+```
+
+Go2 的 URDF 和 mesh 应位于：
+
+```text
+resources/robots/go2/
+```
+
+请在仓库根目录运行命令，确保模型资源和日志路径能够正确解析。
+
+## 3. 运行离线检查
+
+以下检查不启动 Isaac Gym，用于验证奖励路由和 MAPPO 更新：
+
+```bash
+python tests/test_mappo_integration_offline.py
+python tests/test_rmarl_rewards_offline.py
+```
+
+## 4. 短训练测试
+
+```bash
+python legged_gym/scripts/train_mappo.py \
+  --task=go2_mappo \
+  --headless \
+  --max_iterations=5 \
+  --experiment_name=demo_go2_mappo \
+  --run_name=smoke \
+  --seed=1 \
+  --adv-q-scale=0.0015 \
+  --q-kappa=0.20 \
+  --q-clip=0.03 \
+  --zero-sum-warmup-iter=80 \
+  --zero-sum-ramp-end-iter=140
+```
+
+训练输出写入 `logs/`，该目录默认不会进入 Git。
+
+## 5. 启动三 seed 训练
+
+启动器会依次训练 Cooperative 和 game-theoretic 两种配置：
+
+```bash
+CUDA_VISIBLE_DEVICES=0 bash scripts/train_paper_3seed.sh
+```
+
+可按需要覆盖 Python、GPU、实验名和输出目录：
+
+```bash
+PYTHON_BIN=/path/to/python \
+CUDA_VISIBLE_DEVICES=1 \
+EXP_NAME=my_go2_runs \
+OUT_DIR="$PWD/experiments/my_go2_runs" \
 bash scripts/train_paper_3seed.sh
+```
+
+## 6. 播放 checkpoint
+
+将 checkpoint 放在 `logs/<experiment>/<run>/` 目录，然后启动 Isaac Gym viewer：
+
+```bash
+python legged_gym/scripts/play_mappo.py \
+  --task=go2_mappo \
+  --experiment_name=rough_go2_mappo_main3seed_fixed \
+  --load_run=May23_22-05-04_zero_sum_q0015_s3_3000 \
+  --checkpoint=3000
+```
+
+播放脚本还会将 swing 和 stance policy 导出到所选实验的 `exported/policies/` 目录。
+
+## 7. 运行评估
+
+完整评估启动器使用 [`docs/CHECKPOINTS.md`](docs/CHECKPOINTS.md) 中的 checkpoint 目录结构。
+把 checkpoint 放到对应路径后运行：
+
+```bash
+OUT_DIR="$PWD/experiments/evaluation" \
+CUDA_VISIBLE_DEVICES=0 \
 bash scripts/eval_paper_3seed.sh
 ```
 
-论文 checkpoint 和六份 scalar history 放在 GitHub Release 附件中。原始 robustness 数据位于
-`paper_results/robustness/robustness_eval.csv`。
+也可以单独运行某个场景：
 
-当前仍有三个必须公开说明的问题：论文 T90 无法由保留数据复现；nominal reward ratio 的
-seed-2 baseline 配对有误；command-change episode length 的原始 sample std 是 96.4，而非
-论文中的 45.1。完整说明见 [`docs/REPRODUCIBILITY_NOTES.md`](docs/REPRODUCIBILITY_NOTES.md)。
+```bash
+python legged_gym/scripts/eval_mappo_robustness.py \
+  --task=go2_mappo \
+  --headless \
+  --experiment_name=rough_go2_mappo_main3seed_fixed \
+  --load_run=May23_22-05-04_zero_sum_q0015_s3_3000 \
+  --checkpoint=3000 \
+  --eval-scenario=push \
+  --eval-out="$PWD/experiments/evaluation/single_run.csv" \
+  --eval-run-label=demo
+```
 
-当前还缺失上游所引用的 Go2 assets/dependencies 专用许可证文件，因此在确认资源许可前，
-建议保持 GitHub 仓库为 private。
+可用场景为 `low_friction`、`push` 和 `command_change`。
 
+## 8. 检查自己的指标文件
+
+指标工具接收用户提供的 tuning summary、评估 CSV 和成对 scalar history，不依赖仓库内置实验结果。
+
+```bash
+python scripts/audit_metric_calculations.py --help
+python scripts/audit_metric_calculations.py tuning-t90 --help
+python scripts/audit_metric_calculations.py group-stats --help
+python scripts/audit_metric_calculations.py nominal --help
+```
+
+## 目录结构
+
+```text
+legged_gym/          Go2 环境和训练、播放、评估入口
+rsl_rl_marl/         双角色 MAPPO 实现
+resources/           机器人 URDF 和 mesh
+scripts/             训练、评估和指标工具
+tests/               离线检查
+media/demos/         README 轻量演示视频
+```
+
+## 许可证
+
+仓库遵循上游 Unitree 项目的 BSD 3-Clause 许可证。重新分发第三方资源或依赖前，请查看
+[`LICENSE`](LICENSE)、[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) 和 `licenses/`。

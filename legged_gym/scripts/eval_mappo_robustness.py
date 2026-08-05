@@ -98,7 +98,8 @@ def evaluate(args):
     role_gap_values = []
     done_rates = []
     fall_rates = []
-    episode_lengths = []
+    episode_length_sum = 0.0
+    episode_count = 0.0
     recovery_times = []
     push_count = 0
     active_recovery = torch.zeros(env.num_envs, dtype=torch.bool, device=env.device)
@@ -187,8 +188,11 @@ def evaluate(args):
 
         if isinstance(infos, dict) and isinstance(infos.get("episode"), dict):
             ep = infos["episode"]
-            if _scalar(ep.get("num_episodes"), 0.0) > 0:
-                episode_lengths.append(_scalar(ep.get("mean_episode_length"), 0.0))
+            num_episodes = _scalar(ep.get("num_episodes"), 0.0)
+            if num_episodes > 0:
+                mean_episode_length = _scalar(ep.get("mean_episode_length"), 0.0)
+                episode_length_sum += num_episodes * mean_episode_length
+                episode_count += num_episodes
 
         if scenario == "push":
             recovery_steps[active_recovery] += 1
@@ -231,7 +235,7 @@ def evaluate(args):
         "done_rate": mean_stack(done_rates),
         "fall_rate": mean_stack(fall_rates),
         "pitch_rms": float(torch.sqrt(torch.stack(pitch_values).mean()).item()) if pitch_values else 0.0,
-        "episode_length": sum(episode_lengths) / len(episode_lengths) if episode_lengths else 0.0,
+        "episode_length": episode_length_sum / episode_count if episode_count > 0 else 0.0,
         "role_gap_std": float(torch.std(role_gap_tensor, unbiased=False).item()),
         "recovery_time": sum(recovery_times) / len(recovery_times) if recovery_times else 0.0,
         "push_count": push_count,

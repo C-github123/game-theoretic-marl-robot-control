@@ -797,7 +797,10 @@ class MAPPOOnPolicyRunner:
             except ValueError:
                 continue
             name = row.get("run", "").lower()
-            is_baseline = abs(adv_q) < 1e-12 or "baseline" in name or "q0" in name
+            # Method names such as ``zero_sum_q0015`` also contain ``q0``.
+            # Treating that substring as a baseline marker pairs later runs
+            # with the wrong denominator and convergence target.
+            is_baseline = abs(adv_q) < 1e-12 or "baseline" in name
             if is_baseline and math.isfinite(reward):
                 candidates.append(reward)
         if candidates:
