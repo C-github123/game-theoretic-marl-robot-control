@@ -7,13 +7,13 @@ NVIDIA Isaac Gym。
 
 ## 视频展示
 
-点击预览图播放 MP4。
+GIF 预览会自动播放。点击预览可打开完整 MP4 视频。
 
 | 正常行走 | 低摩擦行走 |
 |---|---|
-| [![正常行走](media/demos/normal_walk.jpg)](media/demos/normal_walk.mp4) | [![低摩擦行走](media/demos/low_friction.jpg)](media/demos/low_friction.mp4) |
+| [![正常行走](media/demos/normal_walk.gif)](https://raw.githubusercontent.com/C-github123/game-theoretic-marl-robot-control/main/media/demos/normal_walk.mp4) | [![低摩擦行走](media/demos/low_friction.gif)](https://raw.githubusercontent.com/C-github123/game-theoretic-marl-robot-control/main/media/demos/low_friction.mp4) |
 | 推力扰动 | 速度指令切换 |
-| [![推力扰动](media/demos/push_disturbance.jpg)](media/demos/push_disturbance.mp4) | [![速度指令切换](media/demos/command_change.jpg)](media/demos/command_change.mp4) |
+| [![推力扰动](media/demos/push_disturbance.gif)](https://raw.githubusercontent.com/C-github123/game-theoretic-marl-robot-control/main/media/demos/push_disturbance.mp4) | [![速度指令切换](media/demos/command_change.gif)](https://raw.githubusercontent.com/C-github123/game-theoretic-marl-robot-control/main/media/demos/command_change.mp4) |
 
 ## 1. 环境要求
 

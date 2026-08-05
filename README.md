@@ -7,13 +7,13 @@ role-specific MAPPO control of a Unitree Go2 in NVIDIA Isaac Gym.
 
 ## Video demos
 
-Click a preview to play the MP4.
+The GIF previews play automatically. Click a preview to open the full MP4.
 
 | Normal locomotion | Low-friction locomotion |
 |---|---|
-| [![Normal locomotion](media/demos/normal_walk.jpg)](media/demos/normal_walk.mp4) | [![Low-friction locomotion](media/demos/low_friction.jpg)](media/demos/low_friction.mp4) |
+| [![Normal locomotion](media/demos/normal_walk.gif)](https://raw.githubusercontent.com/C-github123/game-theoretic-marl-robot-control/main/media/demos/normal_walk.mp4) | [![Low-friction locomotion](media/demos/low_friction.gif)](https://raw.githubusercontent.com/C-github123/game-theoretic-marl-robot-control/main/media/demos/low_friction.mp4) |
 | Push disturbance | Command changes |
-| [![Push disturbance](media/demos/push_disturbance.jpg)](media/demos/push_disturbance.mp4) | [![Command changes](media/demos/command_change.jpg)](media/demos/command_change.mp4) |
+| [![Push disturbance](media/demos/push_disturbance.gif)](https://raw.githubusercontent.com/C-github123/game-theoretic-marl-robot-control/main/media/demos/push_disturbance.mp4) | [![Command changes](media/demos/command_change.gif)](https://raw.githubusercontent.com/C-github123/game-theoretic-marl-robot-control/main/media/demos/command_change.mp4) |
 
 ## 1. Requirements
 
