@@ -1,4 +1,5 @@
 import importlib.util
+import csv
 import math
 from pathlib import Path
 
@@ -11,23 +12,33 @@ assert SPEC.loader is not None
 SPEC.loader.exec_module(MODULE)
 
 
-def test_canonical_robustness_statistics():
-    raw = ROOT / "paper_results" / "robustness" / "robustness_eval.csv"
+def test_robustness_statistics_from_synthetic_rows(tmp_path):
+    raw = tmp_path / "robustness_eval.csv"
+    rows = []
+    for scenario in ("low_friction", "push", "command_change"):
+        for method in ("baseline", "zero_sum_q0015"):
+            for seed, value in enumerate((3.0, 4.0, 5.0), start=1):
+                rows.append(
+                    {
+                        "scenario": scenario,
+                        "method": method,
+                        "seed": f"s{seed}",
+                        "tracking_error": value - (1.0 if method == "zero_sum_q0015" else 0.0),
+                        "episode_length": value,
+                    }
+                )
+    with raw.open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=rows[0].keys())
+        writer.writeheader()
+        writer.writerows(rows)
+
     rows = MODULE.read_rows(raw)
     grouped = MODULE.grouped_values(rows)
-    summary = {
-        (row["scenario"], row["metric"]): row
-        for row in MODULE.build_final_summary(rows, grouped)
-    }
-
-    push_tracking = summary[("push", "tracking_error")]
-    assert math.isclose(push_tracking["baseline_mean"], 0.23783083756764725)
-    assert math.isclose(push_tracking["zero_sum_mean"], 0.2197433511416117)
-    assert math.isclose(push_tracking["improvement_mean"], 6.429241674724189)
-
     command_lengths = grouped[("command_change", "baseline", "episode_length")]
-    assert math.isclose(MODULE.mean(command_lengths), 612.8333333333334)
-    assert math.isclose(MODULE.sample_std(command_lengths), 96.41763900402827)
+    push_tracking = grouped[("push", "zero_sum_q0015", "tracking_error")]
+    assert math.isclose(MODULE.mean(command_lengths), 4.0)
+    assert math.isclose(MODULE.sample_std(command_lengths), 1.0)
+    assert math.isclose(MODULE.mean(push_tracking), 3.0)
 
 
 def test_evaluation_launcher_pins_reward_allocation():
@@ -46,6 +57,5 @@ def test_evaluation_launcher_pins_reward_allocation():
 
 
 if __name__ == "__main__":
-    test_canonical_robustness_statistics()
     test_evaluation_launcher_pins_reward_allocation()
-    print("PASS  canonical robustness statistics")
+    print("PASS  release statistics")

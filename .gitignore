@@ -4,7 +4,7 @@ videos/
 checkpoints/
 artifacts/
 experiments/
-paper_results/reproduced/
+outputs/
 
 # Large model and TensorBoard files
 *.pt

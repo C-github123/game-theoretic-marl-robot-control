@@ -30,8 +30,8 @@ The original runs named seed 2 and seed 3 actually logged `Setting seed: 1`; the
 3. Command-change baseline episode lengths are 668.3333, 501.5 and 668.6667. Their mean is 612.8
    and sample standard deviation is 96.4; no retained source produces the paper's `±45.1`.
 
-The two nominal CSV files under `paper_results/nominal` are retained as sanitized provenance and
-must not be treated as corrected aggregates.
+Precomputed result artifacts are not included in the release repository. Generate fresh outputs
+with the supplied evaluation and summary scripts when validating a checkout.
 
 ## Evaluation semantics
 

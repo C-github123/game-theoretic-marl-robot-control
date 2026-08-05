@@ -22,7 +22,7 @@ import matplotlib.pyplot as plt
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_EXP_DIR = PROJECT_ROOT / "paper_results" / "robustness"
+DEFAULT_EXP_DIR = PROJECT_ROOT / "outputs" / "robustness"
 DEFAULT_SUMMARY_CSV = DEFAULT_EXP_DIR / "robustness_final_main_summary.csv"
 DEFAULT_ABSOLUTE_SUMMARY_CSV = DEFAULT_EXP_DIR / "robustness_per_metric_panel_summary.csv"
 DEFAULT_RAW_CSV = DEFAULT_EXP_DIR / "robustness_raw_18rows_compact.csv"

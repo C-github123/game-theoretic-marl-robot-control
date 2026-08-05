@@ -12,7 +12,7 @@ CUDA_VISIBLE_DEVICES="${CUDA_VISIBLE_DEVICES:-0}"
 export CUDA_VISIBLE_DEVICES
 export PYTHONPATH="${PROJECT_ROOT}:${PYTHONPATH:-}"
 
-OUT_DIR="${OUT_DIR:-${PROJECT_ROOT}/paper_results/reproduced}"
+OUT_DIR="${OUT_DIR:-${PROJECT_ROOT}/outputs/paper_3seed}"
 OUT_CSV="${OUT_CSV:-${OUT_DIR}/robustness_eval.csv}"
 LOG_DIR="${OUT_DIR}/eval_logs"
 mkdir -p "${LOG_DIR}"

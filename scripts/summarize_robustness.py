@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate paper robustness summaries from the canonical 18-row CSV."""
+"""Generate robustness summaries from an evaluator CSV."""
 
 from __future__ import annotations
 
@@ -11,8 +11,8 @@ from pathlib import Path
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_RAW = PROJECT_ROOT / "paper_results" / "robustness" / "robustness_eval.csv"
-DEFAULT_OUT = PROJECT_ROOT / "paper_results" / "robustness"
+DEFAULT_RAW = PROJECT_ROOT / "outputs" / "robustness" / "robustness_eval.csv"
+DEFAULT_OUT = PROJECT_ROOT / "outputs" / "robustness"
 
 METRICS = [
     "tracking_error",
