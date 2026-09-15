@@ -1,0 +1,812 @@
+[
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s1_3000/model_3000.pt",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s1_3000/model_3000.pt",
+    "sha256": "d3f4fdc1744570741ef4e9c94571316dd10db0eca7cddc4e7bc1812e1c87e191"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s1_3000/RUN_COMPLETE.json",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s1_3000/RUN_COMPLETE.json",
+    "sha256": "0e6b46214b95b8c05a18a4c5f68cc3ebd92d925fd8283a0f1bd500607994c304"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s1_3000/controlled_resolved_config.json",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s1_3000/controlled_resolved_config.json",
+    "sha256": "22f5990a0077ba3165d6a66dfccffb8873c10f459a7e6985007e6a3a214c9610"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s1_3000/checkpoint_verification.json",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s1_3000/checkpoint_verification.json",
+    "sha256": "f2a688eb43eadc5547c7e6c1db5c677a67ee62e2855b632aa857bc10fb65c0b2"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s1_3000/training_diagnostics.jsonl",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s1_3000/training_diagnostics.jsonl",
+    "sha256": "e2bf800b60c32c11575b762099ada7b62189c92eb8fde0c0360ee7334bc0371d"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s2_3000/model_3000.pt",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s2_3000/model_3000.pt",
+    "sha256": "f11d037edc1c17ef89b98319c7565e77a0bf243fb8d55b8028cd26c963c5f400"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s2_3000/RUN_COMPLETE.json",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s2_3000/RUN_COMPLETE.json",
+    "sha256": "599d4d116a492644c5a35e4cfd79055d09465ac654854aecdf5805996e5ef1c4"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s2_3000/controlled_resolved_config.json",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s2_3000/controlled_resolved_config.json",
+    "sha256": "b54724b6115839abbd0ad282b1f6c4457645184d2d06cc29d1f179816d95aab6"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s2_3000/checkpoint_verification.json",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s2_3000/checkpoint_verification.json",
+    "sha256": "0e1312769c71837963a40d75a17f653199c2007af604195b0466f83dde116160"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s2_3000/training_diagnostics.jsonl",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s2_3000/training_diagnostics.jsonl",
+    "sha256": "f74817ac8920ea230a7651d00a43528931f1e7fe815e9fe8626ce8825e7fa333"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s3_3000/model_3000.pt",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s3_3000/model_3000.pt",
+    "sha256": "f32cbfdf75c27e7975751ce06b26015e43d2a30a1153b6cdb4b5b7e161efb6a9"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s3_3000/RUN_COMPLETE.json",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s3_3000/RUN_COMPLETE.json",
+    "sha256": "d22eb9a7c582cb105d33e9d2d96373e17685b3a97aa841afde4f113abd1f5d59"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s3_3000/controlled_resolved_config.json",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s3_3000/controlled_resolved_config.json",
+    "sha256": "83a605764adb4eb58ee51dc97d4bdc1ee6f6f6eeaf8f7a2dcbc29e3b9d8f0fce"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s3_3000/checkpoint_verification.json",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s3_3000/checkpoint_verification.json",
+    "sha256": "c1a6e448d6db307cb5286fee5c9192833bb22a4de75a48c5ed38a71704072a96"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s3_3000/training_diagnostics.jsonl",
+    "package_file": "comparison/checkpoints/masq_analytic_kl_s3_3000/training_diagnostics.jsonl",
+    "sha256": "32ae0a3773a5db0e4094ce9d5e4947d029f5809320c07603d4901c5b5f123d69"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s1_3000/model_3000.pt",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s1_3000/model_3000.pt",
+    "sha256": "a63f19d7a5dddc1f21d80e7bda6480f068a5bcd1e863ab5954816d25f3ab7272"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s1_3000/RUN_COMPLETE.json",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s1_3000/RUN_COMPLETE.json",
+    "sha256": "d0f2d084c431b32e046be7e0f9711f3113dd2492860c6b4779da348f0e71badf"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s1_3000/controlled_resolved_config.json",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s1_3000/controlled_resolved_config.json",
+    "sha256": "88bf4349bca8ccae09f209408951cc20e142b734dc4c106d5efd12aa95c3bc65"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s1_3000/checkpoint_verification.json",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s1_3000/checkpoint_verification.json",
+    "sha256": "23d9a44a0a23eaafedb6d2867c726fef9c38640d6dc27517e64e4adcafa5d49e"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s1_3000/scalar_history.csv",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s1_3000/scalar_history.csv",
+    "sha256": "3596c32dbdc7f6b3bf4ee5606c619fcbd34c3da176892eaa8fe757502bdb6e01"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s1_3000/training_diagnostics.jsonl",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s1_3000/training_diagnostics.jsonl",
+    "sha256": "293ee94f3f67ca3d67b3940233c3936ac8d7abe839ad96691c3cdece7c3a1252"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s1_3000/resolved_config.json",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s1_3000/resolved_config.json",
+    "sha256": "0f5d74691fbce9516f8306fb344dd0ae686e5c29f9649a4426321e3ed42fa964"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s2_3000/model_3000.pt",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s2_3000/model_3000.pt",
+    "sha256": "1a3552b7777acf78eb0c4c48edf0cc659e979131f1c57c79f3147999195b830d"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s2_3000/RUN_COMPLETE.json",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s2_3000/RUN_COMPLETE.json",
+    "sha256": "06bbd453191896da6e12ed3d3f635f256f3c1de0777c8b9155806b0dbbdda16b"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s2_3000/controlled_resolved_config.json",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s2_3000/controlled_resolved_config.json",
+    "sha256": "27d1499c570ab440e9e62099c4a36fb5bc3197a42b0edb9a0db1e1a460f32f05"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s2_3000/checkpoint_verification.json",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s2_3000/checkpoint_verification.json",
+    "sha256": "ae0cbe7d623f2b64e0e72d2a13d834923935fb802458b9f3cb7d698df650ba4c"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s2_3000/scalar_history.csv",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s2_3000/scalar_history.csv",
+    "sha256": "502bf977dae2f11b945f224f4c990441fb241c8bf423423ff1d65cad2e2cae63"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s2_3000/training_diagnostics.jsonl",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s2_3000/training_diagnostics.jsonl",
+    "sha256": "24590368a6ff7cc7fb082cac14212458384a30d5ded76500e813bb64dc4c1a89"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s2_3000/resolved_config.json",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s2_3000/resolved_config.json",
+    "sha256": "43c40cd9a84e2b3d36f302b150812f74e9bb14f5ea7bd712bfb7c3583310e6be"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s3_3000/model_3000.pt",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s3_3000/model_3000.pt",
+    "sha256": "a79ea398141cd6433c86353645f23b157e1d0cd59ebaca17230184b350d4677d"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s3_3000/RUN_COMPLETE.json",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s3_3000/RUN_COMPLETE.json",
+    "sha256": "24e41742aa9ffa5453f7bfefa097441ded01a4048b994ae0e22d8039cded271b"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s3_3000/controlled_resolved_config.json",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s3_3000/controlled_resolved_config.json",
+    "sha256": "5e45743d11cf4a195ddcf9703244e9945d451c8176e107c8f07ba571430ac24c"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s3_3000/checkpoint_verification.json",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s3_3000/checkpoint_verification.json",
+    "sha256": "df1b9e9894c5ff5e6c6f3043bc03111e93157fc459121a7f7d6e6f25add09a97"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s3_3000/scalar_history.csv",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s3_3000/scalar_history.csv",
+    "sha256": "3e6a186f0856b38fd74156716288e11a57377c4903e0433fa7bc4ddb8afcb82e"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s3_3000/training_diagnostics.jsonl",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s3_3000/training_diagnostics.jsonl",
+    "sha256": "71eaae8d7d572fcac4dec6f066e0f3e252b5e2b076c2db0482f4e4e0f8fb976c"
+  },
+  {
+    "source": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s3_3000/resolved_config.json",
+    "package_file": "comparison/checkpoints/ours_analytic_kl_s3_3000/resolved_config.json",
+    "sha256": "ed92475c134deaa26688b8c3de9ff7620d297fd34049154e64cac9563105ad5e"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s1_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s1_3000/model_3000.pt",
+    "sha256": "a9787921d06c15942d01ec033d845d989762675ee6d6f4c5b8d178a3f882aafa"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s1_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s1_3000/RUN_COMPLETE.json",
+    "sha256": "1cb062e8954ef13b125d51dacd4d21f640de386ba9dded36095c5eec0734a186"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s1_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s1_3000/controlled_resolved_config.json",
+    "sha256": "a72de9e5472d098ef278ea46bc0978f088d2cb91f75940f0014c75e59aa82669"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s1_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s1_3000/scalar_history.csv",
+    "sha256": "73363d6e59c916673bf660290262ed68665a80e8c69418d0bd199f3916153115"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s1_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s1_3000/training_diagnostics.jsonl",
+    "sha256": "0f3b2dba9b627e3796d6fe3dd38a741d84c3c8a777c44e64c63ade0bb33e2561"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s1_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s1_3000/parameter_override_assertion.json",
+    "sha256": "c801cd3b62dbdc29d14a123dd9a916bdd213b0b3d3074ad4955004e6cbd01377"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s1_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s1_3000/resolved_config.json",
+    "sha256": "b8296004096d79f8b5e93e0a8642f97838f5f4f96e64899934d320a9be9aaab7"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s2_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s2_3000/model_3000.pt",
+    "sha256": "1d6fdbb3cf1a99d67cbc02369b9d7d2797055284af664f14ec9345a77769d8cd"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s2_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s2_3000/RUN_COMPLETE.json",
+    "sha256": "4c1d771d3e9fa6a3afb07d3cf51d9ab6b94febd8f8254abfa1d984faa831d107"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s2_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s2_3000/controlled_resolved_config.json",
+    "sha256": "3d14f513cdc912b442e6a1fba69c5c949898ac4991e8492daae0b6eb67aa4301"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s2_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s2_3000/scalar_history.csv",
+    "sha256": "9b4c7c75574bc4374b2ec2775c88daa9106eac934bcf2cde7a3b8dc4adf87f0f"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s2_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s2_3000/training_diagnostics.jsonl",
+    "sha256": "50f7c46491f08b6c4f35618a0d9ce764e8a8f649e7174ec7f8d6380e7abd49c1"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s2_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s2_3000/parameter_override_assertion.json",
+    "sha256": "c801cd3b62dbdc29d14a123dd9a916bdd213b0b3d3074ad4955004e6cbd01377"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s2_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s2_3000/resolved_config.json",
+    "sha256": "6d9825f67b95c4f983539f641b02696127fa989bd3e13185d1e818bb99b7dd58"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s3_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s3_3000/model_3000.pt",
+    "sha256": "ab7bd68e373165c46d4f57a2448ef444256a3f68c04eac328e57b32a0d2ce01b"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s3_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s3_3000/RUN_COMPLETE.json",
+    "sha256": "ff5f6a96879c5f20d711b0d8e3263765dba1df4c7a50fff508dcb0f14a705c79"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s3_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s3_3000/controlled_resolved_config.json",
+    "sha256": "d69b377e59cf1beab23423b864bf8533de9d92e56c728d8414d17f926bd8ee33"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s3_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s3_3000/scalar_history.csv",
+    "sha256": "8683b9ec87856b8448f3eaddc967a0c94fdd4e0cb3484434d5edc77447fa4ca7"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s3_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s3_3000/training_diagnostics.jsonl",
+    "sha256": "854fcaa39e7a5086607a23c590ac64d09e1f71cc512ce64c5420080752008d1b"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s3_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s3_3000/parameter_override_assertion.json",
+    "sha256": "c801cd3b62dbdc29d14a123dd9a916bdd213b0b3d3074ad4955004e6cbd01377"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s3_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p10_s3_3000/resolved_config.json",
+    "sha256": "c852147492596705a376fbf8173777dcba33242884c119a5bc9d26d61dab4fd4"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s1_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s1_3000/model_3000.pt",
+    "sha256": "dc6f087b225c16b2bfe7f0ae640f2593ae3a5a3a54b232dd70a0fd26d6cdef96"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s1_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s1_3000/RUN_COMPLETE.json",
+    "sha256": "035588d83a5fd68b680fb05155b518306eae186e378df2801cb7e760d0df6ca5"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s1_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s1_3000/controlled_resolved_config.json",
+    "sha256": "3ce18c59207aac6777dae92a59929f9aa44ca4c13c6bc476dbd7f0c1d12b8724"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s1_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s1_3000/scalar_history.csv",
+    "sha256": "0cab1795030143b587e34e0b1ae1c03ebaabfa47622c87cd16928a49aea45a2d"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s1_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s1_3000/training_diagnostics.jsonl",
+    "sha256": "69f0b21069f01d8d530e3aa3f25c65fa9719234dd3a5531366725c0339ded4ba"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s1_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s1_3000/parameter_override_assertion.json",
+    "sha256": "41ab6bbc78c04d2d1593603ec44a3072536330f824ef58ca6677ca9c00c9fbea"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s1_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s1_3000/resolved_config.json",
+    "sha256": "b0ba142a8b1bf7e4329dc6a3e6970a83bf1884e726640f8b94feae1171475e36"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s2_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s2_3000/model_3000.pt",
+    "sha256": "6802ddf1a20300e37d9360d661ce1d1aa9d1de85728c22674e6b8368fbdbd7b8"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s2_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s2_3000/RUN_COMPLETE.json",
+    "sha256": "5737f87bfed291f1d1c35cc3bc8dd7c3731668606563aa72c6b7586900fb5ebe"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s2_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s2_3000/controlled_resolved_config.json",
+    "sha256": "047c775617fce04c704f2c6919cd4dee72fe8b72c158bb2636f4334999829ecf"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s2_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s2_3000/scalar_history.csv",
+    "sha256": "6a012d3e091eedc0ba046c4fc29d4754415171f84d9c5a9aa59ce19260605645"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s2_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s2_3000/training_diagnostics.jsonl",
+    "sha256": "62914613811487eacdeae21c6b1f598e986795e4987584b51375ee4c1a962873"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s2_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s2_3000/parameter_override_assertion.json",
+    "sha256": "41ab6bbc78c04d2d1593603ec44a3072536330f824ef58ca6677ca9c00c9fbea"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s2_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s2_3000/resolved_config.json",
+    "sha256": "90e9d619f697abd821d049c3cebe1d8908ba6894ccd5bd931f6dc3df9b001445"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s3_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s3_3000/model_3000.pt",
+    "sha256": "6564514a531ba5563088fc71206c1cdaacff704bc121ca10dbd44a041ea38660"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s3_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s3_3000/RUN_COMPLETE.json",
+    "sha256": "1801814b05f604e165ac67f2caf9cb55d8d5136674eaa8f59f6391f01006257f"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s3_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s3_3000/controlled_resolved_config.json",
+    "sha256": "588af58108491b47801524fcd7ab58fd7de9f350ab00932dec0c422b7d138fd5"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s3_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s3_3000/scalar_history.csv",
+    "sha256": "afbf8d8fa68620f54b9a24b977694f59a50c8e11f69915234950a5b694623499"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s3_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s3_3000/training_diagnostics.jsonl",
+    "sha256": "35af02ff8ad04f1fe36bc4eb9835431989890b6cb1f9487428d47097a71a6374"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s3_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s3_3000/parameter_override_assertion.json",
+    "sha256": "41ab6bbc78c04d2d1593603ec44a3072536330f824ef58ca6677ca9c00c9fbea"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s3_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/kappa_0p40_s3_3000/resolved_config.json",
+    "sha256": "2cb6f6c25b5af48b9b74b0cac1e907a37b2cacd29472b30e16bae452a731be7f"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s1_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s1_3000/model_3000.pt",
+    "sha256": "a63f19d7a5dddc1f21d80e7bda6480f068a5bcd1e863ab5954816d25f3ab7272"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s1_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s1_3000/RUN_COMPLETE.json",
+    "sha256": "aae34e42d79e4283810d0b7fc04eca0a9b5e4b40952bb3544e6a86939884652c"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s1_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s1_3000/controlled_resolved_config.json",
+    "sha256": "04607492645388918c47612397941dfef5117702af5fc3050308cdab0c3203f1"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s1_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s1_3000/scalar_history.csv",
+    "sha256": "38467b223852d19a592bda5548082c6e12d08b0f4af6eacaedc660135ac8f279"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s1_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s1_3000/training_diagnostics.jsonl",
+    "sha256": "293ee94f3f67ca3d67b3940233c3936ac8d7abe839ad96691c3cdece7c3a1252"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s1_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s1_3000/parameter_override_assertion.json",
+    "sha256": "61b536c62ae70ddad55eac32ffb60e942703f29382e2d1d6a43efd041734fc65"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s1_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s1_3000/resolved_config.json",
+    "sha256": "a495443e96691294ed298aee4f4ed38d7da2b9f1996be3e1b8b8d5a51c1faffa"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s2_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s2_3000/model_3000.pt",
+    "sha256": "1a3552b7777acf78eb0c4c48edf0cc659e979131f1c57c79f3147999195b830d"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s2_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s2_3000/RUN_COMPLETE.json",
+    "sha256": "933cba508080f19c943774df957aba7197da3bc66056411c191e659559dde8a4"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s2_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s2_3000/controlled_resolved_config.json",
+    "sha256": "7e91e96b2a2c632bae120adec3dceb7de526175dc6a5c669d25b87b0ae6cf340"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s2_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s2_3000/scalar_history.csv",
+    "sha256": "7c2f1e988a8d1c85c4044256b8fea465d2ae87c6c5f3b1521c08978785d7a9fc"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s2_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s2_3000/training_diagnostics.jsonl",
+    "sha256": "24590368a6ff7cc7fb082cac14212458384a30d5ded76500e813bb64dc4c1a89"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s2_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s2_3000/parameter_override_assertion.json",
+    "sha256": "61b536c62ae70ddad55eac32ffb60e942703f29382e2d1d6a43efd041734fc65"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s2_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s2_3000/resolved_config.json",
+    "sha256": "3d9663695bfc98f3045821fd7166df81bd12d72358904d68de8251e951c3dbaa"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s3_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s3_3000/model_3000.pt",
+    "sha256": "a79ea398141cd6433c86353645f23b157e1d0cd59ebaca17230184b350d4677d"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s3_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s3_3000/RUN_COMPLETE.json",
+    "sha256": "2d0729f6752946cb694e6af250b888f40ea2984cf2c8600b68fd137e5b3ee1ba"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s3_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s3_3000/controlled_resolved_config.json",
+    "sha256": "d5d1602f339d0cb48457e4746a94fe6971569329fd16a019386ef2b35061a229"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s3_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s3_3000/scalar_history.csv",
+    "sha256": "6a02f82851cc7f99ef1b612911059a1d79a7178cbe844a77c9ca12a7ff715417"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s3_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s3_3000/training_diagnostics.jsonl",
+    "sha256": "71eaae8d7d572fcac4dec6f066e0f3e252b5e2b076c2db0482f4e4e0f8fb976c"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s3_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s3_3000/parameter_override_assertion.json",
+    "sha256": "61b536c62ae70ddad55eac32ffb60e942703f29382e2d1d6a43efd041734fc65"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s3_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p015_s3_3000/resolved_config.json",
+    "sha256": "551cc5128314899b0dd7a77ac243e15f784633e3f52f5a3d3c44c94fc9f642cf"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s1_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s1_3000/model_3000.pt",
+    "sha256": "a63f19d7a5dddc1f21d80e7bda6480f068a5bcd1e863ab5954816d25f3ab7272"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s1_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s1_3000/RUN_COMPLETE.json",
+    "sha256": "87bb5d44e4d4e9d8421903ed413325e51760d6ecf3d71d1131cb072dbe31805b"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s1_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s1_3000/controlled_resolved_config.json",
+    "sha256": "3189383d5f8aa558d21f33db332460fdd330bc6e450ed79dcbb56565a1c921a7"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s1_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s1_3000/scalar_history.csv",
+    "sha256": "7458b54e5ef5f81349fe06f09d89f514f75ee02ddca4c7dcb8eaf09582022d8c"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s1_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s1_3000/training_diagnostics.jsonl",
+    "sha256": "293ee94f3f67ca3d67b3940233c3936ac8d7abe839ad96691c3cdece7c3a1252"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s1_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s1_3000/parameter_override_assertion.json",
+    "sha256": "7478dc5f1bf936deae3460102ed41d9d04410cd926f2f83da48e20f34b8f49d4"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s1_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s1_3000/resolved_config.json",
+    "sha256": "361fee79be1389b39cac72dd72a351498d1bf1ab5e88209ae2ba080f1ef35179"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s2_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s2_3000/model_3000.pt",
+    "sha256": "1a3552b7777acf78eb0c4c48edf0cc659e979131f1c57c79f3147999195b830d"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s2_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s2_3000/RUN_COMPLETE.json",
+    "sha256": "28bb6fbc4467a558b32f5a231f90db9f17a86f8a322eb23fdeb345f9cac0ec3c"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s2_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s2_3000/controlled_resolved_config.json",
+    "sha256": "2476b6cdfb6ea2ba78236247620c1aaac23f24786eb98c3ea90856747f540dce"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s2_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s2_3000/scalar_history.csv",
+    "sha256": "e210b11c4695c59e98c96c122ca5fee7572b7f17960161c9057fc8dd147ec5a8"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s2_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s2_3000/training_diagnostics.jsonl",
+    "sha256": "24590368a6ff7cc7fb082cac14212458384a30d5ded76500e813bb64dc4c1a89"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s2_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s2_3000/parameter_override_assertion.json",
+    "sha256": "7478dc5f1bf936deae3460102ed41d9d04410cd926f2f83da48e20f34b8f49d4"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s2_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s2_3000/resolved_config.json",
+    "sha256": "1857944b73625111a819c8587f37fd41f6d374846516d3e1189d698d648a7943"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s3_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s3_3000/model_3000.pt",
+    "sha256": "a79ea398141cd6433c86353645f23b157e1d0cd59ebaca17230184b350d4677d"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s3_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s3_3000/RUN_COMPLETE.json",
+    "sha256": "c5df1f66552c4b04e97ca947f74b9238aca8a842e0633dd95fb199d848e71150"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s3_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s3_3000/controlled_resolved_config.json",
+    "sha256": "3d50117d036c554fc2905f4fa08e0d0c75885e8f1fbda57d43ba08e188a99bde"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s3_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s3_3000/scalar_history.csv",
+    "sha256": "e98b71fee847b5a9aa5d19bfb4ae5314a1eb2cc8a55223cfa017a0e49d0730a1"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s3_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s3_3000/training_diagnostics.jsonl",
+    "sha256": "71eaae8d7d572fcac4dec6f066e0f3e252b5e2b076c2db0482f4e4e0f8fb976c"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s3_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s3_3000/parameter_override_assertion.json",
+    "sha256": "7478dc5f1bf936deae3460102ed41d9d04410cd926f2f83da48e20f34b8f49d4"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s3_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qclip_0p060_s3_3000/resolved_config.json",
+    "sha256": "7eb67067f740dc07b6b5593c4178ccf5fa01f1d175d252d862c627d7381d5510"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s1_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s1_3000/model_3000.pt",
+    "sha256": "e8955dd8a674239b8c4f48de88b3846857e25053e897803ce0164304e4394193"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s1_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s1_3000/RUN_COMPLETE.json",
+    "sha256": "5eedc96323044367f4f6797f3c2a2c31bd28363f61a601b0c7e0c7bd1bc284ad"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s1_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s1_3000/controlled_resolved_config.json",
+    "sha256": "86eed9d2c60a31fe747a58d436d232ab3b3a9bfb45889bc6463dd1f6ecbf6531"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s1_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s1_3000/scalar_history.csv",
+    "sha256": "b006bff0b4de45faf4ae592627d2e0286bedb30bc807e1ab5a8215d66b4e4d9a"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s1_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s1_3000/training_diagnostics.jsonl",
+    "sha256": "d40da5284b19c3ed344210a9109e7f45802bc11570cecebcd1ff2d1b91054572"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s1_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s1_3000/parameter_override_assertion.json",
+    "sha256": "b166313862c7f721242a0b957172881c50c716f5bd9f63bfe8f3837829e9c6c5"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s1_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s1_3000/resolved_config.json",
+    "sha256": "d821e09115df0bff4b36b35c2a6997710559a90cd89053ddb6b23705ba4d64a2"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s2_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s2_3000/model_3000.pt",
+    "sha256": "fbdf72b6222a6df646582a51c0118ae7208a77f440fd7cb1068e9cc85184a9f3"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s2_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s2_3000/RUN_COMPLETE.json",
+    "sha256": "806d205e8c8505bb45f9a7c2c270b71bee92788a7fbf67020e048b2b32a86c2d"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s2_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s2_3000/controlled_resolved_config.json",
+    "sha256": "974d42ef8753da4a2defa7650f392d9b1ca42ae329dbdca664e417a826d96f13"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s2_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s2_3000/scalar_history.csv",
+    "sha256": "70c6081178004e52d4909bb559aee1e89447a1f68400de03bfda5e4e568a5564"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s2_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s2_3000/training_diagnostics.jsonl",
+    "sha256": "cab3d5f630d1685cbbaca105496af0571ce98a70b1a1d56cf2e4f11dee818320"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s2_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s2_3000/parameter_override_assertion.json",
+    "sha256": "b166313862c7f721242a0b957172881c50c716f5bd9f63bfe8f3837829e9c6c5"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s2_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s2_3000/resolved_config.json",
+    "sha256": "99cb06e7765dee88b5dfa3e8c6a1f8cafebebc95f95443ef9d4cc6515881af23"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s3_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s3_3000/model_3000.pt",
+    "sha256": "aa26b80cd0dcaa20c21a23411069450be04498226826d3a60cdafc66c2f5fb21"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s3_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s3_3000/RUN_COMPLETE.json",
+    "sha256": "b598ecde58fade14ba0d27831725d9045c3d8f8fc410469a503178fa8733956d"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s3_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s3_3000/controlled_resolved_config.json",
+    "sha256": "3f4c9ab947f9bebe23add33fe20d15f5c184c53d54c37f1c6db986059352913e"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s3_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s3_3000/scalar_history.csv",
+    "sha256": "8810b952e8a78269a1513251b816322adba48d33ab77ea08cec80730cd68df1d"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s3_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s3_3000/training_diagnostics.jsonl",
+    "sha256": "7cf7c9be83de588a052abeac18d88dd15a5233bd13a5a3c90f1698140407799e"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s3_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s3_3000/parameter_override_assertion.json",
+    "sha256": "b166313862c7f721242a0b957172881c50c716f5bd9f63bfe8f3837829e9c6c5"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s3_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00075_s3_3000/resolved_config.json",
+    "sha256": "4b3f76fc0bbc70c136e73fb4477cb8cb58d8998a483b0d9f46b6284baeb2190f"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s1_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s1_3000/model_3000.pt",
+    "sha256": "3e91150905c10287d3d787c583c0eb28ef7eab0350cbda48016f865f0f22706d"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s1_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s1_3000/RUN_COMPLETE.json",
+    "sha256": "7c5b2cc8082ae33df4afb311c83c0f4b8a80d0e189de3d01bba19f7b6e797fa8"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s1_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s1_3000/controlled_resolved_config.json",
+    "sha256": "a88add99bd7183e1c80150f47399ad4b1cb90882877c25d2c8a0a0794a694475"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s1_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s1_3000/scalar_history.csv",
+    "sha256": "c8296ded979dabe8b7880914c6cc880600b1dfe8699fec508bfd14516e80c941"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s1_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s1_3000/training_diagnostics.jsonl",
+    "sha256": "15a4280d5177bcb6c3142f2850f8c3d11db282560fcf4150b7f3f689041d1069"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s1_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s1_3000/parameter_override_assertion.json",
+    "sha256": "37d2eec6051b44d6fffb68556c34e3fd6817128795f49755f1c2bc2d10acb555"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s1_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s1_3000/resolved_config.json",
+    "sha256": "1f892920702d35e0da60cc7474cfc409c1f07b03afb27b97dd8518ba114442bc"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s2_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s2_3000/model_3000.pt",
+    "sha256": "c90ba307cc8656bc8b53cbe2a40de019ba3f06daa1cdc7fa6cbfb063046824fc"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s2_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s2_3000/RUN_COMPLETE.json",
+    "sha256": "974f53706ec4c3d3ae2640337dfcad2fc964abdc6a2b4264a4eda618495c7c81"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s2_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s2_3000/controlled_resolved_config.json",
+    "sha256": "51fac20b8a322efb0a9b3807b5aba6bea26224f22339fe16ec02586859c73549"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s2_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s2_3000/scalar_history.csv",
+    "sha256": "88dba13a9bcf0e1406080fb40252c6280c9cd516332ede309be8d0bf669868a0"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s2_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s2_3000/training_diagnostics.jsonl",
+    "sha256": "455c83e1cbbcabfeb464308640199211b3349d7cb783cb0c10ea3c0fba05fd9d"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s2_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s2_3000/parameter_override_assertion.json",
+    "sha256": "37d2eec6051b44d6fffb68556c34e3fd6817128795f49755f1c2bc2d10acb555"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s2_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s2_3000/resolved_config.json",
+    "sha256": "90cdad53dfb19374488a65ea44f9a04d0cae38c3a8796afc6ee343126004dd5e"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s3_3000/model_3000.pt",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s3_3000/model_3000.pt",
+    "sha256": "6210e29ba793ce99d5cc66d6e69f2358f662cbbfb60563dce38e9b0ba8e9a6a8"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s3_3000/RUN_COMPLETE.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s3_3000/RUN_COMPLETE.json",
+    "sha256": "67121f9377aed08981e267500aabd7d591872c883cc1c7c8db847cfa33524e6c"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s3_3000/controlled_resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s3_3000/controlled_resolved_config.json",
+    "sha256": "0f09508013681569d0c61f9665d659dbce859f850cf2165782088d79ffe4c558"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s3_3000/scalar_history.csv",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s3_3000/scalar_history.csv",
+    "sha256": "37f0a6f9afc1b7b60ce45b1c336c01ae207e89e34447a6acf9b2134032f5a16e"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s3_3000/training_diagnostics.jsonl",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s3_3000/training_diagnostics.jsonl",
+    "sha256": "bb5cfd4ddb88ff3137594ca213b26091d4716d8a6a6006daa6cf6f001135fa73"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s3_3000/parameter_override_assertion.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s3_3000/parameter_override_assertion.json",
+    "sha256": "37d2eec6051b44d6fffb68556c34e3fd6817128795f49755f1c2bc2d10acb555"
+  },
+  {
+    "source": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s3_3000/resolved_config.json",
+    "package_file": "sensitivity/checkpoints/qscale_0p00300_s3_3000/resolved_config.json",
+    "sha256": "4e88f8e0dd77ca1d4639a87b44bf24ee2e0c2c8c95159b661dc868ae36d02ed2"
+  }
+]

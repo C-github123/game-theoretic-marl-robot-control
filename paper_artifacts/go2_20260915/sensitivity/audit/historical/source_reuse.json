@@ -1,0 +1,1098 @@
+{
+  "masq": [
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/doc/MASQ_STYLE_BASELINE.md",
+      "expected": "f05b39454391b2506d8adc1e3da3e367a3191774fef551c9d9cecc75a6e8437e",
+      "actual": "f05b39454391b2506d8adc1e3da3e367a3191774fef551c9d9cecc75a6e8437e",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/doc/setup_en.md",
+      "expected": "34190cc282ba41f0fd5b0bab44d03b40ff28993aff78486359861bebeb0bd03a",
+      "actual": "34190cc282ba41f0fd5b0bab44d03b40ff28993aff78486359861bebeb0bd03a",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/doc/setup_zh.md",
+      "expected": "8868785e99517deec456537e9db0583ef5b36d299a3e5b78073b0d7367b76693",
+      "actual": "8868785e99517deec456537e9db0583ef5b36d299a3e5b78073b0d7367b76693",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/__init__.py",
+      "expected": "6a255b7f9ad90ddb96036a32e711dfe4a49dcb26c9c2e8e891417ad9edecc8f6",
+      "actual": "6a255b7f9ad90ddb96036a32e711dfe4a49dcb26c9c2e8e891417ad9edecc8f6",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/__init__.py",
+      "expected": "09a4a392a2aa3bf7536908300b2abfa2fef1beea7d5faf55663ccbcea7c78f53",
+      "actual": "09a4a392a2aa3bf7536908300b2abfa2fef1beea7d5faf55663ccbcea7c78f53",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/base/base_config.py",
+      "expected": "0597eabb0aa9422240ea408e7bd3aa0ebc9ec36cc781d1e5fb26773ca3579362",
+      "actual": "0597eabb0aa9422240ea408e7bd3aa0ebc9ec36cc781d1e5fb26773ca3579362",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/base/base_task.py",
+      "expected": "cb90416518aa40449d7ba7c186b863799c5cb2dd69e7cc2ac44763c1691d2dfd",
+      "actual": "cb90416518aa40449d7ba7c186b863799c5cb2dd69e7cc2ac44763c1691d2dfd",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/base/legged_robot.py",
+      "expected": "99b681175c78bb21ac90fca30cc84d013ba12648ff3d794d1da08a2fdc9f32d5",
+      "actual": "99b681175c78bb21ac90fca30cc84d013ba12648ff3d794d1da08a2fdc9f32d5",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/base/legged_robot_config.py",
+      "expected": "619bb6bba15e3b20421efced99e0db1d445ed028a846ee7dc8f619a80eece6c7",
+      "actual": "619bb6bba15e3b20421efced99e0db1d445ed028a846ee7dc8f619a80eece6c7",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/dynamic_joint_safety.py",
+      "expected": "668ff8b70db5511dfe8be08240e59edabb596fee422ca0eaaa2c1f1f0b49f794",
+      "actual": "668ff8b70db5511dfe8be08240e59edabb596fee422ca0eaaa2c1f1f0b49f794",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/go2_config.py",
+      "expected": "3b342183b5433d903a8d13b7c437fff3e611161f853a36193f82a1e40e915781",
+      "actual": "3b342183b5433d903a8d13b7c437fff3e611161f853a36193f82a1e40e915781",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/go2_config_mappo.py",
+      "expected": "7cfe9787fe2f57f66d52f2544cc0c5705792d65eeac773f7e324c579e2caf95f",
+      "actual": "7cfe9787fe2f57f66d52f2544cc0c5705792d65eeac773f7e324c579e2caf95f",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/go2_config_masq.py",
+      "expected": "c5cabac49643266a3f100d30e989db20d8f223b1caf182d1d2aa4282ee252e1f",
+      "actual": "c5cabac49643266a3f100d30e989db20d8f223b1caf182d1d2aa4282ee252e1f",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/go2_config_sim2real_dynamics_robust.py",
+      "expected": "d728f9324f1081053234b91849e5719c030bc75ee74735bc5e8d2f490020ca8d",
+      "actual": "d728f9324f1081053234b91849e5719c030bc75ee74735bc5e8d2f490020ca8d",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/go2_config_sim2real_safe.py",
+      "expected": "d2f40b60ed55e89ecdac5c794c9703d7029d372b325303be16d74c87d29433ad",
+      "actual": "d2f40b60ed55e89ecdac5c794c9703d7029d372b325303be16d74c87d29433ad",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/go2_config_sim2real_safe_b2.py",
+      "expected": "cf8ab3649265cff0c27917d1b481c2855ccc60e6b8385b1426b3fa4b8cc208d5",
+      "actual": "cf8ab3649265cff0c27917d1b481c2855ccc60e6b8385b1426b3fa4b8cc208d5",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/go2_config_sim2real_system_id.py",
+      "expected": "750892c67a48e289b10bbd4fe90e59501ab55da5870436958a2012e98300b8ec",
+      "actual": "750892c67a48e289b10bbd4fe90e59501ab55da5870436958a2012e98300b8ec",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/go2_env.py",
+      "expected": "f0b2ade0c0db9d20a39f7ef6e09056ae5e503553f65390639e519655e0d64a7a",
+      "actual": "f0b2ade0c0db9d20a39f7ef6e09056ae5e503553f65390639e519655e0d64a7a",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/go2_env_mappo.py",
+      "expected": "31290cbe3481372acf887119ea7f0bc729306f34dea26c9f6b8871fa6727df9d",
+      "actual": "31290cbe3481372acf887119ea7f0bc729306f34dea26c9f6b8871fa6727df9d",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/go2_env_masq.py",
+      "expected": "58cb998bb14811f903f6c0004ce2d8b8f18a22ca07157cba28ba7ec9812768ef",
+      "actual": "58cb998bb14811f903f6c0004ce2d8b8f18a22ca07157cba28ba7ec9812768ef",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/go2_env_sim2real_dynamics_robust.py",
+      "expected": "82d4d4adf9e17f5529aaec1f8682682da196e984b5ea8623621f67d85c3f89cf",
+      "actual": "82d4d4adf9e17f5529aaec1f8682682da196e984b5ea8623621f67d85c3f89cf",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/go2_env_sim2real_safe.py",
+      "expected": "37252056629a3071e953c86115a7f6b3c23062e3de6090c742505604b7a422dc",
+      "actual": "37252056629a3071e953c86115a7f6b3c23062e3de6090c742505604b7a422dc",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/envs/go2/go2_env_sim2real_system_id.py",
+      "expected": "d3b0ef1c672a051d12777fad305aa86d943f3a71fb094926737f7ba0b6580526",
+      "actual": "d3b0ef1c672a051d12777fad305aa86d943f3a71fb094926737f7ba0b6580526",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/audit_fullscale_deployment.py",
+      "expected": "d2826a71e1cc0f25880a5f816eae23393668bb5863e4c5603b3229737cc98a9f",
+      "actual": "d2826a71e1cc0f25880a5f816eae23393668bb5863e4c5603b3229737cc98a9f",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/build_sim2real_system_id_report.py",
+      "expected": "fc4a100d663ce9e23b5828f2eae78ee88466c4c321737536a5ca6702570bf5fd",
+      "actual": "fc4a100d663ce9e23b5828f2eae78ee88466c4c321737536a5ca6702570bf5fd",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/eval_mappo_robustness.py",
+      "expected": "b1a5adcee9c16fb859f6bce19c61086335f34cc661cf6ad374d2a854f9f49ff5",
+      "actual": "b1a5adcee9c16fb859f6bce19c61086335f34cc661cf6ad374d2a854f9f49ff5",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/eval_sim2real_dynamics_robust.py",
+      "expected": "fd5143fe44063c7c760964465e13ea8a8155442cd620394505d492cc75c43a23",
+      "actual": "fd5143fe44063c7c760964465e13ea8a8155442cd620394505d492cc75c43a23",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/eval_sim2real_safe.py",
+      "expected": "4fcc5c9fdefa226a036ff25130e2ae2f9c47ae90ebc0fee4026de2062577fb19",
+      "actual": "4fcc5c9fdefa226a036ff25130e2ae2f9c47ae90ebc0fee4026de2062577fb19",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/eval_sim2real_system_id.py",
+      "expected": "d1ecda7a9db8508927c41ceedeaa09b44d4949019c3ef963e56a41e9bbdf04f8",
+      "actual": "d1ecda7a9db8508927c41ceedeaa09b44d4949019c3ef963e56a41e9bbdf04f8",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/export_sim2real_dynamics_robust.py",
+      "expected": "5787ff48fe7505edb4f8b836e2113f9469323fdbd2f11ae436a3af9c3b5014e4",
+      "actual": "5787ff48fe7505edb4f8b836e2113f9469323fdbd2f11ae436a3af9c3b5014e4",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/export_sim2real_safe.py",
+      "expected": "c78596b1a028155b5cb16695a9b92bedc506be278b6f7ef96ce4b20369862def",
+      "actual": "c78596b1a028155b5cb16695a9b92bedc506be278b6f7ef96ce4b20369862def",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/extract_mujoco_system_id_targets.py",
+      "expected": "3126e62b272e9a6fe2f71188d72547b617ca9295f085e40d312ded3c4271e436",
+      "actual": "3126e62b272e9a6fe2f71188d72547b617ca9295f085e40d312ded3c4271e436",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/play.py",
+      "expected": "fc6f71d8193417ea27a24268b889562bb508037ed04bfc39fac8873fcc719c77",
+      "actual": "fc6f71d8193417ea27a24268b889562bb508037ed04bfc39fac8873fcc719c77",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/play_mappo.py",
+      "expected": "f9e6080e92ff4e61d6a8ccdaa3e90277677c30d34b0b8993129418d602222bef",
+      "actual": "f9e6080e92ff4e61d6a8ccdaa3e90277677c30d34b0b8993129418d602222bef",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_mappo_video_viewer.py",
+      "expected": "a27de8fd9a25827c311bd80226292587ce3be56307c8a775f7150e89f12bef6b",
+      "actual": "a27de8fd9a25827c311bd80226292587ce3be56307c8a775f7150e89f12bef6b",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_mappo_video_viewer_smooth.py",
+      "expected": "60943e54cf46435c2035377ca58027bcd1e7e21bd3bb5f2373290f9334164bcd",
+      "actual": "60943e54cf46435c2035377ca58027bcd1e7e21bd3bb5f2373290f9334164bcd",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_mappo_video_viewer_smooth_backup.py",
+      "expected": "ae465a3e2a482f082a3f31d8aeb123f8a8a459e2e845be021e4e53d4b19d106c",
+      "actual": "ae465a3e2a482f082a3f31d8aeb123f8a8a459e2e845be021e4e53d4b19d106c",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_mappo_video_viewer_smooth_push165.py",
+      "expected": "6c5918858717d4fde8ca762c0022575218d96dd5284cdb071f28525baf53dab1",
+      "actual": "6c5918858717d4fde8ca762c0022575218d96dd5284cdb071f28525baf53dab1",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_mappo_video_viewer_smooth_push165_norestart.py",
+      "expected": "badeb0be1dfdd382e86b156b14dd6df595ba6367d007655ca580b561f3b5598b",
+      "actual": "badeb0be1dfdd382e86b156b14dd6df595ba6367d007655ca580b561f3b5598b",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_mappo_video_viewer_smooth_push18.py",
+      "expected": "288f5b04c11353923663529d584e7a8284fbf335b3e6c57de53233272272a583",
+      "actual": "288f5b04c11353923663529d584e7a8284fbf335b3e6c57de53233272272a583",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_mappo_video_viewer_smooth_randompush.py",
+      "expected": "c93ec9427692426f0ae8f66eab81b4fb12183a62ed79d6aa3c6490c0c1d51926",
+      "actual": "c93ec9427692426f0ae8f66eab81b4fb12183a62ed79d6aa3c6490c0c1d51926",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_push165_simple.py",
+      "expected": "6c5918858717d4fde8ca762c0022575218d96dd5284cdb071f28525baf53dab1",
+      "actual": "6c5918858717d4fde8ca762c0022575218d96dd5284cdb071f28525baf53dab1",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_push_multidir_strong_seed2.py",
+      "expected": "4d253f87814593828e4f40f752f3a43fe1cd05ae5622e7c3bbd75ee51029f47c",
+      "actual": "4d253f87814593828e4f40f752f3a43fe1cd05ae5622e7c3bbd75ee51029f47c",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_push_push185.py",
+      "expected": "9752a1bdce3d8561c7bfa87d6459fe9bf8784d0d3229975029898e61a5b2c908",
+      "actual": "9752a1bdce3d8561c7bfa87d6459fe9bf8784d0d3229975029898e61a5b2c908",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_push_strength_1p7_2p0.py",
+      "expected": "765e0a16f1ec61665f08689ae54e570429827ff94b13b944bd3934e2da56b02d",
+      "actual": "765e0a16f1ec61665f08689ae54e570429827ff94b13b944bd3934e2da56b02d",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_push_strength_sweep.py",
+      "expected": "765e0a16f1ec61665f08689ae54e570429827ff94b13b944bd3934e2da56b02d",
+      "actual": "765e0a16f1ec61665f08689ae54e570429827ff94b13b944bd3934e2da56b02d",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_push_vx175.py",
+      "expected": "7d6666ffbd0324695355dc6f37fc701b8a21f1a5bb28203ef1c50bb6290176ca",
+      "actual": "7d6666ffbd0324695355dc6f37fc701b8a21f1a5bb28203ef1c50bb6290176ca",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_push_vx180.py",
+      "expected": "347383a993b88917794d47c84b034e68c2c48cb87d4a4af5a6f8564d3f536b27",
+      "actual": "347383a993b88917794d47c84b034e68c2c48cb87d4a4af5a6f8564d3f536b27",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_push_vx190.py",
+      "expected": "939cbd3a485df48445aa0b1e18f1579d5a21e8d87b3a3a89b40713df6e75bdd2",
+      "actual": "939cbd3a485df48445aa0b1e18f1579d5a21e8d87b3a3a89b40713df6e75bdd2",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_push_vx195.py",
+      "expected": "8c443074ad918ec9379252d542609dae68ffe77f7234285e023d784ffeb16601",
+      "actual": "8c443074ad918ec9379252d542609dae68ffe77f7234285e023d784ffeb16601",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_push_vx205.py",
+      "expected": "507d0b7792c751d2d1b1cc304f748abce0932a8aea69e56c14682bd51b678899",
+      "actual": "507d0b7792c751d2d1b1cc304f748abce0932a8aea69e56c14682bd51b678899",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_push_vx215.py",
+      "expected": "808751083335274df35e45a49ef667b54722f97f6ee59cf50832e2eed3efbd72",
+      "actual": "808751083335274df35e45a49ef667b54722f97f6ee59cf50832e2eed3efbd72",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_push_xonly_simple.py",
+      "expected": "99430e8310a883b7e35aec1d30dbebe7c640e87c039db1886503baab8512006a",
+      "actual": "99430e8310a883b7e35aec1d30dbebe7c640e87c039db1886503baab8512006a",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/record_randompush20_gpu4.py",
+      "expected": "985f601e390db786384045b06d55338ac6566f1e896945cd72e6e36b17c24422",
+      "actual": "985f601e390db786384045b06d55338ac6566f1e896945cd72e6e36b17c24422",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/run_mujoco_dynamics_robust_matrix.py",
+      "expected": "e71778249610a7ff811cebb889abd06e49e8827103f143bf6a00195d4329791d",
+      "actual": "e71778249610a7ff811cebb889abd06e49e8827103f143bf6a00195d4329791d",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/smoke_test_masq.py",
+      "expected": "cfa44e6c33ca162ff1462c2ee8308931d8b69d9a3e3cb56a6d418b61c6ffa36c",
+      "actual": "cfa44e6c33ca162ff1462c2ee8308931d8b69d9a3e3cb56a6d418b61c6ffa36c",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/train.py",
+      "expected": "268c741c209aa0abbde48fe6211fa7a598ba9ac170e74487679aa1e4c9b4be86",
+      "actual": "268c741c209aa0abbde48fe6211fa7a598ba9ac170e74487679aa1e4c9b4be86",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/train_mappo.py",
+      "expected": "a582f32336edbf9ac3821fed16c148fed1c116de323c9abf8cf2ee0652703e53",
+      "actual": "a582f32336edbf9ac3821fed16c148fed1c116de323c9abf8cf2ee0652703e53",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/train_sim2real_dynamics_robust.py",
+      "expected": "21404d94dc2baaf2c38a7cda311122b3a0d682a37a16c47b18fb07f2801f461a",
+      "actual": "21404d94dc2baaf2c38a7cda311122b3a0d682a37a16c47b18fb07f2801f461a",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/train_sim2real_safe.py",
+      "expected": "4d36a1367cdbc57f6b13f259e100656d15835fa14e35d4e62f35e1785dd7af05",
+      "actual": "4d36a1367cdbc57f6b13f259e100656d15835fa14e35d4e62f35e1785dd7af05",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/scripts/verify_dynamic_joint_safety.py",
+      "expected": "4c4d27250a2202d3c33da3676411f2d6692b8e48164c646ab0f4ab75860d5d6e",
+      "actual": "4c4d27250a2202d3c33da3676411f2d6692b8e48164c646ab0f4ab75860d5d6e",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/utils/__init__.py",
+      "expected": "4377d4cc7058eca2e8c169b7cc024cf5d59343f5e747d1bce6c7474bb7da5dd5",
+      "actual": "4377d4cc7058eca2e8c169b7cc024cf5d59343f5e747d1bce6c7474bb7da5dd5",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/utils/helpers.py",
+      "expected": "ab124bb7ce1541f75822d582407fc1acf26d5ecfc0c09ba995753d53a1ebc6e7",
+      "actual": "ab124bb7ce1541f75822d582407fc1acf26d5ecfc0c09ba995753d53a1ebc6e7",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/utils/isaacgym_utils.py",
+      "expected": "95a3b10c4e0cd7254812c2a2cc2dfb4fb01e89d5a23fd233fcfdb922070200f8",
+      "actual": "95a3b10c4e0cd7254812c2a2cc2dfb4fb01e89d5a23fd233fcfdb922070200f8",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/utils/logger.py",
+      "expected": "14f72701f376ec0aab2d1f432de6c97a8b2d221aa39f6b90bd28edaa9282c852",
+      "actual": "14f72701f376ec0aab2d1f432de6c97a8b2d221aa39f6b90bd28edaa9282c852",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/utils/math.py",
+      "expected": "4b2d840dd02515e236ce0cc9b21f4e0a049cb9e22a203ba93f3f253a9bd7691d",
+      "actual": "4b2d840dd02515e236ce0cc9b21f4e0a049cb9e22a203ba93f3f253a9bd7691d",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/utils/task_registry.py",
+      "expected": "de4593839ad4e5726e7f413819cdaf9fa67dae972f1489fbf680a5fa7d13828a",
+      "actual": "de4593839ad4e5726e7f413819cdaf9fa67dae972f1489fbf680a5fa7d13828a",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/legged_gym/utils/terrain.py",
+      "expected": "4ccfbf2dcb9d26473d06891387b4c69854e5df75c410bb42a936cf2587d60c45",
+      "actual": "4ccfbf2dcb9d26473d06891387b4c69854e5df75c410bb42a936cf2587d60c45",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/resources/robots/go2/dae/base.dae",
+      "expected": "e52bebbb5c7ff1f6aedee620c9b5b349f6e965360ecc63a9bb743eeff2d0be64",
+      "actual": "e52bebbb5c7ff1f6aedee620c9b5b349f6e965360ecc63a9bb743eeff2d0be64",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/resources/robots/go2/dae/calf.dae",
+      "expected": "29872fa1a435b92bc2b395fdfa7f0aee26101db3c494681896bd4ef24ee7883c",
+      "actual": "29872fa1a435b92bc2b395fdfa7f0aee26101db3c494681896bd4ef24ee7883c",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/resources/robots/go2/dae/calf_mirror.dae",
+      "expected": "79c66be7ed06760bd5001c067a1fb0ac517f639d8b1a5f89be471903b3f359e1",
+      "actual": "79c66be7ed06760bd5001c067a1fb0ac517f639d8b1a5f89be471903b3f359e1",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/resources/robots/go2/dae/foot.dae",
+      "expected": "ffbd95fd641866ce9bd277aa249b92dafc9148d70131fa2c52709a35ce5b710b",
+      "actual": "ffbd95fd641866ce9bd277aa249b92dafc9148d70131fa2c52709a35ce5b710b",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/resources/robots/go2/dae/hip.dae",
+      "expected": "8735e10617afe252cef0844c1d139d15bc6d4c653660d742fea9fe05c2704d8f",
+      "actual": "8735e10617afe252cef0844c1d139d15bc6d4c653660d742fea9fe05c2704d8f",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/resources/robots/go2/dae/thigh.dae",
+      "expected": "a622381ae308897ff143b8bbf02f075457c342b22984205040424a5a983246fa",
+      "actual": "a622381ae308897ff143b8bbf02f075457c342b22984205040424a5a983246fa",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/resources/robots/go2/dae/thigh_mirror.dae",
+      "expected": "c7bae0b0565c2aa4b7cc15a538d795e9153e0f10c821cc18429e92693172bdc6",
+      "actual": "c7bae0b0565c2aa4b7cc15a538d795e9153e0f10c821cc18429e92693172bdc6",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/resources/robots/go2/urdf/go2.urdf",
+      "expected": "4f306754e9b3d73930ac8362aa456eb8912f2e886665618e7eced9627c1704a4",
+      "actual": "4f306754e9b3d73930ac8362aa456eb8912f2e886665618e7eced9627c1704a4",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/__init__.py",
+      "expected": "e997efbe82d7b9aba19002733286fa7fae303f0cd5458cb273308315aea4a95f",
+      "actual": "e997efbe82d7b9aba19002733286fa7fae303f0cd5458cb273308315aea4a95f",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/algorithms/__init__.py",
+      "expected": "9b08bf8bfb598f173fa88d099ef0af3ceafcbc29bf4c3b1ad7b79ce31d382fa2",
+      "actual": "9b08bf8bfb598f173fa88d099ef0af3ceafcbc29bf4c3b1ad7b79ce31d382fa2",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/algorithms/mappo.py",
+      "expected": "b6a82995b91e6106c731779e2af14c80e78215ebe63ea85005fe267a76c5ca10",
+      "actual": "b6a82995b91e6106c731779e2af14c80e78215ebe63ea85005fe267a76c5ca10",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/algorithms/masq.py",
+      "expected": "aedd4c589257200113996720c9fdf8a5f3f77fba4cbe812684fb44b1fcebc179",
+      "actual": "aedd4c589257200113996720c9fdf8a5f3f77fba4cbe812684fb44b1fcebc179",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/modules/__init__.py",
+      "expected": "15b287f6bea2ae0c2f02e438372133d07753125ea449e59fe1c277c3b38e494a",
+      "actual": "15b287f6bea2ae0c2f02e438372133d07753125ea449e59fe1c277c3b38e494a",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/modules/masq_actor_critic.py",
+      "expected": "b85ef2c51c4603bb9ffe6de6c850e9604398ebd07012a8b10e1c4a9e92499aca",
+      "actual": "b85ef2c51c4603bb9ffe6de6c850e9604398ebd07012a8b10e1c4a9e92499aca",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/modules/multi_agent_actor_critic.py",
+      "expected": "7bda18abf0dd505bc9ae342392b68b2dd178248381dcd0a5c7525dda412c6f7c",
+      "actual": "7bda18abf0dd505bc9ae342392b68b2dd178248381dcd0a5c7525dda412c6f7c",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/runners/__init__.py",
+      "expected": "b22d79eb65378a1e4a61198e77e8e33e981c4b276d2acb932bede6e2bcf84a96",
+      "actual": "b22d79eb65378a1e4a61198e77e8e33e981c4b276d2acb932bede6e2bcf84a96",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/runners/mappo_on_policy_runner.py",
+      "expected": "8fb8246d0586d5dd16f89166fba9d4866aeced54fa4e085ce583a42fcbc9637e",
+      "actual": "8fb8246d0586d5dd16f89166fba9d4866aeced54fa4e085ce583a42fcbc9637e",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/runners/masq_on_policy_runner.py",
+      "expected": "82b245430d39a7e61699726896e7ebadbaa06f50e7ec81b2599f4bb5c828a65a",
+      "actual": "82b245430d39a7e61699726896e7ebadbaa06f50e7ec81b2599f4bb5c828a65a",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/storage/__init__.py",
+      "expected": "7571be9cb088aa1a327c3e978a1f6f50a6b1fd8ff53f341668e7d399725a22ec",
+      "actual": "7571be9cb088aa1a327c3e978a1f6f50a6b1fd8ff53f341668e7d399725a22ec",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/storage/masq_rollout_storage.py",
+      "expected": "2e306259259b31766ff691c5708652a7b3f41882baf626fac0a4f9133ec60532",
+      "actual": "2e306259259b31766ff691c5708652a7b3f41882baf626fac0a4f9133ec60532",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/storage/multi_agent_rollout_storage.py",
+      "expected": "5d91de2259d44d335c084c49f3b86f253217ac914181cea1f0628c7c8e5a5efa",
+      "actual": "5d91de2259d44d335c084c49f3b86f253217ac914181cea1f0628c7c8e5a5efa",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/utils/__init__.py",
+      "expected": "a44fd549fa8c437f475986c7a192172fbc901612b6ccec4df525ea7fd504f2c4",
+      "actual": "a44fd549fa8c437f475986c7a192172fbc901612b6ccec4df525ea7fd504f2c4",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/rsl_rl_marl/utils/action_routing.py",
+      "expected": "6e1cc83664462308d809ec5640337c940802185623ab1026d9341295c1b53ef3",
+      "actual": "6e1cc83664462308d809ec5640337c940802185623ab1026d9341295c1b53ef3",
+      "training_core": true
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/add_video_overlay.py",
+      "expected": "70332e2f66c3fdcde352903a339c345ca53016bb92b6f4092049f8d07fa0b69a",
+      "actual": "70332e2f66c3fdcde352903a339c345ca53016bb92b6f4092049f8d07fa0b69a",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/analyze_roleproof_curves.py",
+      "expected": "2c41bc6b0c5c07bcf9ce59d1e50503288a650ba6e4958051af9d1e5676d6be93",
+      "actual": "2c41bc6b0c5c07bcf9ce59d1e50503288a650ba6e4958051af9d1e5676d6be93",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/analyze_zero_sum_roleproof.py",
+      "expected": "7ea68b13986a7eeaef67271985fbbd34a98d432b1f33de8316ddc0d928c817e1",
+      "actual": "7ea68b13986a7eeaef67271985fbbd34a98d432b1f33de8316ddc0d928c817e1",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/audit_sim2real_safe_b2.py",
+      "expected": "a185a2133a3ef3f62ce6c73d065bf753933b1a7171ddd40744488b79eba53929",
+      "actual": "a185a2133a3ef3f62ce6c73d065bf753933b1a7171ddd40744488b79eba53929",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/combine_3seed_summary.py",
+      "expected": "a31da29ab43940259bbd6b1358c4ced814b68d1db131c4b04d80b2e558c6caa8",
+      "actual": "a31da29ab43940259bbd6b1358c4ced814b68d1db131c4b04d80b2e558c6caa8",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/combine_robustness_3seed.py",
+      "expected": "a48200393631e8131c5d2045e24b15c34cffaf96c641d5d4a588f8c437838a89",
+      "actual": "a48200393631e8131c5d2045e24b15c34cffaf96c641d5d4a588f8c437838a89",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/compare_sim2real_safe_b2.py",
+      "expected": "9ed24e05e92402cde6833ed9d3eeb2ef40495ed743890b39f8aef0e9339a04b9",
+      "actual": "9ed24e05e92402cde6833ed9d3eeb2ef40495ed743890b39f8aef0e9339a04b9",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/detect_reset_candidate.py",
+      "expected": "a8caf43b7470beb19187dc0986c8a4b041edca6a85a2a7fec54ad7524bca708e",
+      "actual": "a8caf43b7470beb19187dc0986c8a4b041edca6a85a2a7fec54ad7524bca708e",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/analyze_roleproof_v5.sh",
+      "expected": "d18a3f6d599ef366843f2ff344eccb85d952e1cd1db22140459ebcd245928220",
+      "actual": "d18a3f6d599ef366843f2ff344eccb85d952e1cd1db22140459ebcd245928220",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/common_env.sh",
+      "expected": "5751013ccd678ab70e161969a444b21159fe6963ed9841946a6f13d420c577bc",
+      "actual": "5751013ccd678ab70e161969a444b21159fe6963ed9841946a6f13d420c577bc",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/record_robustness_videos.sh",
+      "expected": "dd258cd7b20e06a857065d94ac4b5c04c61d9aa177d2972ed63978004a355282",
+      "actual": "dd258cd7b20e06a857065d94ac4b5c04c61d9aa177d2972ed63978004a355282",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/record_zero_sum_q0015_model3000_video.sh",
+      "expected": "271044976b32ed0ca7befdf2cfbcc794df8c920528c2d4ebc7669af5e12bef4b",
+      "actual": "271044976b32ed0ca7befdf2cfbcc794df8c920528c2d4ebc7669af5e12bef4b",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/run_baseline_3000.sh",
+      "expected": "33425417d884cab3cf3266478c56dfaf98557f5cc13604c8704d50db937d7ff8",
+      "actual": "33425417d884cab3cf3266478c56dfaf98557f5cc13604c8704d50db937d7ff8",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/run_roleproof_suite_sequential.sh",
+      "expected": "2fe6c2fa092e976789fc6c217e574b8ee5bd7b26ebbfe27ecb6f60bb86c66caf",
+      "actual": "2fe6c2fa092e976789fc6c217e574b8ee5bd7b26ebbfe27ecb6f60bb86c66caf",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/run_single_gpu_conv_candidates.sh",
+      "expected": "c036816ff82ff6c72c299ac995f8dfe66102438cdd0062a52f1e0844da341150",
+      "actual": "c036816ff82ff6c72c299ac995f8dfe66102438cdd0062a52f1e0844da341150",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/run_zero_sum_delayed_q0015_3000.sh",
+      "expected": "b679b0e93ea3c1930aebf8dfe6ac46f83c5d812cc4ddebaee9b5705eeb4bfe50",
+      "actual": "b679b0e93ea3c1930aebf8dfe6ac46f83c5d812cc4ddebaee9b5705eeb4bfe50",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/run_zero_sum_delayed_q002_3000.sh",
+      "expected": "2e61ba61f5e7f73927d2580cb51bc49d0c0b9409f9de1e51e8cf3644f43ea02b",
+      "actual": "2e61ba61f5e7f73927d2580cb51bc49d0c0b9409f9de1e51e8cf3644f43ea02b",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/run_zero_sum_delayed_q003_3000.sh",
+      "expected": "35863f8b52296c7758b9d731b2c14f15e2a3df87ba49e8cdb888e0eeeee9ba79",
+      "actual": "35863f8b52296c7758b9d731b2c14f15e2a3df87ba49e8cdb888e0eeeee9ba79",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/run_zero_sum_early_q003_3000.sh",
+      "expected": "bce57a75d8bb2b8500c89a34d6137b878212608412f116d635d7c0180c94a256",
+      "actual": "bce57a75d8bb2b8500c89a34d6137b878212608412f116d635d7c0180c94a256",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/run_zs_kappa_sweep.sh",
+      "expected": "be453dc8c8152905c3d9d5795b3666228f356474c6802e0f85787f25395494dc",
+      "actual": "be453dc8c8152905c3d9d5795b3666228f356474c6802e0f85787f25395494dc",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/run_zs_round2.sh",
+      "expected": "15578b05d8471d11a53a6699cf8e23a774f9d5b4a9b575fefba19f9457634e9e",
+      "actual": "15578b05d8471d11a53a6699cf8e23a774f9d5b4a9b575fefba19f9457634e9e",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/experiments/start_tensorboard_roleproof_v5.sh",
+      "expected": "687cc6bd17d0835d7c9052aaf26c627d52addc56ed38f45ac48bb5d453e792dc",
+      "actual": "687cc6bd17d0835d7c9052aaf26c627d52addc56ed38f45ac48bb5d453e792dc",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/extend_fall_hold.py",
+      "expected": "879177e223ed8773d9a3a8cc0f40b6fc6bc0816bdde90ed993ca6a90d5852af1",
+      "actual": "879177e223ed8773d9a3a8cc0f40b6fc6bc0816bdde90ed993ca6a90d5852af1",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/masq_formal_train.py",
+      "expected": "738dbf532940370cc61c9fb7204a3a2ba226f68887a929293b01379404a47f1b",
+      "actual": "738dbf532940370cc61c9fb7204a3a2ba226f68887a929293b01379404a47f1b",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/masq_paper_orchestrator.py",
+      "expected": "02a1c87d08705bd9e5168d2d1615b362272c685cfd0a9107d555df00bcc45174",
+      "actual": "02a1c87d08705bd9e5168d2d1615b362272c685cfd0a9107d555df00bcc45174",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/masq_paper_provenance.py",
+      "expected": "14a46071cbc6a099e79355e797fe22a59a4ef628375a0a14c55781221ef26db4",
+      "actual": "14a46071cbc6a099e79355e797fe22a59a4ef628375a0a14c55781221ef26db4",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/masq_verify_checkpoint.py",
+      "expected": "27da4d0a411e17b455fa8d3001b3ec2aaa11efcbe38ea9c7781533a32c20ad2d",
+      "actual": "27da4d0a411e17b455fa8d3001b3ec2aaa11efcbe38ea9c7781533a32c20ad2d",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/plot_robustness_final_main.py",
+      "expected": "5d8944bfcf3a6c8e15d8de5724a12e5b7e0dfd5be208e957497c88f88dba82fa",
+      "actual": "5d8944bfcf3a6c8e15d8de5724a12e5b7e0dfd5be208e957497c88f88dba82fa",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/plot_role_gap_stability.py",
+      "expected": "fbd6bb8476e958b064e162723749e06bba28f23d2a19e50fd35cf039577b42d2",
+      "actual": "fbd6bb8476e958b064e162723749e06bba28f23d2a19e50fd35cf039577b42d2",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/plot_role_gap_stabilization.py",
+      "expected": "b362c2bcee08d1d9d4e7afa8ecece83f4b74a8de3bebeb95d3e05072bfb5c0fd",
+      "actual": "b362c2bcee08d1d9d4e7afa8ecece83f4b74a8de3bebeb95d3e05072bfb5c0fd",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/plot_roleproof_figures_modified_v3.py",
+      "expected": "2d8268730c72389a0338292219be757314488d5a1a914ec73a815f605a125261",
+      "actual": "2d8268730c72389a0338292219be757314488d5a1a914ec73a815f605a125261",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/run_compare_push165_close_tmux.sh",
+      "expected": "fda69a02fcd4f0eea443f856861a83dddcad3ffe5cb1fdf7a4b48099335d3fb0",
+      "actual": "fda69a02fcd4f0eea443f856861a83dddcad3ffe5cb1fdf7a4b48099335d3fb0",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/run_compare_push_showcase_gpu4.sh",
+      "expected": "98909d642c432f6319733ed02e8d9fc999fa1a6e99409934ae18dfbc261d9b0a",
+      "actual": "98909d642c432f6319733ed02e8d9fc999fa1a6e99409934ae18dfbc261d9b0a",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/run_compare_push_showcase_gpu4_stronger.sh",
+      "expected": "8971cfe012a73eea1fe4ac0dcb5284cf7b8d8ccccf286dbceb8b348c15a61411",
+      "actual": "8971cfe012a73eea1fe4ac0dcb5284cf7b8d8ccccf286dbceb8b348c15a61411",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/run_sim2real_safe_b2.sh",
+      "expected": "358dd938051b6ecd1ecd2f09df7330221d8b322a676f12fe65d817c7f23f7de9",
+      "actual": "358dd938051b6ecd1ecd2f09df7330221d8b322a676f12fe65d817c7f23f7de9",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/run_sim2real_safe_b2_formal.sh",
+      "expected": "a59cd18adee1fba4e292ca28ab9bd91e967383ae45c1ec545bc77c622567511b",
+      "actual": "a59cd18adee1fba4e292ca28ab9bd91e967383ae45c1ec545bc77c622567511b",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/run_sim2real_safe_b2_quick_monitor.sh",
+      "expected": "9674df62e2ce9c83cf90e0182eddf8ce194d273f5b349949362fe04db8d6e577",
+      "actual": "9674df62e2ce9c83cf90e0182eddf8ce194d273f5b349949362fe04db8d6e577",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/select_sim2real_safe_b2.py",
+      "expected": "70cb73fc87415cc6986c2cf60a6cad0e0c97f77445960fb52d290b1ad7466560",
+      "actual": "70cb73fc87415cc6986c2cf60a6cad0e0c97f77445960fb52d290b1ad7466560",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/summarize_role_gap_3seed.py",
+      "expected": "9026aad874acd3d09e85d7c01f682eede5e06030b63bdc140187c1282ea23a88",
+      "actual": "9026aad874acd3d09e85d7c01f682eede5e06030b63bdc140187c1282ea23a88",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/summarize_sim2real_chain.py",
+      "expected": "a68fda91a4efff9523f44f9faa32e74ef68072ec9a74f6f54e417882aae37c1a",
+      "actual": "a68fda91a4efff9523f44f9faa32e74ef68072ec9a74f6f54e417882aae37c1a",
+      "training_core": false
+    },
+    {
+      "path": "/data1/tmp/masq_style_paper_20260907_031200/source_snapshot/repair_1788722268/scripts/summarize_sim2real_finetune.py",
+      "expected": "f19386497d4905f1976f3cabb3c47aed680b75a8a05ded737816676454d4b454",
+      "actual": "f19386497d4905f1976f3cabb3c47aed680b75a8a05ded737816676454d4b454",
+      "training_core": false
+    }
+  ],
+  "ours": [
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/__init__.py",
+      "expected": "6a255b7f9ad90ddb96036a32e711dfe4a49dcb26c9c2e8e891417ad9edecc8f6",
+      "actual": "6a255b7f9ad90ddb96036a32e711dfe4a49dcb26c9c2e8e891417ad9edecc8f6",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/envs/__init__.py",
+      "expected": "a37479d8cf191a46bd8d84478cdd4b3293a8e183438632359a2390da33b611eb",
+      "actual": "a37479d8cf191a46bd8d84478cdd4b3293a8e183438632359a2390da33b611eb",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/envs/base/base_config.py",
+      "expected": "0597eabb0aa9422240ea408e7bd3aa0ebc9ec36cc781d1e5fb26773ca3579362",
+      "actual": "0597eabb0aa9422240ea408e7bd3aa0ebc9ec36cc781d1e5fb26773ca3579362",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/envs/base/base_task.py",
+      "expected": "cb90416518aa40449d7ba7c186b863799c5cb2dd69e7cc2ac44763c1691d2dfd",
+      "actual": "cb90416518aa40449d7ba7c186b863799c5cb2dd69e7cc2ac44763c1691d2dfd",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/envs/base/legged_robot.py",
+      "expected": "99b681175c78bb21ac90fca30cc84d013ba12648ff3d794d1da08a2fdc9f32d5",
+      "actual": "99b681175c78bb21ac90fca30cc84d013ba12648ff3d794d1da08a2fdc9f32d5",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/envs/base/legged_robot_config.py",
+      "expected": "619bb6bba15e3b20421efced99e0db1d445ed028a846ee7dc8f619a80eece6c7",
+      "actual": "619bb6bba15e3b20421efced99e0db1d445ed028a846ee7dc8f619a80eece6c7",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/envs/go2/go2_config.py",
+      "expected": "3b342183b5433d903a8d13b7c437fff3e611161f853a36193f82a1e40e915781",
+      "actual": "3b342183b5433d903a8d13b7c437fff3e611161f853a36193f82a1e40e915781",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/envs/go2/go2_config_mappo.py",
+      "expected": "1874a8be1f0edfceca3fc61adf542114b42b7f5b01c88df129ddbed777d785a3",
+      "actual": "1874a8be1f0edfceca3fc61adf542114b42b7f5b01c88df129ddbed777d785a3",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/envs/go2/go2_env.py",
+      "expected": "aa75a4b8a0b30c8438d53e8fb7c8b40a6c269e30f3798878220736398cd9ef9e",
+      "actual": "aa75a4b8a0b30c8438d53e8fb7c8b40a6c269e30f3798878220736398cd9ef9e",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/envs/go2/go2_env_mappo.py",
+      "expected": "aa800784aa47277a6162b92ec8ec1f06f8bbcc0b15a8fb198f567e80a47d036b",
+      "actual": "aa800784aa47277a6162b92ec8ec1f06f8bbcc0b15a8fb198f567e80a47d036b",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/scripts/eval_mappo_robustness.py",
+      "expected": "91a0e108b1d238d85e83736e856a9cdcc4125197a9d1bc7194427ba6d022fe4e",
+      "actual": "91a0e108b1d238d85e83736e856a9cdcc4125197a9d1bc7194427ba6d022fe4e",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/scripts/play_mappo.py",
+      "expected": "f9e6080e92ff4e61d6a8ccdaa3e90277677c30d34b0b8993129418d602222bef",
+      "actual": "f9e6080e92ff4e61d6a8ccdaa3e90277677c30d34b0b8993129418d602222bef",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/scripts/train_mappo.py",
+      "expected": "fad71ea0cc6d3be2bc756f0b24b5d8890c62f2d2d2ef36aaf40538c984cda97f",
+      "actual": "fad71ea0cc6d3be2bc756f0b24b5d8890c62f2d2d2ef36aaf40538c984cda97f",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/utils/__init__.py",
+      "expected": "4377d4cc7058eca2e8c169b7cc024cf5d59343f5e747d1bce6c7474bb7da5dd5",
+      "actual": "4377d4cc7058eca2e8c169b7cc024cf5d59343f5e747d1bce6c7474bb7da5dd5",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/utils/helpers.py",
+      "expected": "f7b42c5ad68cb3fc024e9f30d633c727821020529bc9225c73c419dfa9d82fd8",
+      "actual": "f7b42c5ad68cb3fc024e9f30d633c727821020529bc9225c73c419dfa9d82fd8",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/utils/isaacgym_utils.py",
+      "expected": "95a3b10c4e0cd7254812c2a2cc2dfb4fb01e89d5a23fd233fcfdb922070200f8",
+      "actual": "95a3b10c4e0cd7254812c2a2cc2dfb4fb01e89d5a23fd233fcfdb922070200f8",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/utils/logger.py",
+      "expected": "14f72701f376ec0aab2d1f432de6c97a8b2d221aa39f6b90bd28edaa9282c852",
+      "actual": "14f72701f376ec0aab2d1f432de6c97a8b2d221aa39f6b90bd28edaa9282c852",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/utils/math.py",
+      "expected": "4b2d840dd02515e236ce0cc9b21f4e0a049cb9e22a203ba93f3f253a9bd7691d",
+      "actual": "4b2d840dd02515e236ce0cc9b21f4e0a049cb9e22a203ba93f3f253a9bd7691d",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/utils/task_registry.py",
+      "expected": "28c56494561a002dd989efbb8b39a85ae347b1e6ee02c142bf3158dfb0268c6d",
+      "actual": "28c56494561a002dd989efbb8b39a85ae347b1e6ee02c142bf3158dfb0268c6d",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/legged_gym/utils/terrain.py",
+      "expected": "4ccfbf2dcb9d26473d06891387b4c69854e5df75c410bb42a936cf2587d60c45",
+      "actual": "4ccfbf2dcb9d26473d06891387b4c69854e5df75c410bb42a936cf2587d60c45",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/base.dae",
+      "expected": "e52bebbb5c7ff1f6aedee620c9b5b349f6e965360ecc63a9bb743eeff2d0be64",
+      "actual": "e52bebbb5c7ff1f6aedee620c9b5b349f6e965360ecc63a9bb743eeff2d0be64",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/calf.dae",
+      "expected": "29872fa1a435b92bc2b395fdfa7f0aee26101db3c494681896bd4ef24ee7883c",
+      "actual": "29872fa1a435b92bc2b395fdfa7f0aee26101db3c494681896bd4ef24ee7883c",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/calf_mirror.dae",
+      "expected": "79c66be7ed06760bd5001c067a1fb0ac517f639d8b1a5f89be471903b3f359e1",
+      "actual": "79c66be7ed06760bd5001c067a1fb0ac517f639d8b1a5f89be471903b3f359e1",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/foot.dae",
+      "expected": "ffbd95fd641866ce9bd277aa249b92dafc9148d70131fa2c52709a35ce5b710b",
+      "actual": "ffbd95fd641866ce9bd277aa249b92dafc9148d70131fa2c52709a35ce5b710b",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/hip.dae",
+      "expected": "8735e10617afe252cef0844c1d139d15bc6d4c653660d742fea9fe05c2704d8f",
+      "actual": "8735e10617afe252cef0844c1d139d15bc6d4c653660d742fea9fe05c2704d8f",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/thigh.dae",
+      "expected": "a622381ae308897ff143b8bbf02f075457c342b22984205040424a5a983246fa",
+      "actual": "a622381ae308897ff143b8bbf02f075457c342b22984205040424a5a983246fa",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/thigh_mirror.dae",
+      "expected": "c7bae0b0565c2aa4b7cc15a538d795e9153e0f10c821cc18429e92693172bdc6",
+      "actual": "c7bae0b0565c2aa4b7cc15a538d795e9153e0f10c821cc18429e92693172bdc6",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/urdf/go2.urdf",
+      "expected": "4f306754e9b3d73930ac8362aa456eb8912f2e886665618e7eced9627c1704a4",
+      "actual": "4f306754e9b3d73930ac8362aa456eb8912f2e886665618e7eced9627c1704a4",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/rsl_rl_marl/__init__.py",
+      "expected": "e997efbe82d7b9aba19002733286fa7fae303f0cd5458cb273308315aea4a95f",
+      "actual": "e997efbe82d7b9aba19002733286fa7fae303f0cd5458cb273308315aea4a95f",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/rsl_rl_marl/algorithms/__init__.py",
+      "expected": "ea3cc328774369c6a051fb91cc5fdd63ab691d62ea236ddc385b318dda6ae7ce",
+      "actual": "ea3cc328774369c6a051fb91cc5fdd63ab691d62ea236ddc385b318dda6ae7ce",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/rsl_rl_marl/algorithms/mappo.py",
+      "expected": "6bf879ca09be8a73ee1258760120effd315b7a567dd1afeeb2b1b9f56d471f97",
+      "actual": "6bf879ca09be8a73ee1258760120effd315b7a567dd1afeeb2b1b9f56d471f97",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/rsl_rl_marl/modules/__init__.py",
+      "expected": "3cafccebb59434913e2f01a995997dfe54473b288ca576be953a2a010977838a",
+      "actual": "3cafccebb59434913e2f01a995997dfe54473b288ca576be953a2a010977838a",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/rsl_rl_marl/modules/multi_agent_actor_critic.py",
+      "expected": "7bda18abf0dd505bc9ae342392b68b2dd178248381dcd0a5c7525dda412c6f7c",
+      "actual": "7bda18abf0dd505bc9ae342392b68b2dd178248381dcd0a5c7525dda412c6f7c",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/rsl_rl_marl/runners/__init__.py",
+      "expected": "7480245ebf189d75852e66812829aa2248d1c662e0dd4f49b8cb73fb09728038",
+      "actual": "7480245ebf189d75852e66812829aa2248d1c662e0dd4f49b8cb73fb09728038",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/rsl_rl_marl/runners/mappo_on_policy_runner.py",
+      "expected": "60abfbdb5107cf2b79f4b13a31c26b392bc88b9707360f3869b83e600127c2e0",
+      "actual": "60abfbdb5107cf2b79f4b13a31c26b392bc88b9707360f3869b83e600127c2e0",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/rsl_rl_marl/storage/__init__.py",
+      "expected": "e471bd672a33c12324e672ac3d6ee30d8f2a13803ff37650b595b487db093aaf",
+      "actual": "e471bd672a33c12324e672ac3d6ee30d8f2a13803ff37650b595b487db093aaf",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/rsl_rl_marl/storage/multi_agent_rollout_storage.py",
+      "expected": "5d91de2259d44d335c084c49f3b86f253217ac914181cea1f0628c7c8e5a5efa",
+      "actual": "5d91de2259d44d335c084c49f3b86f253217ac914181cea1f0628c7c8e5a5efa",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/rsl_rl_marl/utils/__init__.py",
+      "expected": "adce4271621566cd0c81d8331dcc9b1e659072d2fddc83ffbcafdbb3f5cfaf3e",
+      "actual": "adce4271621566cd0c81d8331dcc9b1e659072d2fddc83ffbcafdbb3f5cfaf3e",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/rsl_rl_marl/utils/action_routing.py",
+      "expected": "49bb8b9740f2a9e74fc6e40352d97d4ec05a0acc2bc457102bb99a999edd0400",
+      "actual": "49bb8b9740f2a9e74fc6e40352d97d4ec05a0acc2bc457102bb99a999edd0400",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/rsl_rl_marl/utils/reproducibility.py",
+      "expected": "1fcfb01541b9a900c6ff1ec299c2574ab91f94c964c8cf9d46f59f60eee4c90a",
+      "actual": "1fcfb01541b9a900c6ff1ec299c2574ab91f94c964c8cf9d46f59f60eee4c90a",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/rsl_rl_marl/utils/reward_allocation.py",
+      "expected": "406cc1158406a835e0ca77fc3b8e745b4aee504ccc57aba48959a037f90e7802",
+      "actual": "406cc1158406a835e0ca77fc3b8e745b4aee504ccc57aba48959a037f90e7802",
+      "training_core": true
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/configs/paper_final.yaml",
+      "expected": "0797681f5a5175d466429afc97b43f7f2869f7ab356ce054f682aed9f813957b",
+      "actual": "0797681f5a5175d466429afc97b43f7f2869f7ab356ce054f682aed9f813957b",
+      "training_core": false
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/configs/reward_allocation_full.yaml",
+      "expected": "2cbb7015a24da75ca2332c1ef1e88892d5355d44afe83716a88523402b069b56",
+      "actual": "2cbb7015a24da75ca2332c1ef1e88892d5355d44afe83716a88523402b069b56",
+      "training_core": false
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/scripts/activate_paper_environment.sh",
+      "expected": "6575641aef5ba80979d0601073653681fb46656fc48609ff055788df6ae041fb",
+      "actual": "6575641aef5ba80979d0601073653681fb46656fc48609ff055788df6ae041fb",
+      "training_core": false
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/scripts/estimate_reward_allocation_storage.py",
+      "expected": "1fe2d546f1b4436e14b49880c742fa4276d3bd15899863df1fccc9c4ba924ddd",
+      "actual": "1fe2d546f1b4436e14b49880c742fa4276d3bd15899863df1fccc9c4ba924ddd",
+      "training_core": false
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/scripts/finalize_reward_allocation_run.py",
+      "expected": "c19f1899aedb597f9dc17e71901fd703f91733f508f10bef1317877b98933a8e",
+      "actual": "c19f1899aedb597f9dc17e71901fd703f91733f508f10bef1317877b98933a8e",
+      "training_core": false
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/scripts/run_reward_allocation_full.sh",
+      "expected": "1b0fca9dd56b28de35abc9ea7fef7be563d74ff137a7da2bf1cc8d547b76f813",
+      "actual": "1b0fca9dd56b28de35abc9ea7fef7be563d74ff137a7da2bf1cc8d547b76f813",
+      "training_core": false
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/scripts/summarize_reward_allocation_full.py",
+      "expected": "7985535b052ae406f6c5516865432994841db65152bf3fe4a6c7dc6271c89222",
+      "actual": "7985535b052ae406f6c5516865432994841db65152bf3fe4a6c7dc6271c89222",
+      "training_core": false
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/scripts/train_paper_3seed.sh",
+      "expected": "5d7acdbd4918d85c77cfe0aecf742bd7cc6a4908b8ed69f6a7e9ffa42a826bed",
+      "actual": "5d7acdbd4918d85c77cfe0aecf742bd7cc6a4908b8ed69f6a7e9ffa42a826bed",
+      "training_core": false
+    },
+    {
+      "path": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/scripts/verify_paper_environment.py",
+      "expected": "9401d47daebad3f55984b094dee10ca1ce17f78e3aed0c39e9f92628973579af",
+      "actual": "9401d47daebad3f55984b094dee10ca1ce17f78e3aed0c39e9f92628973579af",
+      "training_core": false
+    }
+  ]
+}

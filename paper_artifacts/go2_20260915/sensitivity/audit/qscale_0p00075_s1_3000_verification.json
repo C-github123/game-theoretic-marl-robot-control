@@ -1,0 +1,12 @@
+{
+  "group": "QS_LOW",
+  "run_name": "qscale_0p00075_s1_3000",
+  "seed": "1",
+  "q_scale": "0.00075",
+  "kappa": "0.2",
+  "q_clip": "0.03",
+  "gpu": "0",
+  "status": "PASS",
+  "checkpoint_sha256": "e8955dd8a674239b8c4f48de88b3846857e25053e897803ce0164304e4394193",
+  "checkpoint_iteration": 3000
+}

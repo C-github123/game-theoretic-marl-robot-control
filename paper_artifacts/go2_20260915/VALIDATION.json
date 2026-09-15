@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "comparison_evaluations_verified": 24,
+  "new_sensitivity_evaluations_verified": 72,
+  "reused_center_evaluations": 12,
+  "unique_sensitivity_configurations": 7,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "sample_sd_ddof": 1,
+  "original_main_table_reproduced": true
+}

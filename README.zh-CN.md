@@ -1,5 +1,12 @@
 # Unitree Go2 博弈式多智能体强化学习
 
+## Go2 最新论文实验（2026-09-15）
+
+[实验、表格和图](paper_artifacts/go2_20260915/README.md) · [完整论文压缩包与最终模型](https://github.com/C-github123/game-theoretic-marl-robot-control/releases/tag/go2-paper-20260915)
+
+统一 analytic-KL 的三种子 MASQ-style 四腿协作 baseline 对比，以及 q_scale / kappa / q_clip 的七配置 sensitivity。引用表格前请阅读指标口径和实验限制。
+
+
 [English](README.md)
 
 本仓库提供 Unitree Go2 双角色 MAPPO 的训练、播放、评估和指标检查代码，仿真平台为

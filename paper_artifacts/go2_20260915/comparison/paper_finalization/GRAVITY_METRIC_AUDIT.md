@@ -1,0 +1,1 @@
+公共 per_step_metrics.csv 保存 pitch_square=mean(projected_gravity_x^2)，可复核 RMS；没有全体环境逐步的 signed projected_gravity_x 均值。固定环境 0–15 的间歇 RPY 及 push 时 env0 的单点 gravity 不能补足全体样本的一阶矩。故不补造全体 gravity-x 的均值与围绕均值的标准差，不用 std(RMS_t) 替代 std(g_x)。本轮只报告实际 projected-gravity-x RMS；该量无量纲，不是 roll RMS 或真实 pitch 角 RMS。

@@ -1,5 +1,12 @@
 # Game-theoretic MARL for Unitree Go2
 
+## Go2 analytic-KL comparison and sensitivity (2026-09-15)
+
+[Selected paper artifacts](paper_artifacts/go2_20260915/README.md) · [Full paper ZIP and final models](https://github.com/C-github123/game-theoretic-marl-robot-control/releases/tag/go2-paper-20260915)
+
+Includes the three-seed MASQ-style four-leg cooperative baseline comparison and the seven-configuration q_scale / kappa / q_clip sensitivity experiment. See the linked protocol and limitations before using the tables.
+
+
 [中文教程](README.zh-CN.md)
 
 This repository provides the training, playback, evaluation, and metric-inspection code for

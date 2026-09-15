@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "offline_only": true,
+  "new_training_runs": 0,
+  "new_simulation_evaluations": 0,
+  "checkpoint_selection_changed": false,
+  "original_files_unchanged": 956,
+  "original_manifest_entries_verified": 896,
+  "per_seed_rows": 48,
+  "analytic_main_rows": 8,
+  "sensitivity_contrast_rows": 96,
+  "mean_sd_ddof": 1,
+  "full_manuscript_located": false,
+  "existing_paper_fragments_located": 13,
+  "unresolved": [
+    "failed env24/135 exact initial samples and per-reset states unavailable",
+    "full-population signed gravity-x first moment unavailable",
+    "analytic allocation causal contrast not performed"
+  ],
+  "created_at_unix": 1788807618.962278
+}

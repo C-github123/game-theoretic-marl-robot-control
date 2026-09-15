@@ -1,0 +1,13 @@
+method,seed,controller,recorded_minibatches,first_floor_after_schedule,first_departure_after_floor,fraction_updates_using_floor,fraction_schedule_outputs_at_floor,decision_disagreement_fraction,bounded_lr_output_disagreement_fraction,proxy_decrease_analytic_hold_or_increase_fraction,analytic_decrease_proxy_hold_or_increase_fraction
+masq,1,analytic_kl_v1,60000,"{""iteration"": 63, ""epoch"": 5, ""minibatch_index"": 4, ""global_minibatch"": 1260}","{""iteration"": 64, ""epoch"": 1, ""minibatch_index"": 1, ""global_minibatch"": 1261}",0.18855,0.1885666666666666,0.47683333333333328,0.47084999999999999,0.42831666666666668,0
+masq,1,legacy_abs_logratio_v1,0,unrecorded; first iteration end at floor,unrecorded,,,,,,
+masq,2,analytic_kl_v1,60000,"{""iteration"": 143, ""epoch"": 5, ""minibatch_index"": 4, ""global_minibatch"": 2860}","{""iteration"": 144, ""epoch"": 1, ""minibatch_index"": 1, ""global_minibatch"": 2861}",0.19114999999999999,0.1911666666666666,0.39081666666666659,0.38850000000000001,0.33005000000000001,0
+masq,2,legacy_abs_logratio_v1,0,unrecorded; first iteration end at floor,unrecorded,,,,,,
+masq,3,analytic_kl_v1,60000,"{""iteration"": 116, ""epoch"": 4, ""minibatch_index"": 2, ""global_minibatch"": 2314}","{""iteration"": 117, ""epoch"": 1, ""minibatch_index"": 1, ""global_minibatch"": 2321}",0.15276666666666661,0.15276666666666661,0.41553333333333331,0.41448333333333331,0.33368333333333328,0
+masq,3,legacy_abs_logratio_v1,0,unrecorded; first iteration end at floor,unrecorded,,,,,,
+ours,1,analytic_kl_v1,60000,"{""iteration"": 321, ""epoch"": 4, ""minibatch_index"": 4, ""global_minibatch"": 6416}","{""iteration"": 322, ""epoch"": 1, ""minibatch_index"": 1, ""global_minibatch"": 6421}",0.0025166666666665998,0.0025166666666665998,0.85568333333333335,0.85543333333333338,0.85293333333333332,0
+ours,1,legacy_abs_logratio_v1,0,unrecorded; first iteration end at floor,unrecorded,,,,,,
+ours,2,analytic_kl_v1,60000,"{""iteration"": 400, ""epoch"": 4, ""minibatch_index"": 4, ""global_minibatch"": 7996}","{""iteration"": 401, ""epoch"": 1, ""minibatch_index"": 1, ""global_minibatch"": 8001}",0.0012833333333333,0.0012833333333333,0.86114999999999997,0.8609,0.85936666666666661,0
+ours,2,legacy_abs_logratio_v1,0,unrecorded; first iteration end at floor,unrecorded,,,,,,
+ours,3,analytic_kl_v1,60000,"{""iteration"": 484, ""epoch"": 4, ""minibatch_index"": 4, ""global_minibatch"": 9676}","{""iteration"": 485, ""epoch"": 1, ""minibatch_index"": 1, ""global_minibatch"": 9681}",0.0014499999999999999,0.0014499999999999999,0.86173333333333335,0.86143333333333338,0.86003333333333332,0
+ours,3,legacy_abs_logratio_v1,0,unrecorded; first iteration end at floor,unrecorded,,,,,,

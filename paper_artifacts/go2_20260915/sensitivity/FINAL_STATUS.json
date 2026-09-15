@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "stage": "evaluations_and_tables_verified",
+  "training_runs": 21,
+  "center_runs_reused": 3,
+  "new_training_runs": 0,
+  "previously_trained_noncenter_runs": 18,
+  "new_evaluations": 72,
+  "center_evaluations_reused": 12,
+  "training_seeds": [
+    1,
+    2,
+    3
+  ],
+  "configurations": 7,
+  "checkpoint_iteration": 3000,
+  "qclip_duplicate_checkpoints_disclosed": true
+}

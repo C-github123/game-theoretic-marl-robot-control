@@ -1,0 +1,550 @@
+{
+  "nominal": {
+    "init_state": {
+      "ang_vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "default_joint_angles": {
+        "FL_hip_joint": 0.1,
+        "RL_hip_joint": 0.1,
+        "FR_hip_joint": -0.1,
+        "RR_hip_joint": -0.1,
+        "FL_thigh_joint": 0.8,
+        "RL_thigh_joint": 1.0,
+        "FR_thigh_joint": 0.8,
+        "RR_thigh_joint": 1.0,
+        "FL_calf_joint": -1.5,
+        "RL_calf_joint": -1.5,
+        "FR_calf_joint": -1.5,
+        "RR_calf_joint": -1.5
+      },
+      "lin_vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pos": [
+        0.0,
+        0.0,
+        0.42
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "domain_rand": {
+      "added_mass_range": [
+        -1.0,
+        1.0
+      ],
+      "friction_range": [
+        0.5,
+        1.25
+      ],
+      "max_push_vel_xy": 1.0,
+      "push_interval": 751.0,
+      "push_interval_s": 15,
+      "push_robots": false,
+      "randomize_base_mass": false,
+      "randomize_friction": false
+    },
+    "noise": {
+      "add_noise": false,
+      "noise_level": 1.0,
+      "noise_scales": {
+        "ang_vel": 0.2,
+        "dof_pos": 0.01,
+        "dof_vel": 1.5,
+        "gravity": 0.05,
+        "height_measurements": 0.1,
+        "lin_vel": 0.1
+      }
+    },
+    "terrain": {
+      "mesh_type": "plane",
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0
+    },
+    "actual_ground": {
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0,
+      "restitution": 0.0,
+      "add_ground_return_observed": true
+    },
+    "robot_shape_friction_env0_only": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "fixed_detailed_state_env_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "termination_counts": {
+      "fall_count": 22.0,
+      "negative_roll_count": 0.0,
+      "positive_roll_count": 19.0,
+      "pitch_count": 0.0,
+      "contact_count": 3.0,
+      "other_count": 0.0,
+      "timeout_count": 0.0,
+      "early_negative_roll_count": 0.0
+    },
+    "actual_failed_env_initial_state": "not recorded",
+    "failed_env_mass_shape_readback": "not recorded"
+  },
+  "low_friction": {
+    "init_state": {
+      "ang_vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "default_joint_angles": {
+        "FL_hip_joint": 0.1,
+        "RL_hip_joint": 0.1,
+        "FR_hip_joint": -0.1,
+        "RR_hip_joint": -0.1,
+        "FL_thigh_joint": 0.8,
+        "RL_thigh_joint": 1.0,
+        "FR_thigh_joint": 0.8,
+        "RR_thigh_joint": 1.0,
+        "FL_calf_joint": -1.5,
+        "RL_calf_joint": -1.5,
+        "FR_calf_joint": -1.5,
+        "RR_calf_joint": -1.5
+      },
+      "lin_vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pos": [
+        0.0,
+        0.0,
+        0.42
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "domain_rand": {
+      "added_mass_range": [
+        -1.0,
+        1.0
+      ],
+      "friction_range": [
+        0.5,
+        1.25
+      ],
+      "max_push_vel_xy": 1.0,
+      "push_interval": 751.0,
+      "push_interval_s": 15,
+      "push_robots": false,
+      "randomize_base_mass": false,
+      "randomize_friction": false
+    },
+    "noise": {
+      "add_noise": false,
+      "noise_level": 1.0,
+      "noise_scales": {
+        "ang_vel": 0.2,
+        "dof_pos": 0.01,
+        "dof_vel": 1.5,
+        "gravity": 0.05,
+        "height_measurements": 0.1,
+        "lin_vel": 0.1
+      }
+    },
+    "terrain": {
+      "mesh_type": "plane",
+      "static_friction": 0.35,
+      "dynamic_friction": 0.3
+    },
+    "actual_ground": {
+      "static_friction": 0.3499999940395355,
+      "dynamic_friction": 0.30000001192092896,
+      "restitution": 0.0,
+      "add_ground_return_observed": true
+    },
+    "robot_shape_friction_env0_only": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "fixed_detailed_state_env_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "termination_counts": {
+      "fall_count": 97.0,
+      "negative_roll_count": 0.0,
+      "positive_roll_count": 87.0,
+      "pitch_count": 0.0,
+      "contact_count": 10.0,
+      "other_count": 0.0,
+      "timeout_count": 0.0,
+      "early_negative_roll_count": 0.0
+    },
+    "actual_failed_env_initial_state": "not recorded",
+    "failed_env_mass_shape_readback": "not recorded"
+  },
+  "push_disturbance": {
+    "init_state": {
+      "ang_vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "default_joint_angles": {
+        "FL_hip_joint": 0.1,
+        "RL_hip_joint": 0.1,
+        "FR_hip_joint": -0.1,
+        "RR_hip_joint": -0.1,
+        "FL_thigh_joint": 0.8,
+        "RL_thigh_joint": 1.0,
+        "FR_thigh_joint": 0.8,
+        "RR_thigh_joint": 1.0,
+        "FL_calf_joint": -1.5,
+        "RL_calf_joint": -1.5,
+        "FR_calf_joint": -1.5,
+        "RR_calf_joint": -1.5
+      },
+      "lin_vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pos": [
+        0.0,
+        0.0,
+        0.42
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "domain_rand": {
+      "added_mass_range": [
+        -1.0,
+        1.0
+      ],
+      "friction_range": [
+        0.5,
+        1.25
+      ],
+      "max_push_vel_xy": 1.0,
+      "push_interval": 751.0,
+      "push_interval_s": 15,
+      "push_robots": false,
+      "randomize_base_mass": false,
+      "randomize_friction": false
+    },
+    "noise": {
+      "add_noise": false,
+      "noise_level": 1.0,
+      "noise_scales": {
+        "ang_vel": 0.2,
+        "dof_pos": 0.01,
+        "dof_vel": 1.5,
+        "gravity": 0.05,
+        "height_measurements": 0.1,
+        "lin_vel": 0.1
+      }
+    },
+    "terrain": {
+      "mesh_type": "plane",
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0
+    },
+    "actual_ground": {
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0,
+      "restitution": 0.0,
+      "add_ground_return_observed": true
+    },
+    "robot_shape_friction_env0_only": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "fixed_detailed_state_env_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "termination_counts": {
+      "fall_count": 22.0,
+      "negative_roll_count": 0.0,
+      "positive_roll_count": 20.0,
+      "pitch_count": 0.0,
+      "contact_count": 2.0,
+      "other_count": 0.0,
+      "timeout_count": 0.0,
+      "early_negative_roll_count": 0.0
+    },
+    "actual_failed_env_initial_state": "not recorded",
+    "failed_env_mass_shape_readback": "not recorded"
+  },
+  "command_change": {
+    "init_state": {
+      "ang_vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "default_joint_angles": {
+        "FL_hip_joint": 0.1,
+        "RL_hip_joint": 0.1,
+        "FR_hip_joint": -0.1,
+        "RR_hip_joint": -0.1,
+        "FL_thigh_joint": 0.8,
+        "RL_thigh_joint": 1.0,
+        "FR_thigh_joint": 0.8,
+        "RR_thigh_joint": 1.0,
+        "FL_calf_joint": -1.5,
+        "RL_calf_joint": -1.5,
+        "FR_calf_joint": -1.5,
+        "RR_calf_joint": -1.5
+      },
+      "lin_vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pos": [
+        0.0,
+        0.0,
+        0.42
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "domain_rand": {
+      "added_mass_range": [
+        -1.0,
+        1.0
+      ],
+      "friction_range": [
+        0.5,
+        1.25
+      ],
+      "max_push_vel_xy": 1.0,
+      "push_interval": 751.0,
+      "push_interval_s": 15,
+      "push_robots": false,
+      "randomize_base_mass": false,
+      "randomize_friction": false
+    },
+    "noise": {
+      "add_noise": false,
+      "noise_level": 1.0,
+      "noise_scales": {
+        "ang_vel": 0.2,
+        "dof_pos": 0.01,
+        "dof_vel": 1.5,
+        "gravity": 0.05,
+        "height_measurements": 0.1,
+        "lin_vel": 0.1
+      }
+    },
+    "terrain": {
+      "mesh_type": "plane",
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0
+    },
+    "actual_ground": {
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0,
+      "restitution": 0.0,
+      "add_ground_return_observed": true
+    },
+    "robot_shape_friction_env0_only": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "fixed_detailed_state_env_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "termination_counts": {
+      "fall_count": 96.0,
+      "negative_roll_count": 0.0,
+      "positive_roll_count": 89.0,
+      "pitch_count": 0.0,
+      "contact_count": 9.0,
+      "other_count": 0.0,
+      "timeout_count": 0.0,
+      "early_negative_roll_count": 0.0
+    },
+    "actual_failed_env_initial_state": "not recorded",
+    "failed_env_mass_shape_readback": "not recorded"
+  }
+}

@@ -1,0 +1,103 @@
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Event summaries across three training seeds. Conditional times include successes only; counts and windows are fully specified in event results CSV. MASQ-L.}
+\label{tab:events-MASQ-L}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllll}
+\toprule
+group & scenario & metric & mean & sample\_sd \\
+\midrule
+MASQ-L & push\_disturbance & recovery\_time\_success\_mean\_seconds & 0.479678 & 0.088238 \\
+MASQ-L & push\_disturbance & recovery\_success\_count & 5008.0 & 3724.782812 \\
+MASQ-L & push\_disturbance & recovery\_failure\_count & 2160.0 & 3724.782812 \\
+MASQ-L & push\_disturbance & recovery\_censored\_count & 0.0 & 0.0 \\
+MASQ-L & command\_change & post\_switch\_tracking\_error & 0.190161 & 0.109487 \\
+MASQ-L & command\_change & actual\_window\_mean\_steps & 20.567259 & 7.677732 \\
+MASQ-L & command\_change & actual\_window\_min\_steps & 17.0 & 13.856406 \\
+MASQ-L & command\_change & actual\_window\_max\_steps & 25.0 & 0.0 \\
+MASQ-L & command\_change & partial\_window\_events & 4946.666667 & 8567.877995 \\
+MASQ-L & command\_change & conditional\_first\_threshold\_entry\_seconds & 0.030169 & 0.008525 \\
+MASQ-L & command\_change & settling\_success\_count & 9898.333333 & 8571.342155 \\
+MASQ-L & command\_change & settling\_excluded\_count & 4949.333333 & 8571.630786 \\
+MASQ-L & command\_change & settling\_censored\_count & 0.333333 & 0.57735 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Event summaries across three training seeds. Conditional times include successes only; counts and windows are fully specified in event results CSV. MASQ-K.}
+\label{tab:events-MASQ-K}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllll}
+\toprule
+group & scenario & metric & mean & sample\_sd \\
+\midrule
+MASQ-K & push\_disturbance & recovery\_time\_success\_mean\_seconds & 0.284745 & 0.010443 \\
+MASQ-K & push\_disturbance & recovery\_success\_count & 7167.666667 & 0.57735 \\
+MASQ-K & push\_disturbance & recovery\_failure\_count & 0.333333 & 0.57735 \\
+MASQ-K & push\_disturbance & recovery\_censored\_count & 0.0 & 0.0 \\
+MASQ-K & command\_change & post\_switch\_tracking\_error & 0.083283 & 0.005209 \\
+MASQ-K & command\_change & actual\_window\_mean\_steps & 24.99313 & 0.011899 \\
+MASQ-K & command\_change & actual\_window\_min\_steps & 17.0 & 13.856406 \\
+MASQ-K & command\_change & actual\_window\_max\_steps & 25.0 & 0.0 \\
+MASQ-K & command\_change & partial\_window\_events & 4.666667 & 8.082904 \\
+MASQ-K & command\_change & conditional\_first\_threshold\_entry\_seconds & 0.066049 & 0.039124 \\
+MASQ-K & command\_change & settling\_success\_count & 14843.333333 & 8.082904 \\
+MASQ-K & command\_change & settling\_excluded\_count & 4.666667 & 8.082904 \\
+MASQ-K & command\_change & settling\_censored\_count & 0.0 & 0.0 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Event summaries across three training seeds. Conditional times include successes only; counts and windows are fully specified in event results CSV. Ours-L.}
+\label{tab:events-Ours-L}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllll}
+\toprule
+group & scenario & metric & mean & sample\_sd \\
+\midrule
+Ours-L & push\_disturbance & recovery\_time\_success\_mean\_seconds & 0.435057 & 0.025855 \\
+Ours-L & push\_disturbance & recovery\_success\_count & 6855.0 & 119.411055 \\
+Ours-L & push\_disturbance & recovery\_failure\_count & 313.0 & 119.411055 \\
+Ours-L & push\_disturbance & recovery\_censored\_count & 0.0 & 0.0 \\
+Ours-L & command\_change & post\_switch\_tracking\_error & 0.083553 & 0.002582 \\
+Ours-L & command\_change & actual\_window\_mean\_steps & 25.0 & 0.0 \\
+Ours-L & command\_change & actual\_window\_min\_steps & 25.0 & 0.0 \\
+Ours-L & command\_change & actual\_window\_max\_steps & 25.0 & 0.0 \\
+Ours-L & command\_change & partial\_window\_events & 0.0 & 0.0 \\
+Ours-L & command\_change & conditional\_first\_threshold\_entry\_seconds & 0.049681 & 0.005995 \\
+Ours-L & command\_change & settling\_success\_count & 14848.0 & 0.0 \\
+Ours-L & command\_change & settling\_excluded\_count & 0.0 & 0.0 \\
+Ours-L & command\_change & settling\_censored\_count & 0.0 & 0.0 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Event summaries across three training seeds. Conditional times include successes only; counts and windows are fully specified in event results CSV. Ours-K.}
+\label{tab:events-Ours-K}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllll}
+\toprule
+group & scenario & metric & mean & sample\_sd \\
+\midrule
+Ours-K & push\_disturbance & recovery\_time\_success\_mean\_seconds & 0.29402 & 0.031282 \\
+Ours-K & push\_disturbance & recovery\_success\_count & 7168.0 & 0.0 \\
+Ours-K & push\_disturbance & recovery\_failure\_count & 0.0 & 0.0 \\
+Ours-K & push\_disturbance & recovery\_censored\_count & 0.0 & 0.0 \\
+Ours-K & command\_change & post\_switch\_tracking\_error & 0.074073 & 0.002724 \\
+Ours-K & command\_change & actual\_window\_mean\_steps & 25.0 & 0.0 \\
+Ours-K & command\_change & actual\_window\_min\_steps & 25.0 & 0.0 \\
+Ours-K & command\_change & actual\_window\_max\_steps & 25.0 & 0.0 \\
+Ours-K & command\_change & partial\_window\_events & 0.0 & 0.0 \\
+Ours-K & command\_change & conditional\_first\_threshold\_entry\_seconds & 0.04069 & 0.001195 \\
+Ours-K & command\_change & settling\_success\_count & 14848.0 & 0.0 \\
+Ours-K & command\_change & settling\_excluded\_count & 0.0 & 0.0 \\
+Ours-K & command\_change & settling\_censored\_count & 0.0 & 0.0 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

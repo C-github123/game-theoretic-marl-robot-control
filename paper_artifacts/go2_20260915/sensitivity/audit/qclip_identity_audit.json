@@ -1,0 +1,83 @@
+[
+  {
+    "group": "C0",
+    "seed": 1,
+    "q_clip": 0.03,
+    "checkpoint_sha256": "a63f19d7a5dddc1f21d80e7bda6480f068a5bcd1e863ab5954816d25f3ab7272",
+    "logged_clip_rate_samples": 2903,
+    "logged_clip_rate_max": 0.0,
+    "logged_clip_rate_nonzero_samples": 0
+  },
+  {
+    "group": "QC_LOW",
+    "seed": 1,
+    "q_clip": 0.015,
+    "checkpoint_sha256": "a63f19d7a5dddc1f21d80e7bda6480f068a5bcd1e863ab5954816d25f3ab7272",
+    "logged_clip_rate_samples": 2903,
+    "logged_clip_rate_max": 0.0,
+    "logged_clip_rate_nonzero_samples": 0
+  },
+  {
+    "group": "QC_HIGH",
+    "seed": 1,
+    "q_clip": 0.06,
+    "checkpoint_sha256": "a63f19d7a5dddc1f21d80e7bda6480f068a5bcd1e863ab5954816d25f3ab7272",
+    "logged_clip_rate_samples": 2903,
+    "logged_clip_rate_max": 0.0,
+    "logged_clip_rate_nonzero_samples": 0
+  },
+  {
+    "group": "C0",
+    "seed": 2,
+    "q_clip": 0.03,
+    "checkpoint_sha256": "1a3552b7777acf78eb0c4c48edf0cc659e979131f1c57c79f3147999195b830d",
+    "logged_clip_rate_samples": 2970,
+    "logged_clip_rate_max": 0.0,
+    "logged_clip_rate_nonzero_samples": 0
+  },
+  {
+    "group": "QC_LOW",
+    "seed": 2,
+    "q_clip": 0.015,
+    "checkpoint_sha256": "1a3552b7777acf78eb0c4c48edf0cc659e979131f1c57c79f3147999195b830d",
+    "logged_clip_rate_samples": 2970,
+    "logged_clip_rate_max": 0.0,
+    "logged_clip_rate_nonzero_samples": 0
+  },
+  {
+    "group": "QC_HIGH",
+    "seed": 2,
+    "q_clip": 0.06,
+    "checkpoint_sha256": "1a3552b7777acf78eb0c4c48edf0cc659e979131f1c57c79f3147999195b830d",
+    "logged_clip_rate_samples": 2970,
+    "logged_clip_rate_max": 0.0,
+    "logged_clip_rate_nonzero_samples": 0
+  },
+  {
+    "group": "C0",
+    "seed": 3,
+    "q_clip": 0.03,
+    "checkpoint_sha256": "a79ea398141cd6433c86353645f23b157e1d0cd59ebaca17230184b350d4677d",
+    "logged_clip_rate_samples": 2890,
+    "logged_clip_rate_max": 0.0,
+    "logged_clip_rate_nonzero_samples": 0
+  },
+  {
+    "group": "QC_LOW",
+    "seed": 3,
+    "q_clip": 0.015,
+    "checkpoint_sha256": "a79ea398141cd6433c86353645f23b157e1d0cd59ebaca17230184b350d4677d",
+    "logged_clip_rate_samples": 2890,
+    "logged_clip_rate_max": 0.0,
+    "logged_clip_rate_nonzero_samples": 0
+  },
+  {
+    "group": "QC_HIGH",
+    "seed": 3,
+    "q_clip": 0.06,
+    "checkpoint_sha256": "a79ea398141cd6433c86353645f23b157e1d0cd59ebaca17230184b350d4677d",
+    "logged_clip_rate_samples": 2890,
+    "logged_clip_rate_max": 0.0,
+    "logged_clip_rate_nonzero_samples": 0
+  }
+]

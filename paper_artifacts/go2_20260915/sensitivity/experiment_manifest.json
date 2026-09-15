@@ -1,0 +1,326 @@
+{
+  "experiment": "paper_go2_zero_sum_hparam_sensitivity_analytic_kl",
+  "protocol": "OFAT; 7 configurations; training seeds 1,2,3; no full factorial",
+  "default": {
+    "q_scale": 0.0015,
+    "kappa": 0.2,
+    "q_clip": 0.03
+  },
+  "configs": {
+    "C0": {
+      "q_scale": 0.0015,
+      "kappa": 0.2,
+      "q_clip": 0.03
+    },
+    "QS_LOW": {
+      "q_scale": 0.00075,
+      "kappa": 0.2,
+      "q_clip": 0.03
+    },
+    "QS_HIGH": {
+      "q_scale": 0.003,
+      "kappa": 0.2,
+      "q_clip": 0.03
+    },
+    "K_LOW": {
+      "q_scale": 0.0015,
+      "kappa": 0.1,
+      "q_clip": 0.03
+    },
+    "K_HIGH": {
+      "q_scale": 0.0015,
+      "kappa": 0.4,
+      "q_clip": 0.03
+    },
+    "QC_LOW": {
+      "q_scale": 0.0015,
+      "kappa": 0.2,
+      "q_clip": 0.015
+    },
+    "QC_HIGH": {
+      "q_scale": 0.0015,
+      "kappa": 0.2,
+      "q_clip": 0.06
+    }
+  },
+  "training": {
+    "robot": "Unitree Go2",
+    "simulator": "Isaac Gym GPU PhysX GPU pipeline",
+    "num_envs": 4096,
+    "num_steps_per_env": 24,
+    "iterations": 3000,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "initial_learning_rate": 0.001,
+    "learning_epochs": 5,
+    "mini_batches": 4,
+    "controller": "analytic_kl_v1"
+  },
+  "evaluation": {
+    "scenarios": [
+      "nominal",
+      "low_friction",
+      "push",
+      "command_change"
+    ],
+    "evaluation_seed": 1,
+    "num_envs": 512,
+    "measured_steps": 1500,
+    "deterministic": true
+  },
+  "runs": [
+    {
+      "group": "C0",
+      "seed": 1,
+      "run_name": "ours_analytic_kl_s1_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.2,
+        "q_clip": 0.03
+      },
+      "reused": true,
+      "checkpoint": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s1_3000/model_3000.pt"
+    },
+    {
+      "group": "C0",
+      "seed": 2,
+      "run_name": "ours_analytic_kl_s2_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.2,
+        "q_clip": 0.03
+      },
+      "reused": true,
+      "checkpoint": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s2_3000/model_3000.pt"
+    },
+    {
+      "group": "C0",
+      "seed": 3,
+      "run_name": "ours_analytic_kl_s3_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.2,
+        "q_clip": 0.03
+      },
+      "reused": true,
+      "checkpoint": "/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/ours_analytic_kl_s3_3000/model_3000.pt"
+    },
+    {
+      "group": "QS_LOW",
+      "seed": 1,
+      "run_name": "qscale_0p00075_s1_3000",
+      "configuration": {
+        "q_scale": 0.00075,
+        "kappa": 0.2,
+        "q_clip": 0.03
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s1_3000/model_3000.pt"
+    },
+    {
+      "group": "QS_LOW",
+      "seed": 2,
+      "run_name": "qscale_0p00075_s2_3000",
+      "configuration": {
+        "q_scale": 0.00075,
+        "kappa": 0.2,
+        "q_clip": 0.03
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s2_3000/model_3000.pt"
+    },
+    {
+      "group": "QS_LOW",
+      "seed": 3,
+      "run_name": "qscale_0p00075_s3_3000",
+      "configuration": {
+        "q_scale": 0.00075,
+        "kappa": 0.2,
+        "q_clip": 0.03
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00075_s3_3000/model_3000.pt"
+    },
+    {
+      "group": "QS_HIGH",
+      "seed": 1,
+      "run_name": "qscale_0p00300_s1_3000",
+      "configuration": {
+        "q_scale": 0.003,
+        "kappa": 0.2,
+        "q_clip": 0.03
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s1_3000/model_3000.pt"
+    },
+    {
+      "group": "QS_HIGH",
+      "seed": 2,
+      "run_name": "qscale_0p00300_s2_3000",
+      "configuration": {
+        "q_scale": 0.003,
+        "kappa": 0.2,
+        "q_clip": 0.03
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s2_3000/model_3000.pt"
+    },
+    {
+      "group": "QS_HIGH",
+      "seed": 3,
+      "run_name": "qscale_0p00300_s3_3000",
+      "configuration": {
+        "q_scale": 0.003,
+        "kappa": 0.2,
+        "q_clip": 0.03
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qscale_0p00300_s3_3000/model_3000.pt"
+    },
+    {
+      "group": "K_LOW",
+      "seed": 1,
+      "run_name": "kappa_0p10_s1_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.1,
+        "q_clip": 0.03
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s1_3000/model_3000.pt"
+    },
+    {
+      "group": "K_LOW",
+      "seed": 2,
+      "run_name": "kappa_0p10_s2_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.1,
+        "q_clip": 0.03
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s2_3000/model_3000.pt"
+    },
+    {
+      "group": "K_LOW",
+      "seed": 3,
+      "run_name": "kappa_0p10_s3_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.1,
+        "q_clip": 0.03
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p10_s3_3000/model_3000.pt"
+    },
+    {
+      "group": "K_HIGH",
+      "seed": 1,
+      "run_name": "kappa_0p40_s1_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.4,
+        "q_clip": 0.03
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s1_3000/model_3000.pt"
+    },
+    {
+      "group": "K_HIGH",
+      "seed": 2,
+      "run_name": "kappa_0p40_s2_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.4,
+        "q_clip": 0.03
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s2_3000/model_3000.pt"
+    },
+    {
+      "group": "K_HIGH",
+      "seed": 3,
+      "run_name": "kappa_0p40_s3_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.4,
+        "q_clip": 0.03
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/kappa_0p40_s3_3000/model_3000.pt"
+    },
+    {
+      "group": "QC_LOW",
+      "seed": 1,
+      "run_name": "qclip_0p015_s1_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.2,
+        "q_clip": 0.015
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s1_3000/model_3000.pt"
+    },
+    {
+      "group": "QC_LOW",
+      "seed": 2,
+      "run_name": "qclip_0p015_s2_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.2,
+        "q_clip": 0.015
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s2_3000/model_3000.pt"
+    },
+    {
+      "group": "QC_LOW",
+      "seed": 3,
+      "run_name": "qclip_0p015_s3_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.2,
+        "q_clip": 0.015
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p015_s3_3000/model_3000.pt"
+    },
+    {
+      "group": "QC_HIGH",
+      "seed": 1,
+      "run_name": "qclip_0p060_s1_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.2,
+        "q_clip": 0.06
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s1_3000/model_3000.pt"
+    },
+    {
+      "group": "QC_HIGH",
+      "seed": 2,
+      "run_name": "qclip_0p060_s2_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.2,
+        "q_clip": 0.06
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s2_3000/model_3000.pt"
+    },
+    {
+      "group": "QC_HIGH",
+      "seed": 3,
+      "run_name": "qclip_0p060_s3_3000",
+      "configuration": {
+        "q_scale": 0.0015,
+        "kappa": 0.2,
+        "q_clip": 0.06
+      },
+      "reused": false,
+      "checkpoint": "/data1/tmp/zero_sum_hparam_sensitivity_analytic_kl_20260909_112534/checkpoints/qclip_0p060_s3_3000/model_3000.pt"
+    }
+  ]
+}

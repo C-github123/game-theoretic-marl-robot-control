@@ -1,0 +1,7 @@
+from pathlib import Path
+import json
+R=Path('/data1/tmp/masq_ours_kl_controlled_20260907_212446');OLD=Path('/data1/tmp/masq_style_paper_20260907_031200');rows=[]
+for seed in [1,2,3]:
+ run=R/'checkpoints'/f'masq_analytic_kl_s{seed}_3000';a=json.loads((run/'gradient_audit.json').read_text());b=json.loads((OLD/'checkpoints'/f'masq_style_s{seed}_3000'/'gradient_audit.json').read_text());first=json.loads(next(open(run/'scheduler_minibatches.jsonl')))
+ rows.append({'seed':seed,'legacy_first_actor_update_l2':b['actor_update_norm'],'analytic_first_actor_update_l2':a['actor_update_norm'],'equal_at_logged_precision':a['actor_update_norm']==b['actor_update_norm'],'analytic_first_batch_kl':first['analytic_kl'],'legacy_proxy_on_first_analytic_batch':first['legacy_abs_logratio'],'actual_first_update_lr':first['actual_lr_before']})
+(R/'audit/first_actual_update_comparison.json').write_text(json.dumps({'rows':rows,'interpretation':'Same first actual update norm supports preserved initialization/update order, but historical initial parameters were not saved, so does not establish bitwise-equivalent initial states or trajectories.','first_batch_roundoff':'KL around 1e-15: same parameter state evaluated at different rollout/minibatch batch shapes may differ in float32 means by roundoff. No epsilon was added, no clamping was applied, and mandated 0<stat increase condition remains unchanged.'},indent=2)+'\n')

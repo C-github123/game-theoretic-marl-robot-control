@@ -1,0 +1,2 @@
+group,training_seed,evaluation_seed,scenario,environment_id,event_id,push_step,end_step,outcome,recovery_time_steps,recovery_time_seconds,failure_reason,checkpoint_path,checkpoint_sha256,protocol_version
+masq_analytic_kl_v1,2,1,push_disturbance,24,24,101,106,failure,6,0.1199999973177909,fall,/data1/tmp/masq_ours_kl_controlled_20260907_212446/checkpoints/masq_analytic_kl_s2_3000/model_3000.pt,f11d037edc1c17ef89b98319c7565e77a0bf243fb8d55b8028cd26c963c5f400,reward-allocation-evaluation-v2.0.0

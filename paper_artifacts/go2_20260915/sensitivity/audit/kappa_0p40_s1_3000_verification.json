@@ -1,0 +1,12 @@
+{
+  "group": "K_HIGH",
+  "run_name": "kappa_0p40_s1_3000",
+  "seed": "1",
+  "q_scale": "0.0015",
+  "kappa": "0.4",
+  "q_clip": "0.03",
+  "gpu": "4",
+  "status": "PASS",
+  "checkpoint_sha256": "dc6f087b225c16b2bfe7f0ae640f2593ae3a5a3a54b232dd70a0fd26d6cdef96",
+  "checkpoint_iteration": 3000
+}

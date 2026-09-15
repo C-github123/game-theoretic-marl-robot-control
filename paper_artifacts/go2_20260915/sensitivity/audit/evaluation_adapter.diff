@@ -1,0 +1,39 @@
+--- controlled_eval.py
++++ sensitivity_eval.py
+@@ -64,20 +64,24 @@
+     scenario = options.scenario
+     seed = options.training_seed
+     assert seed in (1, 2, 3)
+-    output = root / 'eval' / (METHOD + '_' + MODE) / f'seed_{seed}' / scenario
++    output = root / 'eval' / os.environ['SENS_GROUP'] / f'seed_{seed}' / scenario
+     output.mkdir(parents=True, exist_ok=True)
+     runtime_sources = json.loads((root/'audit/source_freeze.json').read_text())
+     code_hash = sha256(root/'audit/source_freeze.json')
+     atomic_json(output/'source_manifest.json', {'code_hash':code_hash,'files':runtime_sources})
+-    run = root / 'checkpoints' / f'{METHOD}_analytic_kl_s{seed}_3000'
++    run = Path(os.environ['SENS_RUN'])
+     checkpoint = run / 'model_3000.pt'
+-    verification = json.loads((run / 'checkpoint_verification.json').read_text())
++    verification = json.loads((root / 'audit' / (run.name + '_verification.json')).read_text())
+     assert verification['status'] == 'PASS' and verification['checkpoint_sha256'] == sha256(checkpoint)
+     sys.argv = [sys.argv[0], '--task', ('go2_masq' if METHOD=='masq' else 'go2_mappo'), '--headless', '--seed', '1',
+                 '--num_envs', '512', '--sim_device', 'cuda:0', '--rl_device', 'cuda:0']
+     args = get_args()
+     torch.set_num_threads(4)
+     env_cfg, train_cfg = frozen_configs(1)
++    params = json.loads((run / 'controlled_resolved_config.json').read_text())
++    env_cfg.rewards_mappo.adv_q_scale = params['q_scale']
++    env_cfg.rewards_mappo.kappa = params['kappa']
++    env_cfg.rewards_mappo.q_clip = params['q_clip']
+     if scenario == 'command_change':
+         v3.configure_formal_command_change_env(env_cfg)
+     else:
+@@ -105,7 +109,7 @@
+     env.training = False
+     assert env.num_envs == 512 and env.max_episode_length == 1502
+     assert math.isclose(float(env.dt), 0.02, abs_tol=1e-8)
+-    metadata = {'group': METHOD + '_' + MODE, 'method': METHOD, 'controller_mode': MODE, 'training_seed': seed, 'evaluation_seed': 1,
++    metadata = {'group': os.environ['SENS_GROUP'], 'method': METHOD, 'controller_mode': MODE, 'training_seed': seed, 'evaluation_seed': 1,
+                 'scenario': scenario, 'checkpoint_path': str(checkpoint), 'checkpoint_sha256': sha256(checkpoint)}
+     if scenario == 'command_change':
+         protocol = json.loads((FROZEN_RUN / 'evaluation_command_v3/runs/proposed_zero_sum/seed_1/command_change/resolved_protocol.json').read_text())

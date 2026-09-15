@@ -1,0 +1,90 @@
+{
+  "method": "masq",
+  "training_seed": 1,
+  "controller_mode": "analytic_kl_v1",
+  "iteration": 1,
+  "epoch": 2,
+  "minibatch_index": 2,
+  "global_minibatch": 6,
+  "optimizer_policy_identity": [
+    "actor",
+    "critic"
+  ],
+  "actual_lr_before": 0.001,
+  "actual_lr_after": 0.0015,
+  "analytic_kl": 0.003224922108811802,
+  "legacy_abs_logratio": 0.059398092329502106,
+  "policies": {
+    "FL": {
+      "analytic_kl": 0.003415082228883433,
+      "kl_per_dim": [
+        0.0011000712399769868,
+        0.0004222256125119829,
+        0.0018927853763944626
+      ],
+      "kl_per_dim_mean": 0.0011383607429611441,
+      "dimensions": 3,
+      "legacy_abs_logratio": 0.061094045639038086
+    },
+    "FR": {
+      "analytic_kl": 0.00386990513199054,
+      "kl_per_dim": [
+        0.0007785664239995617,
+        0.000557208237720141,
+        0.0025341304702708365
+      ],
+      "kl_per_dim_mean": 0.0012899683773301797,
+      "dimensions": 3,
+      "legacy_abs_logratio": 0.0659414753317833
+    },
+    "RL": {
+      "analytic_kl": 0.0025360333129146578,
+      "kl_per_dim": [
+        0.0006244944155435635,
+        0.0005219684707234481,
+        0.001389570426647646
+      ],
+      "kl_per_dim_mean": 0.0008453444376382192,
+      "dimensions": 3,
+      "legacy_abs_logratio": 0.0526050329208374
+    },
+    "RR": {
+      "analytic_kl": 0.003078667761458577,
+      "kl_per_dim": [
+        0.0007353526445227001,
+        0.0004794295021494663,
+        0.0018638856147864106
+      ],
+      "kl_per_dim_mean": 0.001026222587152859,
+      "dimensions": 3,
+      "legacy_abs_logratio": 0.057951800525188446
+    }
+  },
+  "desired_kl": 0.01,
+  "actual_schedule_decision": "increase",
+  "shadow_schedule_decision": "decrease",
+  "analytic_decision": "increase",
+  "proxy_decision": "decrease",
+  "optimizers": {
+    "actor": {
+      "lr_used": [
+        0.001
+      ],
+      "step_counters": [
+        6
+      ],
+      "update_l2": 0.15640178322792053,
+      "preclip_gradient_norm": 0.03879211097955704
+    },
+    "critic": {
+      "lr_used": [
+        0.001
+      ],
+      "step_counters": [
+        6
+      ],
+      "update_l2": 0.1536763459444046,
+      "preclip_gradient_norm": 0.18236583471298218
+    }
+  }
+}

@@ -1,0 +1,17 @@
+group,scenario,observed_length_steps_mean,observed_length_steps_sample_sd
+MASQ-L,nominal,1006.447997629778,852.32616012921301
+MASQ-L,low_friction,1007.4295498737556,853.15704592572683
+MASQ-L,push_disturbance,989.54205603819355,837.60636608803634
+MASQ-L,command_change,1006.4600694435599,852.30525116516355
+MASQ-K,nominal,1479.4007490636704,35.678949219583551
+MASQ-K,low_friction,1420.3612479474548,137.93836480638839
+MASQ-K,push_disturbance,1479.4007490636704,35.678949219583551
+MASQ-K,command_change,1421.0526315789473,136.74085322912191
+Ours-L,nominal,1500,0
+Ours-L,low_friction,1500,0
+Ours-L,push_disturbance,934.66295778798622,152.62479757689812
+Ours-L,command_change,1500,0
+Ours-K,nominal,1500,0
+Ours-K,low_friction,1500,0
+Ours-K,push_disturbance,1500,0
+Ours-K,command_change,1500,0

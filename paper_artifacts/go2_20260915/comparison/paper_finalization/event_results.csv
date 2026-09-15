@@ -1,0 +1,53 @@
+group,scenario,metric,mean,sample_sd,n_training_seeds,sum_across_seeds,event_denominator_per_seed,event_denominator_three_seeds,definition
+MASQ-L,push_disturbance,recovery_time_success_mean_seconds,0.47967834905702794,0.088238261501858428,3,,7168,21504,success-conditioned time
+MASQ-L,push_disturbance,recovery_success_count,5008,3724.7828124603452,3,15024,7168,21504,frozen v2/command-change-v3 definition
+MASQ-L,push_disturbance,recovery_failure_count,2160,3724.7828124603452,3,6480,7168,21504,frozen v2/command-change-v3 definition
+MASQ-L,push_disturbance,recovery_censored_count,0,0,3,0,7168,21504,frozen v2/command-change-v3 definition
+MASQ-L,command_change,post_switch_tracking_error,0.19016063479355169,0.10948681850285943,3,,14848,44544,frozen v2/command-change-v3 definition
+MASQ-L,command_change,actual_window_mean_steps,20.567259339080461,7.6777320414890884,3,,14848,44544,mean actual observations per switch; target 25
+MASQ-L,command_change,actual_window_min_steps,17,13.856406460551018,3,,14848,44544,frozen v2/command-change-v3 definition
+MASQ-L,command_change,actual_window_max_steps,25,0,3,,14848,44544,frozen v2/command-change-v3 definition
+MASQ-L,command_change,partial_window_events,4946.666666666667,8567.8779947740459,3,14840,14848,44544,frozen v2/command-change-v3 definition
+MASQ-L,command_change,conditional_first_threshold_entry_seconds,0.030168626880838805,0.0085245693327028107,3,,14848,44544,success-conditioned time
+MASQ-L,command_change,settling_success_count,9898.3333333333339,8571.3421547231046,3,29695,14848,44544,frozen v2/command-change-v3 definition
+MASQ-L,command_change,settling_excluded_count,4949.333333333333,8571.6307861067689,3,14848,14848,44544,frozen v2/command-change-v3 definition
+MASQ-L,command_change,settling_censored_count,0.33333333333333331,0.57735026918962584,3,1,14848,44544,frozen v2/command-change-v3 definition
+MASQ-K,push_disturbance,recovery_time_success_mean_seconds,0.28474486625246892,0.010442891047879642,3,,7168,21504,success-conditioned time
+MASQ-K,push_disturbance,recovery_success_count,7167.666666666667,0.57735026918962573,3,21503,7168,21504,frozen v2/command-change-v3 definition
+MASQ-K,push_disturbance,recovery_failure_count,0.33333333333333331,0.57735026918962584,3,1,7168,21504,frozen v2/command-change-v3 definition
+MASQ-K,push_disturbance,recovery_censored_count,0,0,3,0,7168,21504,frozen v2/command-change-v3 definition
+MASQ-K,command_change,post_switch_tracking_error,0.083282868047751521,0.0052089456389338195,3,,14848,44544,frozen v2/command-change-v3 definition
+MASQ-K,command_change,actual_window_mean_steps,24.993130387931036,0.011898517131736772,3,,14848,44544,mean actual observations per switch; target 25
+MASQ-K,command_change,actual_window_min_steps,17,13.856406460551018,3,,14848,44544,frozen v2/command-change-v3 definition
+MASQ-K,command_change,actual_window_max_steps,25,0,3,,14848,44544,frozen v2/command-change-v3 definition
+MASQ-K,command_change,partial_window_events,4.666666666666667,8.0829037686547611,3,14,14848,44544,frozen v2/command-change-v3 definition
+MASQ-K,command_change,conditional_first_threshold_entry_seconds,0.066048812776908453,0.039123744014696905,3,,14848,44544,success-conditioned time
+MASQ-K,command_change,settling_success_count,14843.333333333334,8.0829037686547611,3,44530,14848,44544,frozen v2/command-change-v3 definition
+MASQ-K,command_change,settling_excluded_count,4.666666666666667,8.0829037686547611,3,14,14848,44544,frozen v2/command-change-v3 definition
+MASQ-K,command_change,settling_censored_count,0,0,3,0,14848,44544,frozen v2/command-change-v3 definition
+Ours-L,push_disturbance,recovery_time_success_mean_seconds,0.43505689253559732,0.025855375943618156,3,,7168,21504,success-conditioned time
+Ours-L,push_disturbance,recovery_success_count,6855,119.41105476462387,3,20565,7168,21504,frozen v2/command-change-v3 definition
+Ours-L,push_disturbance,recovery_failure_count,313,119.41105476462387,3,939,7168,21504,frozen v2/command-change-v3 definition
+Ours-L,push_disturbance,recovery_censored_count,0,0,3,0,7168,21504,frozen v2/command-change-v3 definition
+Ours-L,command_change,post_switch_tracking_error,0.083553253375258804,0.0025819754424113448,3,,14848,44544,frozen v2/command-change-v3 definition
+Ours-L,command_change,actual_window_mean_steps,25,0,3,,14848,44544,mean actual observations per switch; target 25
+Ours-L,command_change,actual_window_min_steps,25,0,3,,14848,44544,frozen v2/command-change-v3 definition
+Ours-L,command_change,actual_window_max_steps,25,0,3,,14848,44544,frozen v2/command-change-v3 definition
+Ours-L,command_change,partial_window_events,0,0,3,0,14848,44544,frozen v2/command-change-v3 definition
+Ours-L,command_change,conditional_first_threshold_entry_seconds,0.049680763975755264,0.0059947981985096358,3,,14848,44544,success-conditioned time
+Ours-L,command_change,settling_success_count,14848,0,3,44544,14848,44544,frozen v2/command-change-v3 definition
+Ours-L,command_change,settling_excluded_count,0,0,3,0,14848,44544,frozen v2/command-change-v3 definition
+Ours-L,command_change,settling_censored_count,0,0,3,0,14848,44544,frozen v2/command-change-v3 definition
+Ours-K,push_disturbance,recovery_time_success_mean_seconds,0.29401971069005195,0.031281503760377936,3,,7168,21504,success-conditioned time
+Ours-K,push_disturbance,recovery_success_count,7168,0,3,21504,7168,21504,frozen v2/command-change-v3 definition
+Ours-K,push_disturbance,recovery_failure_count,0,0,3,0,7168,21504,frozen v2/command-change-v3 definition
+Ours-K,push_disturbance,recovery_censored_count,0,0,3,0,7168,21504,frozen v2/command-change-v3 definition
+Ours-K,command_change,post_switch_tracking_error,0.074073169395401969,0.0027239026373632072,3,,14848,44544,frozen v2/command-change-v3 definition
+Ours-K,command_change,actual_window_mean_steps,25,0,3,,14848,44544,mean actual observations per switch; target 25
+Ours-K,command_change,actual_window_min_steps,25,0,3,,14848,44544,frozen v2/command-change-v3 definition
+Ours-K,command_change,actual_window_max_steps,25,0,3,,14848,44544,frozen v2/command-change-v3 definition
+Ours-K,command_change,partial_window_events,0,0,3,0,14848,44544,frozen v2/command-change-v3 definition
+Ours-K,command_change,conditional_first_threshold_entry_seconds,0.040689654262929129,0.0011945177716238128,3,,14848,44544,success-conditioned time
+Ours-K,command_change,settling_success_count,14848,0,3,44544,14848,44544,frozen v2/command-change-v3 definition
+Ours-K,command_change,settling_excluded_count,0,0,3,0,14848,44544,frozen v2/command-change-v3 definition
+Ours-K,command_change,settling_censored_count,0,0,3,0,14848,44544,frozen v2/command-change-v3 definition
