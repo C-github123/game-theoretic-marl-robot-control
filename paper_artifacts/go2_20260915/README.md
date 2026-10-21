@@ -50,3 +50,7 @@ The historical `sensitivity/audit/historical_sensitivity_audit.md` describes a t
 ## q_clip 结果边界
 
 三个 q_clip 设置在同一种子下的最终 checkpoint 完全相同，已导出的 clipping 指标均为零。必须连同 `QCLIP_INTERPRETATION.md` 和 `sensitivity/audit/qclip_identity_audit.json` 一起解释，不能据此声称裁剪机制有效。
+
+## 最终训练 reward 补充（2026-10-21）
+
+[中文对比与 sensitivity 汇总](../../docs/ADDITIONAL_EXPERIMENTS_zh.md) 补充最后迭代训练 reward 表，包含已补齐的 q_clip=0.015 三种子统计。数据见 `tables/final_training_reward_per_seed.csv` 与 `tables/final_training_reward_summary.csv`，使用 `python summarize_training_reward.py` 重建。本补充不改变历史归档与已有评估结果。

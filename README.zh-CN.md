@@ -1,5 +1,7 @@
 # Unitree Go2 博弈式多智能体强化学习
 
+[MASQ-style 四腿 baseline 对比与超参数 sensitivity 汇总](docs/ADDITIONAL_EXPERIMENTS_zh.md)：含四场景对比、最终训练 reward、完整三种子统计及性能取舍。
+
 ## Go2 最新论文实验（2026-09-15）
 
 [实验、表格和图](paper_artifacts/go2_20260915/README.md) · [完整论文压缩包与最终模型](https://github.com/C-github123/game-theoretic-marl-robot-control/releases/tag/go2-paper-20260915)

@@ -1,5 +1,7 @@
 # Game-theoretic MARL for Unitree Go2
 
+[MASQ-style baseline comparison and hyperparameter sensitivity summary (Chinese)](docs/ADDITIONAL_EXPERIMENTS_zh.md): four-scenario results, final training rewards, three-seed statistics and tradeoffs.
+
 ## Go2 analytic-KL comparison and sensitivity (2026-09-15)
 
 [Selected paper artifacts](paper_artifacts/go2_20260915/README.md) · [Full paper ZIP and final models](https://github.com/C-github123/game-theoretic-marl-robot-control/releases/tag/go2-paper-20260915)
