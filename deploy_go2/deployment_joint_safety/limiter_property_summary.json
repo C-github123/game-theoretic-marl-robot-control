@@ -1,0 +1,1948 @@
+{
+  "case_count": 192,
+  "cases": [
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "hard_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.0,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.02,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.05,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FL_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "FR_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RL_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_hip_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_thigh_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "lower",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    },
+    {
+      "boundary": "upper",
+      "finite": true,
+      "inside_safe_bounds": true,
+      "joint": "RR_calf_joint",
+      "margin_rad": 0.08,
+      "mode": "smooth_limit",
+      "monotonic": true,
+      "status": "PASS"
+    }
+  ],
+  "continuous": true,
+  "failed_case_count": 0,
+  "grid": "physical limit - 0.2 rad through physical limit + 0.2 rad",
+  "margins_rad": [
+    0.0,
+    0.02,
+    0.05,
+    0.08
+  ],
+  "maximum_smooth_join_derivative_error_analytic": 0.0,
+  "maximum_smooth_join_value_error_float32_rad": 2.3803711002301498e-07,
+  "maximum_torch_numpy_safe_target_error_rad": 4.76837158203125e-07,
+  "modes": [
+    "hard_limit",
+    "smooth_limit"
+  ],
+  "monotonic": true,
+  "never_exceeds_safe_boundary": true,
+  "no_nan_inf": true,
+  "smooth_width_rad": 0.2,
+  "status": "PASS",
+  "torch_numpy_active_mask_equal": true,
+  "torch_numpy_backend_parity": true
+}

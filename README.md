@@ -167,3 +167,7 @@ media/demos/         lightweight README video demonstrations
 The repository follows the BSD 3-Clause license carried by the upstream Unitree project. See
 [`LICENSE`](LICENSE), [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md), and `licenses/` before
 redistributing third-party assets or dependencies.
+
+## Go2 hardware preparation
+
+[Deployment package and checks](deploy_go2/README.md). Includes CPU actors, observation/routing, motor mapping and read-only SDK2 probes. Real motor control is not implemented; the bundled default policy has unresolved full-scale simulation failures.

@@ -1,0 +1,39 @@
+{
+  "copied_assets_byte_identical": true,
+  "groups": {
+    "calf": {
+      "cases": 8,
+      "expected_abs_torque": 35.55,
+      "maximum_error": 0.0,
+      "observed_max": 35.55,
+      "observed_min": -35.55,
+      "status": "PASS"
+    },
+    "hip": {
+      "cases": 8,
+      "expected_abs_torque": 23.7,
+      "maximum_error": 0.0,
+      "observed_max": 23.7,
+      "observed_min": -23.7,
+      "status": "PASS"
+    },
+    "thigh": {
+      "cases": 8,
+      "expected_abs_torque": 23.7,
+      "maximum_error": 0.0,
+      "observed_max": 23.7,
+      "observed_min": -23.7,
+      "status": "PASS"
+    }
+  },
+  "kd": 0.5,
+  "kp": 20.0,
+  "maximum_error": 0.0,
+  "original_scene": "/data/xiuze_xia/jingwen/unitree_mujoco/unitree_robots/go2/scene.xml",
+  "position_error_abs": 10.0,
+  "status": "PASS",
+  "test": "MuJoCo mj_forward with bridge-equivalent PD request +/-200 Nm",
+  "tolerance": 1e-09,
+  "training_equivalent_scene": "/data/xiuze_xia/jingwen/unitree_rl_gym/deploy_go2/mujoco_training_equivalent/scene_training_equivalent.xml",
+  "variant_only_changes_calf_ctrlrange": true
+}

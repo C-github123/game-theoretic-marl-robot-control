@@ -1,0 +1,4 @@
+# Optional read-only Go2 LowState probe dependency, not needed by offline_test.py.
+# Pinned to the installed/audited official Unitree SDK2 Python revision.
+unitree_sdk2py @ git+https://github.com/unitreerobotics/unitree_sdk2_python.git@18b9ef8e57e69b73c5e9b301b8481fce16a44b9b
+cyclonedds==0.10.2

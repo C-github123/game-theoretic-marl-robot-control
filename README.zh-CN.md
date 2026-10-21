@@ -162,3 +162,7 @@ media/demos/         README 轻量演示视频
 
 仓库遵循上游 Unitree 项目的 BSD 3-Clause 许可证。重新分发第三方资源或依赖前，请查看
 [`LICENSE`](LICENSE)、[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) 和 `licenses/`。
+
+## Go2 真机准备
+
+[部署资料与检查说明](deploy_go2/README.md)：包含 CPU 双策略、观测与路由、电机映射和 SDK2 只读检查。真机电机控制尚未实现，随包默认策略仍有全幅仿真失败记录。

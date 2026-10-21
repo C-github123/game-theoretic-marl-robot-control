@@ -1,0 +1,424 @@
+schema_version: 1
+generated_by: scripts/extract_go2_deploy_config.py
+project_root: /data/xiuze_xia/jingwen/unitree_rl_gym
+training_project_root: /data/xiuze_xia/jingwen/unitree_rl_gym/new/mappo_zero
+selected_checkpoint:
+  path: /data/xiuze_xia/jingwen/unitree_rl_gym/new/mappo_zero/logs/rough_go2_mappo_main3seed_fixed/May23_22-05-04_zero_sum_q0015_s3_3000/model_3000.pt
+  sha256: 0c22159ffabca993d689514402b066439d41cab55aea036a5bf184456464766e
+  iteration: 3000
+  method: game-theoretic zero-sum MAPPO (Ours)
+  seed: 3
+  paper_parameters:
+    adv_q_scale: 0.0015
+    kappa: 0.2
+    q_clip: 0.03
+    zero_sum_warmup_iter: 80
+    zero_sum_ramp_end_iter: 140
+checkpoint_audit:
+  repository_model_3000_count: 62
+  formal_zero_sum_three_seeds:
+  - seed: 1
+    path: /data/xiuze_xia/jingwen/unitree_rl_gym/new/mappo_zero/logs/rough_go2_mappo_main3seed/May22_16-04-19_zero_sum_q0015_s1_3000/model_3000.pt
+    sha256: 23acd0e96f6fddd8f5f52d5480b4ddd36d7707266a5bfbec17251aa1342c3dbc
+  - seed: 2
+    path: /data/xiuze_xia/jingwen/unitree_rl_gym/new/mappo_zero/logs/rough_go2_mappo_main3seed_fixed/May23_19-52-14_zero_sum_q0015_s2_3000/model_3000.pt
+    sha256: 75eb0538fc915a3bdc012bf87066850286fe661e780640f417c3a8d856caa8e3
+  - seed: 3
+    path: /data/xiuze_xia/jingwen/unitree_rl_gym/new/mappo_zero/logs/rough_go2_mappo_main3seed_fixed/May23_22-05-04_zero_sum_q0015_s3_3000/model_3000.pt
+    sha256: 0c22159ffabca993d689514402b066439d41cab55aea036a5bf184456464766e
+  evidence: /data/xiuze_xia/jingwen/unitree_rl_gym/new/mappo_zero/experiments/mappo_main3seed_combined/summary_combined.csv
+policy:
+  actors:
+  - swing_actor
+  - stance_actor
+  input_dim: 54
+  output_dim: 12
+  hidden_dims:
+  - 512
+  - 256
+  - 128
+  activation: elu
+  dtype: float32
+command:
+  lin_vel_x_range:
+  - 0.3
+  - 0.6
+  lin_vel_y_range:
+  - 0.0
+  - 0.0
+  ang_vel_yaw_range:
+  - 0.0
+  - 0.0
+  initial_simulation_test_command:
+  - 0.3
+  - 0.0
+  - 0.0
+  frame: base/body frame
+  units:
+  - m/s
+  - m/s
+  - rad/s
+simulation:
+  scope: official Unitree MuJoCo virtual Go2 only
+  dds_domain_id: 1
+  dds_interface: lo
+  dds_isolation_bypass_supported: false
+  unitree_mujoco_root: /data/xiuze_xia/jingwen/unitree_mujoco
+  unitree_mujoco_commit: 4134cb5dc7ff1ba7f484deda48b5274b58694519
+  unitree_sdk2_python_commit: 18b9ef8e57e69b73c5e9b301b8481fce16a44b9b
+  headless: true
+  viewer: false
+  joystick: false
+  physics_dt: 0.005
+  lowcmd_frequency_hz: 500.0
+  lowstate_topic: rt/lowstate
+  lowcmd_topic: rt/lowcmd
+  simulation_base_velocity_source: rt/sportmodestate velocity
+  simulation_base_velocity_source_frame: world
+  simulation_base_velocity_units: m/s
+  simulation_base_velocity_body_conversion: quat_rotate_inverse(base_quaternion, velocity_world)
+  dds_source_timestamp_status: UNAVAILABLE_IN_OFFICIAL_MESSAGES; bounded by local
+    monotonic receive age
+  real_lowcmd_status: DISABLED_NOT_IMPLEMENTED
+  real_base_velocity_status: REAL_BASE_LINEAR_VELOCITY_SOURCE_REQUIRED
+observation:
+  num_obs: 54
+  layout_indexing: zero-based, end_exclusive
+  segments:
+  - name: base_lin_vel
+    start: 0
+    end_exclusive: 3
+    dimension: 3
+    scale: 2.0
+  - name: base_ang_vel
+    start: 3
+    end_exclusive: 6
+    dimension: 3
+    scale: 0.25
+  - name: projected_gravity
+    start: 6
+    end_exclusive: 9
+    dimension: 3
+    scale: 1.0
+  - name: commands
+    start: 9
+    end_exclusive: 12
+    dimension: 3
+    scale:
+    - 2.0
+    - 2.0
+    - 0.25
+  - name: dof_pos_minus_default
+    start: 12
+    end_exclusive: 24
+    dimension: 12
+    scale: 1.0
+  - name: dof_vel
+    start: 24
+    end_exclusive: 36
+    dimension: 12
+    scale: 0.05
+  - name: last_action
+    start: 36
+    end_exclusive: 48
+    dimension: 12
+    scale: 1.0
+  - name: role_mask_canonical_FL_FR_RL_RR
+    start: 48
+    end_exclusive: 52
+    dimension: 4
+    scale: 1.0
+  - name: sin_phase
+    start: 52
+    end_exclusive: 53
+    dimension: 1
+    scale: 1.0
+  - name: cos_phase
+    start: 53
+    end_exclusive: 54
+    dimension: 1
+    scale: 1.0
+  lin_vel_scale: 2.0
+  ang_vel_scale: 0.25
+  command_scale:
+  - 2.0
+  - 2.0
+  - 0.25
+  dof_pos_scale: 1.0
+  dof_vel_scale: 0.05
+  last_action:
+    included: true
+    scale: 1.0
+    meaning: previous policy-step routed action, before action_scale
+  role_mask:
+    dimension: 4
+    order:
+    - FL
+    - FR
+    - RL
+    - RR
+    swing_actor: hard swing mask (leg_phase >= stance_phase_threshold)
+    stance_actor: hard stance mask (leg_phase < stance_phase_threshold)
+  sin_cos_phase:
+    included: true
+    order:
+    - sin(2*pi*phase)
+    - cos(2*pi*phase)
+    uses_base_phase_not_per_leg_phase: true
+  projected_gravity: world [0, 0, -1] rotated into the base/body frame
+  clip_observations: 100.0
+  training_noise:
+    enabled_in_training_config: true
+    noise_level: 1.0
+    raw_scales:
+      lin_vel: 0.1
+      ang_vel: 0.2
+      gravity: 0.05
+      dof_pos: 0.01
+      dof_vel: 1.5
+    deployment_inject_artificial_noise: false
+  base_linear_velocity_contract:
+    frame: base/body frame
+    simulation_source: quat_rotate_inverse(base_quat, root_states[:, 7:10])
+    real_source_status: REAL_BASE_LINEAR_VELOCITY_SOURCE_REQUIRED
+    must_not_substitute_zero: true
+control:
+  num_actions: 12
+  control_type: P
+  action_scale: 0.25
+  stiffness_rule:
+    joint: 20.0
+  damping_rule:
+    joint: 0.5
+  stiffness:
+  - 20.0
+  - 20.0
+  - 20.0
+  - 20.0
+  - 20.0
+  - 20.0
+  - 20.0
+  - 20.0
+  - 20.0
+  - 20.0
+  - 20.0
+  - 20.0
+  damping:
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  simulation_dt: 0.005
+  decimation: 4
+  policy_dt: 0.02
+  policy_frequency_hz: 50.0
+  clip_actions: 100.0
+  position_target_formula: q_target = default_dof_pos + action_scale * routed_action
+gait:
+  gait: trot
+  gait_period: 0.5
+  stance_phase_threshold: 0.55
+  phase_offsets:
+    FL: 0.0
+    FR: 0.5
+    RL: 0.5
+    RR: 0.0
+  action_smoothing_phase_window: 0.04
+  canonical_leg_order:
+  - FL
+  - FR
+  - RL
+  - RR
+  base_phase_formula: ((policy_step * policy_dt) % gait_period) / gait_period
+robot:
+  urdf: /data/xiuze_xia/jingwen/unitree_rl_gym/new/mappo_zero/resources/robots/go2/urdf/go2.urdf
+  isaac_gym_dof_order:
+  - FL_hip_joint
+  - FL_thigh_joint
+  - FL_calf_joint
+  - FR_hip_joint
+  - FR_thigh_joint
+  - FR_calf_joint
+  - RL_hip_joint
+  - RL_thigh_joint
+  - RL_calf_joint
+  - RR_hip_joint
+  - RR_thigh_joint
+  - RR_calf_joint
+  default_joint_angles_by_name:
+    FL_hip_joint: 0.1
+    FL_thigh_joint: 0.8
+    FL_calf_joint: -1.5
+    FR_hip_joint: -0.1
+    FR_thigh_joint: 0.8
+    FR_calf_joint: -1.5
+    RL_hip_joint: 0.1
+    RL_thigh_joint: 1.0
+    RL_calf_joint: -1.5
+    RR_hip_joint: -0.1
+    RR_thigh_joint: 1.0
+    RR_calf_joint: -1.5
+  default_joint_angles:
+  - 0.1
+  - 0.8
+  - -1.5
+  - -0.1
+  - 0.8
+  - -1.5
+  - 0.1
+  - 1.0
+  - -1.5
+  - -0.1
+  - 1.0
+  - -1.5
+  urdf_joint_limits:
+  - name: FL_hip_joint
+    lower: -1.0472
+    upper: 1.0472
+    effort: 23.7
+    velocity: 30.1
+  - name: FL_thigh_joint
+    lower: -1.5708
+    upper: 3.4907
+    effort: 23.7
+    velocity: 30.1
+  - name: FL_calf_joint
+    lower: -2.7227
+    upper: -0.83776
+    effort: 35.55
+    velocity: 20.07
+  - name: FR_hip_joint
+    lower: -1.0472
+    upper: 1.0472
+    effort: 23.7
+    velocity: 30.1
+  - name: FR_thigh_joint
+    lower: -1.5708
+    upper: 3.4907
+    effort: 23.7
+    velocity: 30.1
+  - name: FR_calf_joint
+    lower: -2.7227
+    upper: -0.83776
+    effort: 35.55
+    velocity: 20.07
+  - name: RL_hip_joint
+    lower: -1.0472
+    upper: 1.0472
+    effort: 23.7
+    velocity: 30.1
+  - name: RL_thigh_joint
+    lower: -0.5236
+    upper: 4.5379
+    effort: 23.7
+    velocity: 30.1
+  - name: RL_calf_joint
+    lower: -2.7227
+    upper: -0.83776
+    effort: 35.55
+    velocity: 20.07
+  - name: RR_hip_joint
+    lower: -1.0472
+    upper: 1.0472
+    effort: 23.7
+    velocity: 30.1
+  - name: RR_thigh_joint
+    lower: -0.5236
+    upper: 4.5379
+    effort: 23.7
+    velocity: 30.1
+  - name: RR_calf_joint
+    lower: -2.7227
+    upper: -0.83776
+    effort: 35.55
+    velocity: 20.07
+  canonical_leg_order:
+  - FL
+  - FR
+  - RL
+  - RR
+  sdk_motor_order_status: CONFIRMED
+  sdk_motor_order_evidence: unitree_sdk2_python/example/go2/low_level/unitree_legged_const.py:1-13
+    @ 18b9ef8e57e69b73c5e9b301b8481fce16a44b9b
+  sdk_motor_order:
+  - FR_hip_joint
+  - FR_thigh_joint
+  - FR_calf_joint
+  - FL_hip_joint
+  - FL_thigh_joint
+  - FL_calf_joint
+  - RR_hip_joint
+  - RR_thigh_joint
+  - RR_calf_joint
+  - RL_hip_joint
+  - RL_thigh_joint
+  - RL_calf_joint
+  training_to_sdk_indices:
+  - 3
+  - 4
+  - 5
+  - 0
+  - 1
+  - 2
+  - 9
+  - 10
+  - 11
+  - 6
+  - 7
+  - 8
+  sdk_to_training_indices:
+  - 3
+  - 4
+  - 5
+  - 0
+  - 1
+  - 2
+  - 9
+  - 10
+  - 11
+  - 6
+  - 7
+  - 8
+  joint_sign_and_zero_offset_status: TODO_VERIFY_ON_ROBOT
+source_provenance:
+  files_sha256:
+    new/mappo_zero/legged_gym/envs/go2/go2_config.py: 3b342183b5433d903a8d13b7c437fff3e611161f853a36193f82a1e40e915781
+    new/mappo_zero/legged_gym/envs/go2/go2_config_mappo.py: 7cfe9787fe2f57f66d52f2544cc0c5705792d65eeac773f7e324c579e2caf95f
+    new/mappo_zero/legged_gym/envs/base/legged_robot_config.py: 619bb6bba15e3b20421efced99e0db1d445ed028a846ee7dc8f619a80eece6c7
+    new/mappo_zero/legged_gym/envs/go2/go2_env.py: aa75a4b8a0b30c8438d53e8fb7c8b40a6c269e30f3798878220736398cd9ef9e
+    new/mappo_zero/legged_gym/envs/go2/go2_env_mappo.py: a2ae84834e487037240ff3c5dc2f52149e836d56f011fab0f990c1328ca9fd10
+    new/mappo_zero/legged_gym/envs/base/legged_robot.py: 99b681175c78bb21ac90fca30cc84d013ba12648ff3d794d1da08a2fdc9f32d5
+    new/mappo_zero/resources/robots/go2/urdf/go2.urdf: 4f306754e9b3d73930ac8362aa456eb8912f2e886665618e7eced9627c1704a4
+  assignments:
+    num_obs: new/mappo_zero/legged_gym/envs/go2/go2_config_mappo.py:9
+    num_actions: new/mappo_zero/legged_gym/envs/go2/go2_config_mappo.py:14
+    action_smoothing_phase_window: new/mappo_zero/legged_gym/envs/go2/go2_config_mappo.py:18
+    default_joint_angles: new/mappo_zero/legged_gym/envs/go2/go2_config.py:19
+    control_type: new/mappo_zero/legged_gym/envs/go2/go2_config.py:44
+    stiffness: new/mappo_zero/legged_gym/envs/go2/go2_config.py:45
+    damping: new/mappo_zero/legged_gym/envs/go2/go2_config.py:46
+    action_scale: new/mappo_zero/legged_gym/envs/go2/go2_config.py:47
+    decimation: new/mappo_zero/legged_gym/envs/go2/go2_config.py:48
+    gait_period: new/mappo_zero/legged_gym/envs/go2/go2_config.py:66
+    stance_phase_threshold: new/mappo_zero/legged_gym/envs/go2/go2_config.py:67
+    command_lin_vel_x: new/mappo_zero/legged_gym/envs/go2/go2_config_mappo.py:30
+    command_lin_vel_y: new/mappo_zero/legged_gym/envs/go2/go2_config_mappo.py:31
+    command_ang_vel_yaw: new/mappo_zero/legged_gym/envs/go2/go2_config_mappo.py:32
+    simulation_dt: new/mappo_zero/legged_gym/envs/base/legged_robot_config.py:157
+    lin_vel_scale: new/mappo_zero/legged_gym/envs/base/legged_robot_config.py:131
+    ang_vel_scale: new/mappo_zero/legged_gym/envs/base/legged_robot_config.py:132
+    dof_pos_scale: new/mappo_zero/legged_gym/envs/base/legged_robot_config.py:133
+    dof_vel_scale: new/mappo_zero/legged_gym/envs/base/legged_robot_config.py:134
+    clip_observations: new/mappo_zero/legged_gym/envs/base/legged_robot_config.py:136
+    clip_actions: new/mappo_zero/legged_gym/envs/base/legged_robot_config.py:137
+    training_add_noise: new/mappo_zero/legged_gym/envs/base/legged_robot_config.py:140
+    training_noise_level: new/mappo_zero/legged_gym/envs/base/legged_robot_config.py:141
+    canonical_leg_order: new/mappo_zero/legged_gym/envs/go2/go2_env_mappo.py:100

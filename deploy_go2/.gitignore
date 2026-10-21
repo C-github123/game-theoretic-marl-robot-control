@@ -1,0 +1,4 @@
+# Only these two audited inference artifacts are versioned.
+!policies/policy_swing.pt
+!policies/policy_stance.pt
+deployment_joint_safety/limiter_property_cases.csv
