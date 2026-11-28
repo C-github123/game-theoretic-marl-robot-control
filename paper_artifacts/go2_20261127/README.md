@@ -25,7 +25,9 @@ Use the November results. The September tables are kept for the record and are n
 | H3: default signal parameters, 20 + 12 seeds | 4.4 | 30.9 | -26.5 [-44.8, -8.2] | 9.8e-5 (Holm) |
 | H4: cooperative + posture term for both roles, 20 + 20 seeds | 4.4 | 26.0 | -21.5 [-29.8, -13.2] | 6.0e-6 |
 
-Values are falls per 100 episodes. Not supported: fewer falls under 1.5x pushes (H2, 43.4 against 50.0, p = 0.57;
+Values are falls per 100 episodes. The three comparisons also hold for falls per robot-minute, for the share of
+environments with at least one fall, and for the time to the first fall (all permutation p < 1e-4, exploratory).
+Not supported: fewer falls under 1.5x pushes (H2, 43.4 against 50.0, p = 0.57;
 H5, p = 0.37). No policy of these methods fell on nominal ground. The reduction holds for friction coefficients from
 0.15 to 0.40. With eight seeds per method the benchmark against other allocations and baselines shows no difference
 in fall rate after Holm adjustment, and there the one-sided allocation, trained with the default signal parameters,
@@ -58,8 +60,10 @@ and in the parameters of `q`: proposed (1, -1), cooperative (0, 0), same sign (1
 - `experiment_control/paper_v3/`: cooperative posture-shaping control (H4, H5), friction sweep, ablation, additional
   conditions, fall causes, MuJoCo transfer: launcher, scheduler, evaluators, analysis scripts, plan, reports,
   deviations.
-- `analysis/`: `per_seed_results.csv` (one row per trained policy and test condition), `gen_tables.py`,
-  `make_figures.py`, `stats_local.py`, and `verify_claims.py`, which recomputes every number quoted in the paper,
+- `analysis/`: `per_seed_results.csv` (one row per trained policy and test condition), `alt_metrics_per_seed.csv`
+  (falls per robot-minute, environments with a fall, time to first fall, computed from the per-episode records by
+  `aggregate_alt_metrics.py`), `gen_tables.py`, `gen_metric_sensitivity.py`, `make_figures.py`, `stats_local.py`, and
+  `verify_claims.py` with `verify_metric_sensitivity.py`, which recompute every number quoted in the paper,
   including the permutation p values. `verify_claims.py` needs the manuscript source, which is not in this
   repository while the paper is under review.
 - `figs/`: the three result figures.

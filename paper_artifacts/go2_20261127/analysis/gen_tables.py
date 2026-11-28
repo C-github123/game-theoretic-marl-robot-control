@@ -308,3 +308,5 @@ Method & $n$ & Falls & Roll & Pitch & Contact & Falls & Roll & Pitch & Contact\\
 # ---------------------------------------------------------------- MuJoCo
 ep = list(csv.DictReader((B / "e5" / "e5_all_episodes.csv").open(newline="")))
 print("E5 columns:", list(ep[0].keys()))
+
+import gen_metric_sensitivity  # noqa: E402,F401  (writes tab_metric_sensitivity)

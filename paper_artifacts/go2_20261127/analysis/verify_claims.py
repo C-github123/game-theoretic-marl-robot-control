@@ -350,4 +350,5 @@ for s in ("from 23.2 to 4.4 per 100 episodes", "$p=3\\times10^{-6}$, Hedges' $g=
           "$[-25.4,-12.2]$", "$[-44.8,-8.2]$", "$[-29.8,16.7]$", "$[-29.8,-13.2]$", "$[-34.3,13.2]$", "$p=4.6\\times10^{-4}$",
           "$p_{\\mathrm{Holm}}=0.060$", "Base-contact falls drop from 1706 to 11", "387{,}864"):
     in_tex(s)
+exec((HERE / "verify_metric_sensitivity.py").read_text(encoding="utf-8"))
 print("\nALL %d CHECKS PASSED" % n_ok)

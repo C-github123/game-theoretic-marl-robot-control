@@ -1,0 +1,16 @@
+\begin{table}[pos=!htbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\setlength{\tabcolsep}{2.4pt}\renewcommand{\arraystretch}{1.05}
+\caption{Low-friction comparisons of H1, H4, and H3 under alternative fall endpoints (exploratory, not pre-specified). The proposed method is better than each comparator on every endpoint. Values are mean $\pm$ sample standard deviation across training seeds.}
+\label{tab:metric_sensitivity}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & Proposed & \multicolumn{2}{c}{Cooperative (H1)} & \multicolumn{2}{c}{Posture control $1\times$ (H4)} & \multicolumn{2}{c}{Default configuration (H3)}\\\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Endpoint & & Value & $p$ & Value & $p$ & Value & $p$\\\midrule
+Falls per 100 episodes $\downarrow$ & \msd{4.4}{7.1} & \msd{23.2}{12.6} & $3.0\times10^{-6}$ & \msd{26.0}{16.6} & $6.0\times10^{-6}$ & \msd{30.9}{28.5} & $4.9\times10^{-5}$\\
+Falls per robot-minute $\downarrow$ & \msd{0.11}{0.19} & \msd{0.67}{0.45} & $4.0\times10^{-6}$ & \msd{0.85}{0.70} & $6.0\times10^{-6}$ & \msd{2.88}{5.90} & $5.6\times10^{-5}$\\
+Environments with a fall (\%) $\downarrow$ & \msd{4.3}{7.1} & \msd{23.8}{13.6} & $3.0\times10^{-6}$ & \msd{26.4}{17.7} & $6.0\times10^{-6}$ & \msd{30.4}{26.7} & $4.0\times10^{-5}$\\
+Time to first fall (s) $\uparrow$ & \msd{28.8}{2.0} & \msd{23.3}{3.9} & $3.0\times10^{-6}$ & \msd{22.5}{5.1} & $6.0\times10^{-6}$ & \msd{21.5}{7.4} & $4.1\times10^{-5}$\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $p$ is the unadjusted two-sided permutation test against the proposed method ($10^6$ relabelings). Seeds 201--220 ($n=20$) for the proposed method, the cooperative baseline, and the posture control, and 201--212 ($n=12$) for the default configuration. The first row is the primary metric of Table~\ref{tab:hypotheses}. A robot-minute is one minute of simulated time of one robot. The third row is the percentage of the 512 environments in which the robot fell at least once within the 30~s horizon. The fourth row is the time to the first fall in each environment, capped at 30~s and averaged over environments.\end{minipage}
+\end{table}
