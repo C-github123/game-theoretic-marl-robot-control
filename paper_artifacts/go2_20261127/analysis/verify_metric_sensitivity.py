@@ -8,13 +8,13 @@ import gen_metric_sensitivity as _g
 
 # --- definition of the primary metric: denominator = falls + unfinished episodes, no time-limit endings
 _all = [r for d in D.values() for r in d.values()]
-check("evaluations in the data set", len(_all), 1708, 0)
+check("evaluations in the data set", len(_all), 1948, 0)
 _unfinished = [int(float(r["episode_count"])) - int(float(r["fall_event_count"])) for r in _all]
-check("evaluations with fewer than 512 unfinished episodes", sum(u != 512 for u in _unfinished), 106, 0)
+check("evaluations with fewer than 512 unfinished episodes", sum(u != 512 for u in _unfinished), 110, 0)
 check("largest shortfall from 512 unfinished episodes", 512 - min(_unfinished), 63, 0)
 check("no evaluation has more than 512 unfinished episodes", max(_unfinished), 512, 0)
 check("episodes that ended at the time limit", sum(float(r["term_timeout_count"]) for r in _all), 0, 0)
-in_tex("106 of the 1708 evaluations")
+in_tex("110 of the 1948 evaluations")
 
 # --- alternative endpoints
 _data = _g.load()

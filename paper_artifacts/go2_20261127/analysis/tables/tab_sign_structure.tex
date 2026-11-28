@@ -1,0 +1,19 @@
+\begin{table}[pos=!htbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.05}
+\caption{Sign structure of the allocation at the selected configuration (H6--H9, 20 training seeds per allocation). The three allocations with a positive stance coefficient have similar low-friction fall rates, and the three with a zero or negative stance coefficient fall about as often as the cooperative baseline or more often. $\Delta$ is the mean of the proposed allocation minus the mean of the row. Values are mean $\pm$ sample standard deviation across training seeds.}
+\label{tab:sign_structure}
+\begin{tabular}{@{}lcrcrcrcrc@{}}
+\toprule
+ & & \multicolumn{6}{c}{Low friction, falls per 100 episodes $\downarrow$} & Push $1.5\times$ & Nominal\\\cmidrule(lr){3-8}
+Allocation & $(c_{\mathrm{st}},c_{\mathrm{sw}})$ & Falls & Test & $\Delta$ & 95\% CI & $g$ & $p_{\mathrm{Holm}}$ & Falls $\downarrow$ & $E_v$ (m/s) $\downarrow$\\\midrule
+Proposed & $(1,-1)$ & \msd{4.4}{7.1} & -- & -- & -- & -- & -- & \msd{43.4}{34.8} & \msd{0.031}{0.003}\\
+Same sign & $(1,1)$ & \msd{5.0}{6.2} & H6 & $-0.6$ & $[-4.8,\,3.7]$ & $-0.08$ & $1$ & \msd{48.1}{35.4} & \msd{0.037}{0.003}\\
+Stance only & $(2,0)$ & \msd{3.4}{6.1} & H8 & $1.0$ & $[-3.2,\,5.2]$ & $0.15$ & $1$ & \msd{42.0}{32.8} & \msd{0.037}{0.004}\\
+\addlinespace[3pt]
+Cooperative & $(0,0)$ & \msd{23.2}{12.6} & H1 & $-18.8$ & $[-25.4,\,-12.2]$ & $-1.80$ & $3.0\times10^{-6}$ & \msd{50.0}{37.7} & \msd{0.034}{0.003}\\
+Reversed & $(-1,1)$ & \msd{23.1}{15.3} & H7 & $-18.6$ & $[-26.4,\,-10.9]$ & $-1.53$ & $2.4\times10^{-5}$ & \msd{33.1}{37.2} & \msd{0.036}{0.001}\\
+Swing only & $(0,-2)$ & \msd{31.5}{21.2} & H9 & $-27.1$ & $[-37.4,\,-16.7]$ & $-1.68$ & $4.0\times10^{-6}$ & \msd{80.8}{23.3} & \msd{0.035}{0.002}\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize All rows use the auxiliary signal of the selected configuration and seeds 201--220. The proposed and cooperative rows are the confirmatory runs of Table~\ref{tab:descriptive}. H6--H9 form one Holm family of four two-sided permutation tests ($10^6$ relabelings). The $p$ value of H1 is unadjusted and repeats Table~\ref{tab:hypotheses}. Welch 95\% confidence intervals, and $g$ is Hedges' $g$. The push and nominal columns are secondary outcomes.\end{minipage}
+\end{table}

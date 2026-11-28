@@ -1,7 +1,7 @@
 # Go2 reward-allocation experiments, November 2026
 
 This folder holds the code, plans, per-seed results and analysis scripts of the experiments run between
-2026-11-13 and 2026-11-27. They are the basis of the paper and supersede the three-seed comparison in
+2026-11-13 and 2026-11-28. They are the basis of the paper and supersede the three-seed comparison in
 `../go2_20260915/`.
 
 ## What changed relative to `go2_20260915`
@@ -9,7 +9,7 @@ This folder holds the code, plans, per-seed results and analysis scripts of the 
 - More training seeds: 20 per method in the confirmatory comparisons and 8 per method in the benchmark, against 3.
 - The low-friction condition sets the friction of the ground and of the robot to 0.30. The September protocol set
   the ground only, so the two sets of low-friction numbers are not comparable.
-- More comparators: cooperative training of the same two policies, four other allocations of the auxiliary signal,
+- More comparators: cooperative training of the same two policies, five other allocations of the auxiliary signal,
   a leg-based baseline and single-agent PPO.
 - Hypotheses, endpoints, seeds and tests of the confirmatory comparisons were fixed before the policies were trained.
 - The auxiliary signal uses the configuration selected among five candidates on four separate seeds (posture weight
@@ -30,9 +30,31 @@ environments with at least one fall, and for the time to the first fall (all per
 Not supported: fewer falls under 1.5x pushes (H2, 43.4 against 50.0, p = 0.57;
 H5, p = 0.37). No policy of these methods fell on nominal ground. The reduction holds for friction coefficients from
 0.15 to 0.40. With eight seeds per method the benchmark against other allocations and baselines shows no difference
-in fall rate after Holm adjustment, and there the one-sided allocation, trained with the default signal parameters,
-has the lowest low-friction fall rate. Whether opposite signs are needed is the subject of E8 below.
+in fall rate after Holm adjustment.
 
+## The reduction is not specific to the zero-sum form (E8, H6-H9)
+
+Four other coefficient pairs were trained with the same auxiliary signal as the proposed method, 20 seeds each
+(201-220). The plan was locked on 2026-11-27 before any of these runs started. It fixed the tests, a comparability
+margin of 9.38 falls per 100 episodes, and the rule that the reduction is reported as not specific to the zero-sum
+form if at least one of the four hypotheses is not supported.
+
+| Allocation (stance, swing) | Low-friction falls per 100 episodes | Proposed minus allocation [95% CI] | Holm p | Outcome |
+| --- | ---: | --- | ---: | --- |
+| Proposed (1, -1) | 4.4 +/- 7.1 | | | |
+| Same sign (1, 1), H6 | 5.0 +/- 6.2 | -0.6 [-4.8, 3.7] | 1 | not supported, comparable |
+| Stance only (2, 0), H8 | 3.4 +/- 6.1 | +1.0 [-3.2, 5.2] | 1 | not supported, comparable |
+| Cooperative (0, 0), H1 | 23.2 +/- 12.6 | -18.8 [-25.4, -12.2] | 3.0e-6 (unadjusted) | supported |
+| Reversed (-1, 1), H7 | 23.1 +/- 15.3 | -18.6 [-26.4, -10.9] | 2.4e-5 | supported |
+| Swing only (0, -2), H9 | 31.5 +/- 21.2 | -27.1 [-37.4, -16.7] | 4.0e-6 | supported |
+
+The three allocations with a positive stance coefficient have 3.4 to 5.0 falls per 100 episodes. The three with a
+zero or negative stance coefficient have 23.1 to 31.5. The reduction follows the coefficient of the stance policy.
+The zero-sum form is one of three tested allocations that give it, and it is not necessary for it. Under 1.5x pushes
+the swing-only allocation falls more often than the proposed method (80.8 against 43.4, unadjusted p = 3.6e-4), and
+the other three do not differ from it. Report: `experiment_control/paper_v3/PAPER_V3_E8_REPORT.md`.
+
+![Sign structure](figs/fig_sign_structure.png)
 ![Confirmatory comparison](figs/fig_confirmatory.png)
 ![Friction sweep](figs/fig_friction_sweep.png)
 ![Ablation](figs/fig_ablation.png)
@@ -42,8 +64,9 @@ has the lowest low-friction fall rate. Whether opposite signs are needed is the 
 Every two-policy method uses `r_i = b_i + c_i * q` with base rewards `b_i = R_D + C_i` (shared task reward plus the
 role-specific term) and one auxiliary signal `q = clip(q_scale * (S_prog - kappa * S_pose), -q_clip, q_clip)` built
 from standardized progress and posture scores. The methods differ only in the coefficient pair `(c_stance, c_swing)`
-and in the parameters of `q`: proposed (1, -1), cooperative (0, 0), same sign (1, 1), reversed (-1, 1), one-sided
-(2, 0), asymmetric (4/3, -2/3). Only the auxiliary contributions are zero-sum. The full rewards are not.
+and in the parameters of `q`: proposed (1, -1), cooperative (0, 0), same sign (1, 1), reversed (-1, 1), stance only
+(2, 0), swing only (0, -2), asymmetric (4/3, -2/3). Only the auxiliary contributions of the proposed pair are
+zero-sum. The full rewards are not.
 
 ## Contents
 
@@ -57,21 +80,24 @@ and in the parameters of `q`: proposed (1, -1), cooperative (0, 0), same sign (1
 - `experiment_control/benchmark_analysis/`: analysis of the benchmark (seeds 1-8) and the push levels.
 - `experiment_control/method_v2/`: selection stage (seeds 101-104) and confirmatory stage H1-H3 (seeds 201-220):
   launcher, evaluator, plans with SHA-256 files, reports, deviations.
-- `experiment_control/paper_v3/`: cooperative posture-shaping control (H4, H5), friction sweep, ablation, additional
-  conditions, fall causes, MuJoCo transfer: launcher, scheduler, evaluators, analysis scripts, plan, reports,
-  deviations.
+- `experiment_control/paper_v3/`: cooperative posture-shaping control (H4, H5), sign structure (H6-H9), friction
+  sweep, ablation, additional conditions, fall causes, MuJoCo transfer: launchers, scheduler, evaluators, analysis
+  scripts, plans, reports, deviations. The swing-only pair is the method `cooperative` with its coefficient pair
+  replaced in memory by `launcher_e8.py`, so its run metadata says `cooperative`.
 - `analysis/`: `per_seed_results.csv` (one row per trained policy and test condition), `alt_metrics_per_seed.csv`
   (falls per robot-minute, environments with a fall, time to first fall, computed from the per-episode records by
-  `aggregate_alt_metrics.py`), `gen_tables.py`, `gen_metric_sensitivity.py`, `make_figures.py`, `stats_local.py`, and
-  `verify_claims.py` with `verify_metric_sensitivity.py`, which recompute every number quoted in the paper,
-  including the permutation p values. `verify_claims.py` needs the manuscript source, which is not in this
-  repository while the paper is under review.
-- `figs/`: the three result figures.
+  `aggregate_alt_metrics.py`), `gen_tables.py`, `gen_metric_sensitivity.py`, `gen_sign_structure.py`,
+  `make_figures.py`, `stats_local.py`, and `verify_claims.py` with `verify_metric_sensitivity.py` and
+  `verify_sign_structure.py`, which recompute every number quoted in the paper, including the permutation p values.
+  `verify_claims.py` needs the manuscript source, which is not in this repository while the paper is under review.
+- `figs/`: the four result figures.
 - `SHA256SUMS`: digests of the files in this folder.
 
 In the data and the scripts, `V3_wide_angvel_kappa` is the proposed method, `P0_default` and `proposed_zero_sum`
 are the same allocation with the default signal parameters, and `C0_cooperative` and `cooperative` are the
-cooperative baseline.
+cooperative baseline. `E8_same_sign`, `E8_reversed`, `E8_one_sided` and `E8_swing_only` are the same-sign, reversed,
+stance-only and swing-only allocations with the selected signal parameters. `one_sided` in the benchmark is the
+stance-only allocation with the default parameters.
 
 ## Analysis plans
 
@@ -84,14 +110,14 @@ registry before the runs.
 | Selection stage | `experiment_control/method_v2/STAGE1_PLAN.md`, `STAGE1_PLAN_v2.md` | `8beba7b0...12eb3`, `45bf243b...6bfa3` |
 | H1-H3 | `experiment_control/method_v2/STAGE2_PREREGISTRATION.md` | `6e96e8e8...eb950` |
 | H4-H5 and exploratory analyses | `experiment_control/paper_v3/PAPER_V3_PREREGISTRATION.md` | `0393f1c4...cc83f` |
-| H6-H9 (E8, running) | `experiment_control/paper_v3/PAPER_V3_E8_PREREGISTRATION.md` | `95374f96...20e4c` |
+| H6-H9 (E8, sign structure) | `experiment_control/paper_v3/PAPER_V3_E8_PREREGISTRATION.md` | `95374f96...20e4c` |
+| H10 (E9, running) | `experiment_control/paper_v3/PAPER_V3_E9_PREREGISTRATION.md` | `286693cd...99d59` |
 
-## E8: sign structure at the selected configuration (in progress)
+## E9: single policy matched in objective, budget and parameter count (in progress)
 
-E8 trains four other coefficient pairs with the selected signal parameters, 20 seeds each: same sign (1, 1), reversed
-(-1, 1), stance only (2, 0) and swing only (0, -2). Its plan was locked on 2026-11-27 before any E8 run started and is
-published here before the results exist. The plan fixes the interpretation: if any of the four comparisons is not
-supported, the paper must say that the low-friction reduction is not specific to the antisymmetric form. No E8
+E9 trains one policy with the mean of the two role rewards, the same training budget and as many actor parameters as
+the two role actors together, with 20 seeds, and compares it with the proposed method on low-friction ground (H10).
+Its plan was locked on 2026-11-28 before any E9 run started and is published here before the results exist. No E9
 outcome is in this folder.
 
 ## Regenerating tables and figures
@@ -108,8 +134,9 @@ python make_figures.py    # writes ../figs/*.pdf
 
 All results come from simulation of one robot on flat ground with forward velocity commands and a fixed trot. No
 closed-loop stability guarantee is claimed. The MuJoCo transfer points in the same direction as the Isaac Gym result
-without reaching significance against the cooperative baseline. Operations logs (`DEVIATIONS.md`) are published as
-written, except that one other user's account name on the shared server was replaced by `<another account>`.
+without reaching significance against the cooperative baseline. The sign-structure comparison covers five coefficient
+pairs at one magnitude. Operations logs (`DEVIATIONS.md`) are published as written, except that one other user's
+account name on the shared server was replaced by `<another account>`.
 
 ## 中文说明
 
@@ -117,4 +144,7 @@ written, except that one other user's account name on the shared server was repl
 主要结论：低摩擦（μ = 0.30）跌倒率从每百回合 23.2 降到 4.4（各 20 个训练种子，事先固定假设）。
 把同样的姿态项同号加给两个角色不能复现这一效果。强推力下没有可靠差异。
 十一月的低摩擦条件同时设置地面和机器人的摩擦系数，与九月的数字不可比，请以本目录为准。
-符号结构是否必要由 E8 检验，计划已锁定并随本目录公开，结果尚未产生。
+符号结构实验（E8）的结果：把辅助信号只给支撑腿策略 (2, 0) 或同号给两个策略 (1, 1)，跌倒率与本文方法相当（3.4、5.0 对 4.4）。
+只给摆动腿策略 (0, -2) 或反号 (-1, 1) 则没有改善（31.5、23.1）。
+因此这一改善并不是零和形式特有的，起作用的是支撑腿策略的系数为正。
+单策略匹配基线（E9）的计划已锁定并随本目录公开，结果尚未产生。

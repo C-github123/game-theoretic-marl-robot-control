@@ -1,6 +1,6 @@
 """Manuscript figures, generated from per_seed_results.csv (exported read-only from the evaluation outputs).
 
-Run:  python make_figures.py          (writes figs/fig_confirmatory.pdf, fig_friction_sweep.pdf, fig_ablation.pdf)
+Run:  python make_figures.py          (writes figs/fig_confirmatory.pdf, fig_friction_sweep.pdf, fig_ablation.pdf, fig_sign_structure.pdf)
 
 Style: conventional journal figure. Serif type that matches the manuscript text, closed axes frame with inward ticks,
 no background grid, black and two dark colors, error bars instead of shaded bands, and marker shape plus line style as
@@ -21,6 +21,7 @@ DATA = HERE / "per_seed_results.csv"
 FIGS = HERE.parent / "figs"
 
 BLACK, BLUE, RED, GRAY = "#000000", "#1f4e9c", "#b3261e", "#6b6b6b"
+PDF_META = {"CreationDate": None}  # no time stamp, so that an unchanged figure is an unchanged file
 
 plt.rcParams.update({
     "font.family": "serif",
@@ -115,7 +116,7 @@ def fig_confirmatory(data):
         ax.set_title(title, loc="left", pad=4)
     axes[0].set_ylabel("Falls per 100 episodes")
     fig.subplots_adjust(left=0.075, right=0.995, top=0.91, bottom=0.17, wspace=0.05)
-    fig.savefig(FIGS / "fig_confirmatory.pdf")
+    fig.savefig(FIGS / "fig_confirmatory.pdf", metadata=PDF_META)
     plt.close(fig)
 
 
@@ -147,7 +148,7 @@ def fig_friction(data):
     ax.set_ylabel("Falls per 100 episodes")
     ax.legend(loc="upper right", frameon=False, handlelength=2.6, borderaxespad=0.4)
     fig.subplots_adjust(left=0.14, right=0.975, top=0.97, bottom=0.165)
-    fig.savefig(FIGS / "fig_friction_sweep.pdf")
+    fig.savefig(FIGS / "fig_friction_sweep.pdf", metadata=PDF_META)
     plt.close(fig)
 
 
@@ -178,7 +179,41 @@ def fig_ablation(data):
         ax.set_title(title, loc="left", pad=4)
     axes[0].set_ylabel("Falls per 100 episodes\n(low friction)")
     fig.subplots_adjust(left=0.085, right=0.995, top=0.90, bottom=0.2, wspace=0.06)
-    fig.savefig(FIGS / "fig_ablation.pdf")
+    fig.savefig(FIGS / "fig_ablation.pdf", metadata=PDF_META)
+    plt.close(fig)
+
+
+def fig_sign_structure(data):
+    """Six coefficient pairs with the auxiliary signal of the selected configuration, seeds 201-220."""
+    groups = [("$(1,-1)$", "stage2", "V3_wide_angvel_kappa", True),
+              ("$(1,1)$", "E8", "E8_same_sign", False),
+              ("$(2,0)$", "E8", "E8_one_sided", False),
+              ("$(0,0)$", "stage2", "C0_cooperative", False),
+              ("$(-1,1)$", "E8", "E8_reversed", False),
+              ("$(0,-2)$", "E8", "E8_swing_only", False)]
+    names = ["Proposed", "Same sign", "Stance only", "Coop.", "Reversed", "Swing only"]
+    fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.85), sharey=True)
+    for ax, (cond, title) in zip(axes, (("low_friction", "(a) Low friction ($\\mu=0.30$)"),
+                                        ("push_x1.5", "(b) Pushes, $1.5\\times$"))):
+        for i, (tick, exp, group, selected) in enumerate(groups):
+            y = values(data, exp, group, cond, list(range(201, 221)))
+            strip(ax, i, y, selected, width=0.2)
+            mean_mark(ax, i, y, half=0.27)
+        ax.axvline(2.5, color=GRAY, linewidth=0.6, linestyle=(0, (4, 3)), zorder=1)
+        ax.text(1.0, 103.5, "$c_{\\mathrm{st}}>0$", ha="center", va="center", fontsize=8.5)
+        ax.text(4.0, 103.5, "$c_{\\mathrm{st}}\\leq 0$", ha="center", va="center", fontsize=8.5)
+        ax.set_xticks(range(len(groups)))
+        ax.set_xticklabels(["%s\n%s" % (n, g[0]) for n, g in zip(names, groups)], fontsize=7.6)
+        ax.tick_params(axis="x", length=0)
+        ax.set_xlim(-0.6, len(groups) - 0.1)
+        ax.set_ylim(-4, 109)
+        ax.set_yticks([0, 20, 40, 60, 80, 100])
+        ax.set_title(title, loc="left", pad=4)
+    axes[0].set_ylabel("Falls per 100 episodes")
+    fig.text(0.535, 0.015, "Allocation and coefficient pair $(c_{\\mathrm{st}},c_{\\mathrm{sw}})$", ha="center", va="bottom",
+             fontsize=9)
+    fig.subplots_adjust(left=0.075, right=0.995, top=0.915, bottom=0.2, wspace=0.05)
+    fig.savefig(FIGS / "fig_sign_structure.pdf", metadata=PDF_META)
     plt.close(fig)
 
 
@@ -187,4 +222,5 @@ if __name__ == "__main__":
     fig_confirmatory(d)
     fig_friction(d)
     fig_ablation(d)
+    fig_sign_structure(d)
     print("figures written to", FIGS)

@@ -1,7 +1,7 @@
 \begin{table}[pos=!htbp]
 \centering\renewcommand{\baselinestretch}{1}\small
 \setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.05}
-\caption{Benchmark against alternative allocations and baselines (eight training seeds, 1--8, per method; exploratory). All alternative allocations use the auxiliary-signal parameters of the default configuration. No difference in fall rate between the proposed method and another method remains after Holm adjustment. Values are mean $\pm$ sample standard deviation across seeds.}
+\caption{Benchmark against alternative allocations and baselines (eight training seeds, 1--8, per method; exploratory). All alternative allocations use the auxiliary-signal parameters of the default configuration (Table~\ref{tab:sign_structure} reports them with the selected configuration and 20 seeds). No difference in fall rate between the proposed method and another method remains after Holm adjustment. Values are mean $\pm$ sample standard deviation across seeds.}
 \label{tab:benchmark}
 \begin{tabular}{@{}lccrrcc@{}}
 \toprule
@@ -13,10 +13,10 @@ Default configuration & $+q$ & $-q$ & \msd{7.7}{4.3} & \msd{61.5}{32.0} & \msd{0
 Cooperative & 0 & 0 & \msd{21.9}{15.0} & \msd{41.9}{38.1} & \msd{0.034}{0.002} & \msd{0.166}{0.016}\\
 Same sign & $+q$ & $+q$ & \msd{11.2}{9.2} & \msd{84.2}{6.0} & \msd{0.033}{0.004} & \msd{0.147}{0.011}\\
 Reversed & $-q$ & $+q$ & \msd{24.6}{16.0} & \msd{43.8}{31.6} & \msd{0.036}{0.002} & \msd{0.187}{0.027}\\
-One-sided & $+2q$ & 0 & \msd{5.4}{6.1} & \msd{58.3}{34.5} & \msd{0.037}{0.002} & \msd{0.120}{0.013}\\
+Stance only & $+2q$ & 0 & \msd{5.4}{6.1} & \msd{58.3}{34.5} & \msd{0.037}{0.002} & \msd{0.120}{0.013}\\
 Asymmetric & $+\tfrac43q$ & $-\tfrac23q$ & \msd{14.6}{9.3} & \msd{61.7}{38.5} & \msd{0.035}{0.004} & \msd{0.161}{0.019}\\
 Leg-based (four agents) & -- & -- & \msd{28.1}{30.5} & \msd{83.5}{20.0} & \msd{0.045}{0.007} & \msd{0.165}{0.014}\\
 Single-agent PPO & -- & -- & \msd{25.8}{17.4} & \msd{86.2}{10.1} & \msd{0.038}{0.004} & \msd{0.147}{0.007}\\
 \bottomrule\end{tabular}
-\par\smallskip\begin{minipage}{\linewidth}\footnotesize No policy fell on nominal ground or under $1\times$ pushes except one leg-based policy. The one-sided allocation gives $2q_t$ to the stance policy so that the difference between the two role rewards equals that of the proposed allocation.\end{minipage}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize No policy fell on nominal ground or under $1\times$ pushes except one leg-based policy. The stance-only allocation gives $2q_t$ to the stance policy so that the difference between the two role rewards equals that of the proposed allocation.\end{minipage}
 \end{table}

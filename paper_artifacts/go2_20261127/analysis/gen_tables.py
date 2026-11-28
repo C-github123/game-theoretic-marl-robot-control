@@ -204,7 +204,7 @@ def e1(path):
 M, S = e1("e1_main/descriptive_statistics.csv"), e1("e1_supp/descriptive_statistics.csv")
 names = [("Proposed (selected configuration)", V3, "$+q$", "$-q$"), ("Default configuration", "proposed_zero_sum", "$+q$", "$-q$"),
          ("Cooperative", "cooperative", "0", "0"), ("Same sign", "same_sign", "$+q$", "$+q$"),
-         ("Reversed", "reversed", "$-q$", "$+q$"), ("One-sided", "one_sided", "$+2q$", "0"),
+         ("Reversed", "reversed", "$-q$", "$+q$"), ("Stance only", "one_sided", "$+2q$", "0"),
          ("Asymmetric", "asymmetric", "$+\\tfrac43q$", "$-\\tfrac23q$"),
          ("Leg-based (four agents)", "masq_baseline", "--", "--"), ("Single-agent PPO", "single_agent_ppo", "--", "--")]
 body = []
@@ -226,7 +226,7 @@ for name, m, a, b in names:
 write("tab_benchmark", """
 \\begin{table}[pos=!htbp]
 %s
-\\caption{Benchmark against alternative allocations and baselines (eight training seeds, 1--8, per method; exploratory). All alternative allocations use the auxiliary-signal parameters of the default configuration. No difference in fall rate between the proposed method and another method remains after Holm adjustment. Values are mean $\\pm$ sample standard deviation across seeds.}
+\\caption{Benchmark against alternative allocations and baselines (eight training seeds, 1--8, per method; exploratory). All alternative allocations use the auxiliary-signal parameters of the default configuration (Table~\\ref{tab:sign_structure} reports them with the selected configuration and 20 seeds). No difference in fall rate between the proposed method and another method remains after Holm adjustment. Values are mean $\\pm$ sample standard deviation across seeds.}
 \\label{tab:benchmark}
 \\begin{tabular}{@{}lccrrcc@{}}
 \\toprule
@@ -236,7 +236,7 @@ Method & Stance & Swing & Low friction & Push $1.5\\times$ & Nominal & Push $1\\
 \\bottomrule\\end{tabular}
 %s
 \\end{table}
-""" % (HEAD % 4, "\n".join(body), NOTE % "No policy fell on nominal ground or under $1\\times$ pushes except one leg-based policy. The one-sided allocation gives $2q_t$ to the stance policy so that the difference between the two role rewards equals that of the proposed allocation."))
+""" % (HEAD % 4, "\n".join(body), NOTE % "No policy fell on nominal ground or under $1\\times$ pushes except one leg-based policy. The stance-only allocation gives $2q_t$ to the stance policy so that the difference between the two role rewards equals that of the proposed allocation."))
 
 # ---------------------------------------------------------------- ablation / sensitivity (p from PAPER_V3_E4_REPORT.md)
 s10, s5 = list(range(201, 211)), list(range(201, 206))
@@ -310,3 +310,4 @@ ep = list(csv.DictReader((B / "e5" / "e5_all_episodes.csv").open(newline="")))
 print("E5 columns:", list(ep[0].keys()))
 
 import gen_metric_sensitivity  # noqa: E402,F401  (writes tab_metric_sensitivity)
+import gen_sign_structure  # noqa: E402,F401  (writes tab_sign_structure)
