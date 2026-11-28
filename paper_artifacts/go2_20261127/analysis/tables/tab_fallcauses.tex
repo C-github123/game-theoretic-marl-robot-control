@@ -1,0 +1,16 @@
+\begin{table}[pos=!htbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.05}
+\caption{Termination causes of the falls, summed over training seeds. On low-friction ground the cooperative policies fall by excessive roll and by base contact in nearly equal numbers, whereas base-contact falls are almost absent for the proposed method (11 of 543).}
+\label{tab:fallcauses}
+\begin{tabular}{@{}lcrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{Low friction} & \multicolumn{4}{c}{Push $1.5\times$}\\\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+Method & $n$ & Falls & Roll & Pitch & Contact & Falls & Roll & Pitch & Contact\\\midrule
+Proposed & 20 & 543 & 532 & 0 & 11 & 17399 & 16798 & 445 & 197\\
+Cooperative & 20 & 3449 & 1749 & 1 & 1706 & 27811 & 25671 & 906 & 1321\\
+Cooperative + posture $1\times$ & 20 & 4338 & 2667 & 10 & 1665 & 37704 & 34984 & 853 & 2044\\
+Default configuration & 12 & 8843 & 7686 & 6 & 1151 & 18594 & 16620 & 865 & 1228\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize Roll: $|\text{roll}|>0.8$~rad. Pitch: $|\text{pitch}|>1.0$~rad. Contact: contact force above 1~N on the base. A fall can satisfy more than one criterion at the same step, so the causes can add to slightly more than the number of falls. Totals are not normalized by the number of seeds $n$.\end{minipage}
+\end{table}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "protocol_sha256": "01e69945ca368274479b550d8c17e95c5c88345c23e462c33e2ebeefdecfe5cc",
+  "formal_tasks": 384,
+  "seed_metric_rows": 7344,
+  "descriptive_rows": 918,
+  "primary_planned": 42,
+  "global_planned": 672,
+  "primary_testable": 48,
+  "global_testable": 758,
+  "min_two_sided_permutation_p": 0.0001554001554001554,
+  "min_possible_global_holm_p": 0.10442890442890443,
+  "figure_paths": [],
+  "result_bytes": 1508229960,
+  "analysis_source_sha256": "4ca4bdc6b7a72feb07c31290808268c05f78a82e8fe2290f8ab673128c368590",
+  "all_training_seeds_retained": true
+}

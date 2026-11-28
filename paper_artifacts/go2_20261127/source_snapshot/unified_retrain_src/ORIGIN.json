@@ -1,0 +1,286 @@
+{
+  "legged_gym/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/__init__.py",
+    "sha256": "6a255b7f9ad90ddb96036a32e711dfe4a49dcb26c9c2e8e891417ad9edecc8f6"
+  },
+  "legged_gym/envs/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/envs/__init__.py",
+    "sha256": "a37479d8cf191a46bd8d84478cdd4b3293a8e183438632359a2390da33b611eb"
+  },
+  "legged_gym/envs/base/base_config.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/envs/base/base_config.py",
+    "sha256": "0597eabb0aa9422240ea408e7bd3aa0ebc9ec36cc781d1e5fb26773ca3579362"
+  },
+  "legged_gym/envs/base/base_task.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/envs/base/base_task.py",
+    "sha256": "cb90416518aa40449d7ba7c186b863799c5cb2dd69e7cc2ac44763c1691d2dfd"
+  },
+  "legged_gym/envs/base/legged_robot.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/envs/base/legged_robot.py",
+    "sha256": "99b681175c78bb21ac90fca30cc84d013ba12648ff3d794d1da08a2fdc9f32d5"
+  },
+  "legged_gym/envs/base/legged_robot_config.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/envs/base/legged_robot_config.py",
+    "sha256": "619bb6bba15e3b20421efced99e0db1d445ed028a846ee7dc8f619a80eece6c7"
+  },
+  "legged_gym/envs/go2/go2_config.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/envs/go2/go2_config.py",
+    "sha256": "3b342183b5433d903a8d13b7c437fff3e611161f853a36193f82a1e40e915781"
+  },
+  "legged_gym/envs/go2/go2_config_mappo.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/envs/go2/go2_config_mappo.py",
+    "sha256": "1874a8be1f0edfceca3fc61adf542114b42b7f5b01c88df129ddbed777d785a3"
+  },
+  "legged_gym/envs/go2/go2_env.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/envs/go2/go2_env.py",
+    "sha256": "aa75a4b8a0b30c8438d53e8fb7c8b40a6c269e30f3798878220736398cd9ef9e"
+  },
+  "legged_gym/envs/go2/go2_env_mappo.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/envs/go2/go2_env_mappo.py",
+    "sha256": "aa800784aa47277a6162b92ec8ec1f06f8bbcc0b15a8fb198f567e80a47d036b"
+  },
+  "legged_gym/scripts/command_schedule_v3.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/scripts/command_schedule_v3.py",
+    "sha256": "5261ed9ee21fbf04fbc849e6f0902a4e10331db2c221f0357880e48d82a04f01"
+  },
+  "legged_gym/scripts/eval_mappo_command_change_v3.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/scripts/eval_mappo_command_change_v3.py",
+    "sha256": "c58c12abd19738e3406fd6fe49438fed5035add4f7deefa18c36094ccfacdf70"
+  },
+  "legged_gym/scripts/eval_mappo_robustness.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/scripts/eval_mappo_robustness.py",
+    "sha256": "91a0e108b1d238d85e83736e856a9cdcc4125197a9d1bc7194427ba6d022fe4e"
+  },
+  "legged_gym/scripts/eval_mappo_robustness_v2.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/scripts/eval_mappo_robustness_v2.py",
+    "sha256": "6153a334e114a30cbae7a854a5831f755b5c97f5cd73d5b7636e4011dfc1f17b"
+  },
+  "legged_gym/scripts/eval_metrics_v2.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/scripts/eval_metrics_v2.py",
+    "sha256": "efa3c6d5e004a62e7061ab7759acdee344023dc8222c6ae7371447c4471d2ed2"
+  },
+  "legged_gym/scripts/play_mappo.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/scripts/play_mappo.py",
+    "sha256": "f9e6080e92ff4e61d6a8ccdaa3e90277677c30d34b0b8993129418d602222bef"
+  },
+  "legged_gym/scripts/train_mappo.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/scripts/train_mappo.py",
+    "sha256": "fad71ea0cc6d3be2bc756f0b24b5d8890c62f2d2d2ef36aaf40538c984cda97f"
+  },
+  "legged_gym/utils/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/utils/__init__.py",
+    "sha256": "4377d4cc7058eca2e8c169b7cc024cf5d59343f5e747d1bce6c7474bb7da5dd5"
+  },
+  "legged_gym/utils/helpers.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/utils/helpers.py",
+    "sha256": "f7b42c5ad68cb3fc024e9f30d633c727821020529bc9225c73c419dfa9d82fd8"
+  },
+  "legged_gym/utils/isaacgym_utils.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/utils/isaacgym_utils.py",
+    "sha256": "95a3b10c4e0cd7254812c2a2cc2dfb4fb01e89d5a23fd233fcfdb922070200f8"
+  },
+  "legged_gym/utils/logger.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/utils/logger.py",
+    "sha256": "14f72701f376ec0aab2d1f432de6c97a8b2d221aa39f6b90bd28edaa9282c852"
+  },
+  "legged_gym/utils/math.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/utils/math.py",
+    "sha256": "4b2d840dd02515e236ce0cc9b21f4e0a049cb9e22a203ba93f3f253a9bd7691d"
+  },
+  "legged_gym/utils/task_registry.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/utils/task_registry.py",
+    "sha256": "28c56494561a002dd989efbb8b39a85ae347b1e6ee02c142bf3158dfb0268c6d"
+  },
+  "legged_gym/utils/terrain.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/legged_gym/utils/terrain.py",
+    "sha256": "4ccfbf2dcb9d26473d06891387b4c69854e5df75c410bb42a936cf2587d60c45"
+  },
+  "rsl_rl_marl/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/rsl_rl_marl/__init__.py",
+    "sha256": "e997efbe82d7b9aba19002733286fa7fae303f0cd5458cb273308315aea4a95f"
+  },
+  "rsl_rl_marl/algorithms/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/rsl_rl_marl/algorithms/__init__.py",
+    "sha256": "ea3cc328774369c6a051fb91cc5fdd63ab691d62ea236ddc385b318dda6ae7ce"
+  },
+  "rsl_rl_marl/algorithms/mappo.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/rsl_rl_marl/algorithms/mappo.py",
+    "sha256": "6bf879ca09be8a73ee1258760120effd315b7a567dd1afeeb2b1b9f56d471f97"
+  },
+  "rsl_rl_marl/modules/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/rsl_rl_marl/modules/__init__.py",
+    "sha256": "3cafccebb59434913e2f01a995997dfe54473b288ca576be953a2a010977838a"
+  },
+  "rsl_rl_marl/modules/multi_agent_actor_critic.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/rsl_rl_marl/modules/multi_agent_actor_critic.py",
+    "sha256": "7bda18abf0dd505bc9ae342392b68b2dd178248381dcd0a5c7525dda412c6f7c"
+  },
+  "rsl_rl_marl/runners/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/rsl_rl_marl/runners/__init__.py",
+    "sha256": "7480245ebf189d75852e66812829aa2248d1c662e0dd4f49b8cb73fb09728038"
+  },
+  "rsl_rl_marl/runners/mappo_on_policy_runner.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/rsl_rl_marl/runners/mappo_on_policy_runner.py",
+    "sha256": "60abfbdb5107cf2b79f4b13a31c26b392bc88b9707360f3869b83e600127c2e0"
+  },
+  "rsl_rl_marl/storage/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/rsl_rl_marl/storage/__init__.py",
+    "sha256": "e471bd672a33c12324e672ac3d6ee30d8f2a13803ff37650b595b487db093aaf"
+  },
+  "rsl_rl_marl/storage/multi_agent_rollout_storage.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/rsl_rl_marl/storage/multi_agent_rollout_storage.py",
+    "sha256": "b2aed3f57cb57ed44ae2e783e24ac1c32a39eef85259d3b7e045d15e20b91f60"
+  },
+  "rsl_rl_marl/utils/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/rsl_rl_marl/utils/__init__.py",
+    "sha256": "adce4271621566cd0c81d8331dcc9b1e659072d2fddc83ffbcafdbb3f5cfaf3e"
+  },
+  "rsl_rl_marl/utils/action_routing.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/rsl_rl_marl/utils/action_routing.py",
+    "sha256": "49bb8b9740f2a9e74fc6e40352d97d4ec05a0acc2bc457102bb99a999edd0400"
+  },
+  "rsl_rl_marl/utils/reproducibility.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/rsl_rl_marl/utils/reproducibility.py",
+    "sha256": "1fcfb01541b9a900c6ff1ec299c2574ab91f94c964c8cf9d46f59f60eee4c90a"
+  },
+  "rsl_rl_marl/utils/reward_allocation.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/ours/rsl_rl_marl/utils/reward_allocation.py",
+    "sha256": "406cc1158406a835e0ca77fc3b8e745b4aee504ccc57aba48959a037f90e7802"
+  },
+  "legged_gym/envs/go2/go2_env_masq.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/masq/legged_gym/envs/go2/go2_env_masq.py",
+    "sha256": "58cb998bb14811f903f6c0004ce2d8b8f18a22ca07157cba28ba7ec9812768ef"
+  },
+  "legged_gym/envs/go2/go2_config_masq.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/masq/legged_gym/envs/go2/go2_config_masq.py",
+    "sha256": "c5cabac49643266a3f100d30e989db20d8f223b1caf182d1d2aa4282ee252e1f"
+  },
+  "rsl_rl_marl/algorithms/masq.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/masq/rsl_rl_marl/algorithms/masq.py",
+    "sha256": "aedd4c589257200113996720c9fdf8a5f3f77fba4cbe812684fb44b1fcebc179"
+  },
+  "rsl_rl_marl/storage/masq_rollout_storage.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/masq/rsl_rl_marl/storage/masq_rollout_storage.py",
+    "sha256": "2fb2712ff6ffbab608a6c818d69b296bcf1509eb87f11ab361659572147a5e99"
+  },
+  "rsl_rl_marl/modules/masq_actor_critic.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/masq/rsl_rl_marl/modules/masq_actor_critic.py",
+    "sha256": "b85ef2c51c4603bb9ffe6de6c850e9604398ebd07012a8b10e1c4a9e92499aca"
+  },
+  "rsl_rl_marl/runners/masq_on_policy_runner.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/masq/rsl_rl_marl/runners/masq_on_policy_runner.py",
+    "sha256": "82b245430d39a7e61699726896e7ebadbaa06f50e7ec81b2599f4bb5c828a65a"
+  },
+  "rsl_rl_marl/utils/leg_action_routing.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/source_snapshot/masq/rsl_rl_marl/utils/action_routing.py",
+    "sha256": "6e1cc83664462308d809ec5640337c940802185623ab1026d9341295c1b53ef3"
+  },
+  "rsl_rl/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/__init__.py",
+    "sha256": "5c70c5a865ae3a49f5201bfc873678548b69f3b0ddec4d00bcf8bf28bb24f33d"
+  },
+  "rsl_rl/algorithms/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/algorithms/__init__.py",
+    "sha256": "b871388670b7f2f7c6b1cc68307df9c63edb91161db685037553039dca1f326a"
+  },
+  "rsl_rl/algorithms/ppo.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/algorithms/ppo.py",
+    "sha256": "33d531858767e49bbffce8030ac2879a30a00a64caeef0f87502285fa15301cd"
+  },
+  "rsl_rl/env/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/env/__init__.py",
+    "sha256": "b4c617f8535f521496d62b4b057e6523a6d2f83520e3c0ce3a0c2ee0ef028b5c"
+  },
+  "rsl_rl/env/vec_env.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/env/vec_env.py",
+    "sha256": "6e8f46bec6a4081f4248f010bf5641f71b51cdbaa0282bce76e6ef5580caace7"
+  },
+  "rsl_rl/modules/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/modules/__init__.py",
+    "sha256": "eed84b0de75791dfb19dd154e375327c2c651b34489e172c2ce84418fe0d3f11"
+  },
+  "rsl_rl/modules/actor_critic.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/modules/actor_critic.py",
+    "sha256": "7113dd5cfcc8a7220400b50e07a33fd7261cea31c781728156051ea36af0b991"
+  },
+  "rsl_rl/modules/actor_critic_recurrent.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/modules/actor_critic_recurrent.py",
+    "sha256": "db5eeb05c963e5ab61829b076a7360ce9441deb0441cca7e08d214623cadce3c"
+  },
+  "rsl_rl/runners/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/runners/__init__.py",
+    "sha256": "283d123d97870a59e8084344e0de3946bfa1cfbee1dd298215c72926499882f8"
+  },
+  "rsl_rl/runners/on_policy_runner.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/runners/on_policy_runner.py",
+    "sha256": "3a704d0cdf74c4637dc34e25660de122308a0443a0a91eff03b1bbcafe3fb8d7"
+  },
+  "rsl_rl/storage/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/storage/__init__.py",
+    "sha256": "21de5f6f3fe07b2bd6b3b366e2394ff2196d01728c114ded3491e75d4f596724"
+  },
+  "rsl_rl/storage/rollout_storage.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/storage/rollout_storage.py",
+    "sha256": "0ad19bda4b39f06b869426a70462d438a46fdbffcf91d21a247eb203c049128e"
+  },
+  "rsl_rl/utils/__init__.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/utils/__init__.py",
+    "sha256": "6a29eb8996bfc2a2d799282851f6d23fbe446a9e743ad1aeb8031026c101183c"
+  },
+  "rsl_rl/utils/utils.py": {
+    "source": "/data/xiuze_xia/jingwen/rsl_rl/rsl_rl/utils/utils.py",
+    "sha256": "c883c535b2a7eda3ffdc2200505a4ae36dc12cdcf9fc6d306eb2b30f64f202fc"
+  },
+  "unified/main_controller.py": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/scripts/kl_control.py",
+    "sha256": "e313a8e25b210eca5e3c5f259d638be196bd43bad46dd4ff6698a7c4f3cdbe27"
+  },
+  "configs/ours.json": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/configs/ours_legacy_s1.json",
+    "sha256": "5f89f1f82ec40279cc5c5b32a9cfa39f4085e3f71c3cbf7aaf117301573005af"
+  },
+  "configs/masq.json": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/configs/masq_legacy_s1.json",
+    "sha256": "943f4d29e225f3c725b03a3a58c4de7acd675150e2daa75aef3847aa085caf0e"
+  },
+  "configs/command_sequences/evaluation_seed_1.csv": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/configs/command_sequences/evaluation_seed_1.csv",
+    "sha256": "7bb6fd2810b87630113b07dd8b2cb49a8dcb1bcfe0965b94d5d44f45366b6bec"
+  },
+  "configs/command_sequences/evaluation_seed_1_manifest.json": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/paper_exports/go2_20260915/comparison/configs/command_sequences/evaluation_seed_1_manifest.json",
+    "sha256": "7e239495a058dd6999bdcf13f9efe7117f6595d072c297f8fa131bf9ca90e8d2"
+  },
+  "resources/robots/go2/dae/base.dae": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/base.dae",
+    "sha256": "e52bebbb5c7ff1f6aedee620c9b5b349f6e965360ecc63a9bb743eeff2d0be64"
+  },
+  "resources/robots/go2/dae/calf.dae": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/calf.dae",
+    "sha256": "29872fa1a435b92bc2b395fdfa7f0aee26101db3c494681896bd4ef24ee7883c"
+  },
+  "resources/robots/go2/dae/calf_mirror.dae": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/calf_mirror.dae",
+    "sha256": "79c66be7ed06760bd5001c067a1fb0ac517f639d8b1a5f89be471903b3f359e1"
+  },
+  "resources/robots/go2/dae/foot.dae": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/foot.dae",
+    "sha256": "ffbd95fd641866ce9bd277aa249b92dafc9148d70131fa2c52709a35ce5b710b"
+  },
+  "resources/robots/go2/dae/hip.dae": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/hip.dae",
+    "sha256": "8735e10617afe252cef0844c1d139d15bc6d4c653660d742fea9fe05c2704d8f"
+  },
+  "resources/robots/go2/dae/thigh.dae": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/thigh.dae",
+    "sha256": "a622381ae308897ff143b8bbf02f075457c342b22984205040424a5a983246fa"
+  },
+  "resources/robots/go2/dae/thigh_mirror.dae": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/dae/thigh_mirror.dae",
+    "sha256": "c7bae0b0565c2aa4b7cc15a538d795e9153e0f10c821cc18429e92693172bdc6"
+  },
+  "resources/robots/go2/urdf/go2.urdf": {
+    "source": "/data/xiuze_xia/jingwen/unitree_rl_gym/github_release/game-theoretic-marl-robot-control/resources/robots/go2/urdf/go2.urdf",
+    "sha256": "4f306754e9b3d73930ac8362aa456eb8912f2e886665618e7eced9627c1704a4"
+  }
+}

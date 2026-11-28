@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-11-22T21:08:24+08:00",
+  "revision": "20261124_gpu0125_migration; previous manifest preserved in _revisions/20261124_gpu0125_migration/",
+  "files": {
+    "analyze.py": "04539e3adb70ce03192006a9208ed1ba0a30481e02467fcc5e0bf14ad76ec43c",
+    "eval_queue.py": "2818d36fa92d7867e770efd19b5337df605b3c7573ff9d92d122b29ee0f19162",
+    "evaluate.py": "a0a9ccdfce7f68cc24992808100b4e9fa17db43ad6a67a2fbc76e3a24111a4cf",
+    "launcher.py": "2c3beae853906fd021d04799b919e8deceb9ff3a31631f7a01522bda2cee9089",
+    "prepare.py": "9b7baa1bca5e70f317a56d236e263605b7de301cd961b569c8f72e840c316078",
+    "q_observer.py": "6abfe1c61258a553d8595183b5531d5e57ebcfeed25b1304e36b7a6744e2d5fb",
+    "supervisor.py": "b38ebe511fbb51e4c697a287cd1bfaeddf6b92c49350875e8dde0b689bf19df3",
+    "test_pilot_calibration.py": "b43d04e76f74b99cd632af92d69b46ce525111bf9e281491b133a62c3639b575",
+    "test_evaluation.py": "bfaf3379bdaf4566b1953a05daf46abb3313f8d84bd89170ca7a6da026b5b618",
+    "test_q_observer.py": "91d970a513c9c430dfd7159d99fb46d8af2b6b4a70b43ab52307a758058e08bb",
+    "test_supervisor.py": "a881ecba3b47e18fe13f1c31e9003a2d047cbbeb13976b4251f9a68f71423726",
+    "workflow.py": "2966717702773dde7be90eba77e9cd5af61111240591145d957d1df23b06f18a",
+    "STAGE1_PLAN_v2.md": "45bf243bf776e1ffceb55977c371013be9dcab4a1b2aa504ba98e19ce296bfa3"
+  }
+}

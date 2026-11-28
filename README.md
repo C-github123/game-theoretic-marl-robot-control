@@ -1,8 +1,14 @@
 # Game-theoretic MARL for Unitree Go2
 
+## Go2 reward-allocation experiments (2026-11-27, current)
+
+[Code snapshot, analysis plans, per-seed results and analysis scripts](paper_artifacts/go2_20261127/README.md)
+
+With 20 training seeds per method and hypotheses fixed in advance, the method reduces falls on low-friction ground (friction coefficient 0.30) from 23.2 to 4.4 per 100 episodes relative to cooperative training of the same two policies. No reliable difference was found under strong pushes. These experiments supersede the three-seed comparison of 2026-09-15 below. They use more seeds and a low-friction condition that sets the friction of both ground and robot, so use the November results. The code at the repository root is the earlier release. The frozen source of the November experiments is in `paper_artifacts/go2_20261127/source_snapshot/`.
+
 [MASQ-style baseline comparison and hyperparameter sensitivity summary (Chinese)](docs/ADDITIONAL_EXPERIMENTS_zh.md): four-scenario results, final training rewards, three-seed statistics and tradeoffs.
 
-## Go2 analytic-KL comparison and sensitivity (2026-09-15)
+## Go2 analytic-KL comparison and sensitivity (2026-09-15, superseded)
 
 [Selected paper artifacts](paper_artifacts/go2_20260915/README.md) · [Full paper ZIP and final models](https://github.com/C-github123/game-theoretic-marl-robot-control/releases/tag/go2-paper-20260915)
 

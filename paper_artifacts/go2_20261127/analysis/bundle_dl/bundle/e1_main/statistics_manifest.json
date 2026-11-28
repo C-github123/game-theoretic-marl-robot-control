@@ -1,0 +1,24 @@
+{
+  "training_seed_unit": true,
+  "n": 8,
+  "completed_evaluations": 256,
+  "exact_label_permutations": 12870,
+  "paired_sign_permutations": 256,
+  "global_holm_tests": 168,
+  "within_metric_holm_tests": {
+    "velocity_tracking_error": 32,
+    "pitch_rms": 32,
+    "roll_rms": 0,
+    "foot_slip": 32,
+    "falls_per_100_episodes": 32,
+    "recovery_success_rate": 8,
+    "mean_survival_seconds": 32
+  },
+  "descriptive_ci": "Student t, df=7, no clipping to physical bounds",
+  "difference": "Proposed minus comparator",
+  "difference_ci": "Welch t, unadjusted 95%; multiplicity adjustments apply to exact permutation p-values",
+  "effect_size": "Hedges g with exact gamma correction, pooled sample variance, df=14; undefined if pooled variance is zero",
+  "nearly_unchanged": "Absolute relative mean change below 1%; descriptive flag, not an equivalence test",
+  "figure_paths": {},
+  "result_bytes": 743369187
+}

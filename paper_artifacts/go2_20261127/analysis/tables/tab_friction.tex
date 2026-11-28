@@ -1,0 +1,19 @@
+\begin{table}[pos=!htbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.05}
+\caption{Falls per 100 episodes as a function of the friction coefficient $\mu$ (exploratory). The proposed method has the lowest mean at every $\mu\le0.40$, and the differences from both comparators at $\mu\le0.25$ remain after Holm adjustment. Values are mean $\pm$ sample standard deviation across training seeds.}
+\label{tab:friction}
+\begin{tabular}{@{}crrrcc@{}}
+\toprule
+ & & & & \multicolumn{2}{c}{$p_{\mathrm{Holm}}$, proposed vs.}\\\cmidrule(lr){5-6}
+$\mu$ & Proposed ($n=20$) & Cooperative ($n=20$) & Default ($n=12$) & Cooperative & Default\\\midrule
+0.15 & \msd{32.5}{28.9} & \msd{86.8}{15.1} & \msd{85.3}{14.9} & $1.2\times10^{-5}$ & $8.4\times10^{-5}$\\
+0.20 & \msd{23.6}{28.2} & \msd{77.4}{20.5} & \msd{78.0}{17.0} & $1.2\times10^{-5}$ & $6.4\times10^{-5}$\\
+0.25 & \msd{11.0}{17.5} & \msd{51.0}{21.6} & \msd{56.9}{25.8} & $2.0\times10^{-5}$ & $5.4\times10^{-5}$\\
+0.30 & \msd{4.4}{7.1} & \msd{23.2}{12.6} & \msd{30.9}{28.5} & (H1) & (H3)\\
+0.40 & \msd{0.7}{2.0} & \msd{3.0}{3.1} & \msd{2.7}{3.3} & $0.024$ & $0.13$\\
+0.50 & \msd{0.0}{0.1} & \msd{0.2}{0.4} & \msd{0.1}{0.1} & $0.059$ & $1$\\
+0.60 & \msd{0.0}{0.0} & \msd{0.0}{0.1} & \msd{0.0}{0.0} & $1$ & $1$\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize The row $\mu=0.30$ repeats the confirmatory evaluation (Table~\ref{tab:hypotheses}) and is not part of the Holm family, which contains the other 12 tests.\end{minipage}
+\end{table}

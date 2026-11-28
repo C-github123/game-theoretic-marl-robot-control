@@ -1,8 +1,14 @@
 # Unitree Go2 博弈式多智能体强化学习
 
+## Go2 奖励分配实验（2026-11-27，当前版本）
+
+[代码快照、分析计划、逐种子结果和分析脚本](paper_artifacts/go2_20261127/README.md)
+
+每种方法 20 个训练种子、事先固定假设的对比中，本方法把低摩擦地面（摩擦系数 0.30）的跌倒率从每百回合 23.2 降到 4.4（相对同样两个策略的合作训练）。强推力下没有可靠差异。这批实验取代下面 2026-09-15 的三种子对比：种子更多，低摩擦条件同时设置地面和机器人的摩擦系数，请以十一月的结果为准。仓库根目录的代码仍是早先发布的版本，十一月实验使用的冻结源码在 `paper_artifacts/go2_20261127/source_snapshot/`。
+
 [MASQ-style 四腿 baseline 对比与超参数 sensitivity 汇总](docs/ADDITIONAL_EXPERIMENTS_zh.md)：含四场景对比、最终训练 reward、完整三种子统计及性能取舍。
 
-## Go2 最新论文实验（2026-09-15）
+## Go2 论文实验（2026-09-15，已被取代）
 
 [实验、表格和图](paper_artifacts/go2_20260915/README.md) · [完整论文压缩包与最终模型](https://github.com/C-github123/game-theoretic-marl-robot-control/releases/tag/go2-paper-20260915)
 

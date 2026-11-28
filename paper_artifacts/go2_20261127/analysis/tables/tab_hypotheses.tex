@@ -1,0 +1,16 @@
+\begin{table}[pos=!htbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.05}
+\caption{Pre-specified tests on falls per 100 episodes. The two low-friction comparisons with cooperative training (H1, H4) and the comparison with the default configuration (H3) are supported; the two push comparisons (H2, H5) are not. $\Delta$ is the proposed method's mean minus the comparator's mean, so negative values favor the proposed method.}
+\label{tab:hypotheses}
+\begin{tabular}{@{}lllcrcrccc@{}}
+\toprule
+ & Condition & Comparator & $n$ & $\Delta$ & 95\% CI & $g$ & $p$ & $p_{\mathrm{Holm}}$ & Supported\\\midrule
+H1 & Low friction & Cooperative & 20/20 & $-18.8$ & $[-25.4,\,-12.2]$ & $-1.80$ & $3.0\times10^{-6}$ & -- & Yes\\
+H2 & Push $1.5\times$ & Cooperative & 20/20 & $-6.6$ & $[-29.8,\,16.7]$ & $-0.18$ & $0.57$ & $0.57$ & No\\
+H3 & Low friction & Default configuration & 20/12 & $-26.5$ & $[-44.8,\,-8.2]$ & $-1.42$ & $4.9\times10^{-5}$ & $9.8\times10^{-5}$ & Yes\\
+H4 & Low friction & Coop.\ + posture $1\times$ & 20/20 & $-21.5$ & $[-29.8,\,-13.2]$ & $-1.65$ & $6.0\times10^{-6}$ & -- & Yes\\
+H5 & Push $1.5\times$ & Coop.\ + posture $1\times$ & 20/20 & $-10.6$ & $[-34.3,\,13.2]$ & $-0.28$ & $0.37$ & -- & No\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $n$: proposed/comparator training seeds. Two-sided permutation tests with $10^6$ label permutations; Welch 95\% confidence intervals; $g$ is Hedges' $g$. H1 and H4 are primary and unadjusted; H2 and H3 form a Holm family of size two; H5 is secondary and unadjusted. H4 and H5 were specified after the outcome of H1--H3 was known and before the control policies were trained.\end{minipage}
+\end{table}

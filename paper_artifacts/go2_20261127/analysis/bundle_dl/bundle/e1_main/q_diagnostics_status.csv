@@ -1,0 +1,289 @@
+method,seed,condition,q_diagnostics_status,q_computed,normalizer_source
+V3_wide_angvel_kappa,1,nominal,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,1,low_friction,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,1,push_disturbance,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,1,command_change,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,2,nominal,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,2,low_friction,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,2,push_disturbance,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,2,command_change,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,3,nominal,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,3,low_friction,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,3,push_disturbance,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,3,command_change,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,4,nominal,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,4,low_friction,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,4,push_disturbance,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,4,command_change,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,5,nominal,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,5,low_friction,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,5,push_disturbance,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,5,command_change,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,6,nominal,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,6,low_friction,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,6,push_disturbance,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,6,command_change,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,7,nominal,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,7,low_friction,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,7,push_disturbance,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,7,command_change,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,8,nominal,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,8,low_friction,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,8,push_disturbance,APPLICABLE,True,checkpoint
+V3_wide_angvel_kappa,8,command_change,APPLICABLE,True,checkpoint
+proposed_zero_sum,1,nominal,APPLICABLE,True,checkpoint
+proposed_zero_sum,1,low_friction,APPLICABLE,True,checkpoint
+proposed_zero_sum,1,push_disturbance,APPLICABLE,True,checkpoint
+proposed_zero_sum,1,command_change,APPLICABLE,True,checkpoint
+proposed_zero_sum,2,nominal,APPLICABLE,True,checkpoint
+proposed_zero_sum,2,low_friction,APPLICABLE,True,checkpoint
+proposed_zero_sum,2,push_disturbance,APPLICABLE,True,checkpoint
+proposed_zero_sum,2,command_change,APPLICABLE,True,checkpoint
+proposed_zero_sum,3,nominal,APPLICABLE,True,checkpoint
+proposed_zero_sum,3,low_friction,APPLICABLE,True,checkpoint
+proposed_zero_sum,3,push_disturbance,APPLICABLE,True,checkpoint
+proposed_zero_sum,3,command_change,APPLICABLE,True,checkpoint
+proposed_zero_sum,4,nominal,APPLICABLE,True,checkpoint
+proposed_zero_sum,4,low_friction,APPLICABLE,True,checkpoint
+proposed_zero_sum,4,push_disturbance,APPLICABLE,True,checkpoint
+proposed_zero_sum,4,command_change,APPLICABLE,True,checkpoint
+proposed_zero_sum,5,nominal,APPLICABLE,True,checkpoint
+proposed_zero_sum,5,low_friction,APPLICABLE,True,checkpoint
+proposed_zero_sum,5,push_disturbance,APPLICABLE,True,checkpoint
+proposed_zero_sum,5,command_change,APPLICABLE,True,checkpoint
+proposed_zero_sum,6,nominal,APPLICABLE,True,checkpoint
+proposed_zero_sum,6,low_friction,APPLICABLE,True,checkpoint
+proposed_zero_sum,6,push_disturbance,APPLICABLE,True,checkpoint
+proposed_zero_sum,6,command_change,APPLICABLE,True,checkpoint
+proposed_zero_sum,7,nominal,APPLICABLE,True,checkpoint
+proposed_zero_sum,7,low_friction,APPLICABLE,True,checkpoint
+proposed_zero_sum,7,push_disturbance,APPLICABLE,True,checkpoint
+proposed_zero_sum,7,command_change,APPLICABLE,True,checkpoint
+proposed_zero_sum,8,nominal,APPLICABLE,True,checkpoint
+proposed_zero_sum,8,low_friction,APPLICABLE,True,checkpoint
+proposed_zero_sum,8,push_disturbance,APPLICABLE,True,checkpoint
+proposed_zero_sum,8,command_change,APPLICABLE,True,checkpoint
+cooperative,1,nominal,APPLICABLE,True,checkpoint
+cooperative,1,low_friction,APPLICABLE,True,checkpoint
+cooperative,1,push_disturbance,APPLICABLE,True,checkpoint
+cooperative,1,command_change,APPLICABLE,True,checkpoint
+cooperative,2,nominal,APPLICABLE,True,checkpoint
+cooperative,2,low_friction,APPLICABLE,True,checkpoint
+cooperative,2,push_disturbance,APPLICABLE,True,checkpoint
+cooperative,2,command_change,APPLICABLE,True,checkpoint
+cooperative,3,nominal,APPLICABLE,True,checkpoint
+cooperative,3,low_friction,APPLICABLE,True,checkpoint
+cooperative,3,push_disturbance,APPLICABLE,True,checkpoint
+cooperative,3,command_change,APPLICABLE,True,checkpoint
+cooperative,4,nominal,APPLICABLE,True,checkpoint
+cooperative,4,low_friction,APPLICABLE,True,checkpoint
+cooperative,4,push_disturbance,APPLICABLE,True,checkpoint
+cooperative,4,command_change,APPLICABLE,True,checkpoint
+cooperative,5,nominal,APPLICABLE,True,checkpoint
+cooperative,5,low_friction,APPLICABLE,True,checkpoint
+cooperative,5,push_disturbance,APPLICABLE,True,checkpoint
+cooperative,5,command_change,APPLICABLE,True,checkpoint
+cooperative,6,nominal,APPLICABLE,True,checkpoint
+cooperative,6,low_friction,APPLICABLE,True,checkpoint
+cooperative,6,push_disturbance,APPLICABLE,True,checkpoint
+cooperative,6,command_change,APPLICABLE,True,checkpoint
+cooperative,7,nominal,APPLICABLE,True,checkpoint
+cooperative,7,low_friction,APPLICABLE,True,checkpoint
+cooperative,7,push_disturbance,APPLICABLE,True,checkpoint
+cooperative,7,command_change,APPLICABLE,True,checkpoint
+cooperative,8,nominal,APPLICABLE,True,checkpoint
+cooperative,8,low_friction,APPLICABLE,True,checkpoint
+cooperative,8,push_disturbance,APPLICABLE,True,checkpoint
+cooperative,8,command_change,APPLICABLE,True,checkpoint
+same_sign,1,nominal,APPLICABLE,True,checkpoint
+same_sign,1,low_friction,APPLICABLE,True,checkpoint
+same_sign,1,push_disturbance,APPLICABLE,True,checkpoint
+same_sign,1,command_change,APPLICABLE,True,checkpoint
+same_sign,2,nominal,APPLICABLE,True,checkpoint
+same_sign,2,low_friction,APPLICABLE,True,checkpoint
+same_sign,2,push_disturbance,APPLICABLE,True,checkpoint
+same_sign,2,command_change,APPLICABLE,True,checkpoint
+same_sign,3,nominal,APPLICABLE,True,checkpoint
+same_sign,3,low_friction,APPLICABLE,True,checkpoint
+same_sign,3,push_disturbance,APPLICABLE,True,checkpoint
+same_sign,3,command_change,APPLICABLE,True,checkpoint
+same_sign,4,nominal,APPLICABLE,True,checkpoint
+same_sign,4,low_friction,APPLICABLE,True,checkpoint
+same_sign,4,push_disturbance,APPLICABLE,True,checkpoint
+same_sign,4,command_change,APPLICABLE,True,checkpoint
+same_sign,5,nominal,APPLICABLE,True,checkpoint
+same_sign,5,low_friction,APPLICABLE,True,checkpoint
+same_sign,5,push_disturbance,APPLICABLE,True,checkpoint
+same_sign,5,command_change,APPLICABLE,True,checkpoint
+same_sign,6,nominal,APPLICABLE,True,checkpoint
+same_sign,6,low_friction,APPLICABLE,True,checkpoint
+same_sign,6,push_disturbance,APPLICABLE,True,checkpoint
+same_sign,6,command_change,APPLICABLE,True,checkpoint
+same_sign,7,nominal,APPLICABLE,True,checkpoint
+same_sign,7,low_friction,APPLICABLE,True,checkpoint
+same_sign,7,push_disturbance,APPLICABLE,True,checkpoint
+same_sign,7,command_change,APPLICABLE,True,checkpoint
+same_sign,8,nominal,APPLICABLE,True,checkpoint
+same_sign,8,low_friction,APPLICABLE,True,checkpoint
+same_sign,8,push_disturbance,APPLICABLE,True,checkpoint
+same_sign,8,command_change,APPLICABLE,True,checkpoint
+reversed,1,nominal,APPLICABLE,True,checkpoint
+reversed,1,low_friction,APPLICABLE,True,checkpoint
+reversed,1,push_disturbance,APPLICABLE,True,checkpoint
+reversed,1,command_change,APPLICABLE,True,checkpoint
+reversed,2,nominal,APPLICABLE,True,checkpoint
+reversed,2,low_friction,APPLICABLE,True,checkpoint
+reversed,2,push_disturbance,APPLICABLE,True,checkpoint
+reversed,2,command_change,APPLICABLE,True,checkpoint
+reversed,3,nominal,APPLICABLE,True,checkpoint
+reversed,3,low_friction,APPLICABLE,True,checkpoint
+reversed,3,push_disturbance,APPLICABLE,True,checkpoint
+reversed,3,command_change,APPLICABLE,True,checkpoint
+reversed,4,nominal,APPLICABLE,True,checkpoint
+reversed,4,low_friction,APPLICABLE,True,checkpoint
+reversed,4,push_disturbance,APPLICABLE,True,checkpoint
+reversed,4,command_change,APPLICABLE,True,checkpoint
+reversed,5,nominal,APPLICABLE,True,checkpoint
+reversed,5,low_friction,APPLICABLE,True,checkpoint
+reversed,5,push_disturbance,APPLICABLE,True,checkpoint
+reversed,5,command_change,APPLICABLE,True,checkpoint
+reversed,6,nominal,APPLICABLE,True,checkpoint
+reversed,6,low_friction,APPLICABLE,True,checkpoint
+reversed,6,push_disturbance,APPLICABLE,True,checkpoint
+reversed,6,command_change,APPLICABLE,True,checkpoint
+reversed,7,nominal,APPLICABLE,True,checkpoint
+reversed,7,low_friction,APPLICABLE,True,checkpoint
+reversed,7,push_disturbance,APPLICABLE,True,checkpoint
+reversed,7,command_change,APPLICABLE,True,checkpoint
+reversed,8,nominal,APPLICABLE,True,checkpoint
+reversed,8,low_friction,APPLICABLE,True,checkpoint
+reversed,8,push_disturbance,APPLICABLE,True,checkpoint
+reversed,8,command_change,APPLICABLE,True,checkpoint
+one_sided,1,nominal,APPLICABLE,True,checkpoint
+one_sided,1,low_friction,APPLICABLE,True,checkpoint
+one_sided,1,push_disturbance,APPLICABLE,True,checkpoint
+one_sided,1,command_change,APPLICABLE,True,checkpoint
+one_sided,2,nominal,APPLICABLE,True,checkpoint
+one_sided,2,low_friction,APPLICABLE,True,checkpoint
+one_sided,2,push_disturbance,APPLICABLE,True,checkpoint
+one_sided,2,command_change,APPLICABLE,True,checkpoint
+one_sided,3,nominal,APPLICABLE,True,checkpoint
+one_sided,3,low_friction,APPLICABLE,True,checkpoint
+one_sided,3,push_disturbance,APPLICABLE,True,checkpoint
+one_sided,3,command_change,APPLICABLE,True,checkpoint
+one_sided,4,nominal,APPLICABLE,True,checkpoint
+one_sided,4,low_friction,APPLICABLE,True,checkpoint
+one_sided,4,push_disturbance,APPLICABLE,True,checkpoint
+one_sided,4,command_change,APPLICABLE,True,checkpoint
+one_sided,5,nominal,APPLICABLE,True,checkpoint
+one_sided,5,low_friction,APPLICABLE,True,checkpoint
+one_sided,5,push_disturbance,APPLICABLE,True,checkpoint
+one_sided,5,command_change,APPLICABLE,True,checkpoint
+one_sided,6,nominal,APPLICABLE,True,checkpoint
+one_sided,6,low_friction,APPLICABLE,True,checkpoint
+one_sided,6,push_disturbance,APPLICABLE,True,checkpoint
+one_sided,6,command_change,APPLICABLE,True,checkpoint
+one_sided,7,nominal,APPLICABLE,True,checkpoint
+one_sided,7,low_friction,APPLICABLE,True,checkpoint
+one_sided,7,push_disturbance,APPLICABLE,True,checkpoint
+one_sided,7,command_change,APPLICABLE,True,checkpoint
+one_sided,8,nominal,APPLICABLE,True,checkpoint
+one_sided,8,low_friction,APPLICABLE,True,checkpoint
+one_sided,8,push_disturbance,APPLICABLE,True,checkpoint
+one_sided,8,command_change,APPLICABLE,True,checkpoint
+asymmetric,1,nominal,APPLICABLE,True,checkpoint
+asymmetric,1,low_friction,APPLICABLE,True,checkpoint
+asymmetric,1,push_disturbance,APPLICABLE,True,checkpoint
+asymmetric,1,command_change,APPLICABLE,True,checkpoint
+asymmetric,2,nominal,APPLICABLE,True,checkpoint
+asymmetric,2,low_friction,APPLICABLE,True,checkpoint
+asymmetric,2,push_disturbance,APPLICABLE,True,checkpoint
+asymmetric,2,command_change,APPLICABLE,True,checkpoint
+asymmetric,3,nominal,APPLICABLE,True,checkpoint
+asymmetric,3,low_friction,APPLICABLE,True,checkpoint
+asymmetric,3,push_disturbance,APPLICABLE,True,checkpoint
+asymmetric,3,command_change,APPLICABLE,True,checkpoint
+asymmetric,4,nominal,APPLICABLE,True,checkpoint
+asymmetric,4,low_friction,APPLICABLE,True,checkpoint
+asymmetric,4,push_disturbance,APPLICABLE,True,checkpoint
+asymmetric,4,command_change,APPLICABLE,True,checkpoint
+asymmetric,5,nominal,APPLICABLE,True,checkpoint
+asymmetric,5,low_friction,APPLICABLE,True,checkpoint
+asymmetric,5,push_disturbance,APPLICABLE,True,checkpoint
+asymmetric,5,command_change,APPLICABLE,True,checkpoint
+asymmetric,6,nominal,APPLICABLE,True,checkpoint
+asymmetric,6,low_friction,APPLICABLE,True,checkpoint
+asymmetric,6,push_disturbance,APPLICABLE,True,checkpoint
+asymmetric,6,command_change,APPLICABLE,True,checkpoint
+asymmetric,7,nominal,APPLICABLE,True,checkpoint
+asymmetric,7,low_friction,APPLICABLE,True,checkpoint
+asymmetric,7,push_disturbance,APPLICABLE,True,checkpoint
+asymmetric,7,command_change,APPLICABLE,True,checkpoint
+asymmetric,8,nominal,APPLICABLE,True,checkpoint
+asymmetric,8,low_friction,APPLICABLE,True,checkpoint
+asymmetric,8,push_disturbance,APPLICABLE,True,checkpoint
+asymmetric,8,command_change,APPLICABLE,True,checkpoint
+masq_baseline,1,nominal,NOT_APPLICABLE,False,not used by reward
+masq_baseline,1,low_friction,NOT_APPLICABLE,False,not used by reward
+masq_baseline,1,push_disturbance,NOT_APPLICABLE,False,not used by reward
+masq_baseline,1,command_change,NOT_APPLICABLE,False,not used by reward
+masq_baseline,2,nominal,NOT_APPLICABLE,False,not used by reward
+masq_baseline,2,low_friction,NOT_APPLICABLE,False,not used by reward
+masq_baseline,2,push_disturbance,NOT_APPLICABLE,False,not used by reward
+masq_baseline,2,command_change,NOT_APPLICABLE,False,not used by reward
+masq_baseline,3,nominal,NOT_APPLICABLE,False,not used by reward
+masq_baseline,3,low_friction,NOT_APPLICABLE,False,not used by reward
+masq_baseline,3,push_disturbance,NOT_APPLICABLE,False,not used by reward
+masq_baseline,3,command_change,NOT_APPLICABLE,False,not used by reward
+masq_baseline,4,nominal,NOT_APPLICABLE,False,not used by reward
+masq_baseline,4,low_friction,NOT_APPLICABLE,False,not used by reward
+masq_baseline,4,push_disturbance,NOT_APPLICABLE,False,not used by reward
+masq_baseline,4,command_change,NOT_APPLICABLE,False,not used by reward
+masq_baseline,5,nominal,NOT_APPLICABLE,False,not used by reward
+masq_baseline,5,low_friction,NOT_APPLICABLE,False,not used by reward
+masq_baseline,5,push_disturbance,NOT_APPLICABLE,False,not used by reward
+masq_baseline,5,command_change,NOT_APPLICABLE,False,not used by reward
+masq_baseline,6,nominal,NOT_APPLICABLE,False,not used by reward
+masq_baseline,6,low_friction,NOT_APPLICABLE,False,not used by reward
+masq_baseline,6,push_disturbance,NOT_APPLICABLE,False,not used by reward
+masq_baseline,6,command_change,NOT_APPLICABLE,False,not used by reward
+masq_baseline,7,nominal,NOT_APPLICABLE,False,not used by reward
+masq_baseline,7,low_friction,NOT_APPLICABLE,False,not used by reward
+masq_baseline,7,push_disturbance,NOT_APPLICABLE,False,not used by reward
+masq_baseline,7,command_change,NOT_APPLICABLE,False,not used by reward
+masq_baseline,8,nominal,NOT_APPLICABLE,False,not used by reward
+masq_baseline,8,low_friction,NOT_APPLICABLE,False,not used by reward
+masq_baseline,8,push_disturbance,NOT_APPLICABLE,False,not used by reward
+masq_baseline,8,command_change,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,1,nominal,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,1,low_friction,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,1,push_disturbance,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,1,command_change,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,2,nominal,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,2,low_friction,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,2,push_disturbance,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,2,command_change,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,3,nominal,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,3,low_friction,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,3,push_disturbance,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,3,command_change,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,4,nominal,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,4,low_friction,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,4,push_disturbance,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,4,command_change,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,5,nominal,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,5,low_friction,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,5,push_disturbance,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,5,command_change,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,6,nominal,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,6,low_friction,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,6,push_disturbance,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,6,command_change,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,7,nominal,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,7,low_friction,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,7,push_disturbance,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,7,command_change,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,8,nominal,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,8,low_friction,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,8,push_disturbance,NOT_APPLICABLE,False,not used by reward
+single_agent_ppo,8,command_change,NOT_APPLICABLE,False,not used by reward

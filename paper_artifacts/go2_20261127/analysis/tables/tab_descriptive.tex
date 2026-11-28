@@ -1,0 +1,17 @@
+\begin{table}[pos=!htbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.05}
+\caption{Confirmatory runs and cooperative posture-shaping controls: fall rate and velocity-tracking error $E_v$ by test condition. The proposed method has the lowest fall rate on low-friction ground; no method fell on nominal ground except one $3\times$-control policy. Values are mean $\pm$ sample standard deviation across training seeds.}
+\label{tab:descriptive}
+\begin{tabular}{@{}lcrrccc@{}}
+\toprule
+ & & \multicolumn{2}{c}{Falls per 100 episodes $\downarrow$} & \multicolumn{3}{c}{$E_v$ (m/s) $\downarrow$}\\\cmidrule(lr){3-4}\cmidrule(lr){5-7}
+Method & $n$ & Low friction & Push $1.5\times$ & Nominal & Low friction & Push $1.5\times$\\\midrule
+Proposed & 20 & \msd{4.4}{7.1} & \msd{43.4}{34.8} & \msd{0.031}{0.003} & \msd{0.068}{0.039} & \msd{0.262}{0.036}\\
+Cooperative & 20 & \msd{23.2}{12.6} & \msd{50.0}{37.7} & \msd{0.034}{0.003} & \msd{0.076}{0.044} & \msd{0.323}{0.045}\\
+Cooperative + posture $1\times$ & 20 & \msd{26.0}{16.6} & \msd{54.0}{39.3} & \msd{0.036}{0.003} & \msd{0.109}{0.044} & \msd{0.314}{0.068}\\
+Cooperative + posture $3\times$ & 10 & \msd{38.1}{21.3} & \msd{48.7}{40.9} & \msd{0.036}{0.003} & \msd{0.113}{0.073} & \msd{0.309}{0.064}\\
+Default configuration & 12 & \msd{30.9}{28.5} & \msd{54.3}{36.2} & \msd{0.032}{0.005} & \msd{0.122}{0.102} & \msd{0.318}{0.046}\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $n$ is the number of independently trained policies. Seeds: 201--220 ($n=20$), 201--212 ($n=12$), 201--210 ($n=10$). Each policy is evaluated in 512 parallel environments for 1500 steps.\end{minipage}
+\end{table}

@@ -1,0 +1,27 @@
+{
+  "effective_min_delta_xy": 0.09,
+  "evaluation_seed": 1,
+  "fallback_count": 0,
+  "max_rejections_per_switch": 1000,
+  "protocol_version": "command-change-v3.0.0",
+  "requested_min_delta_xy": 0.6,
+  "scheduled_env_switch_event_count": 14848,
+  "scheduled_global_switch_count": 29,
+  "sequence_csv_path": "/data1/xiuze_xia/jingwen/gtmarl_results/reward_allocation_full_20260827_211633/evaluation_command_v3/command_sequences/evaluation_seed_1.csv",
+  "sequence_file_sha256": "7bb6fd2810b87630113b07dd8b2cb49a8dcb1bcfe0965b94d5d44f45366b6bec",
+  "sequence_sha256": "a635f811944373e31f6627852af011ca4ebbc1d79f8e27b6573fce54ae260968",
+  "training_command_ranges": {
+    "ang_vel_yaw": [
+      0.0,
+      0.0
+    ],
+    "lin_vel_x": [
+      0.3,
+      0.6
+    ],
+    "lin_vel_y": [
+      0.0,
+      0.0
+    ]
+  }
+}

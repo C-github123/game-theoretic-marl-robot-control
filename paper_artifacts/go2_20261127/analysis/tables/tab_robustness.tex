@@ -1,0 +1,16 @@
+\begin{table}[pos=!htbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.05}
+\caption{Additional test conditions applied to the confirmatory checkpoints (exploratory). The proposed method falls less than the cooperative baseline with weakened motors and on slippery ground; added payload causes almost no falls for any method. Fall rates are mean $\pm$ sample standard deviation across training seeds; $E_v$ is the mean.}
+\label{tab:robustness}
+\begin{tabular}{@{}lrrrcccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Falls per 100 episodes $\downarrow$} & & \multicolumn{3}{c}{$E_v$ (m/s) $\downarrow$}\\\cmidrule(lr){2-4}\cmidrule(lr){6-8}
+Condition & Proposed & Cooperative & Default & $p_{\mathrm{Holm}}$ & Prop. & Coop. & Def.\\\midrule
+Payload $+1$~kg & \msd{0.00}{0.00} & \msd{0.01}{0.04} & \msd{0.00}{0.00} & $1$ & 0.027 & 0.034 & 0.029\\
+Payload $+2$~kg & \msd{0.00}{0.00} & \msd{0.07}{0.22} & \msd{0.00}{0.00} & $0.46$ & 0.024 & 0.038 & 0.029\\
+Motor strength $\times0.8$ & \msd{0.01}{0.04} & \msd{18.65}{31.09} & \msd{0.02}{0.06} & $0.022$ & 0.038 & 0.101 & 0.041\\
+Slippery ground & \msd{26.31}{28.46} & \msd{81.57}{17.88} & \msd{80.77}{16.69} & $4\times10^{-6}$ & 0.249 & 0.395 & 0.401\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $p_{\mathrm{Holm}}$: proposed vs.\ cooperative on fall rate, Holm-adjusted over the four conditions. Slippery ground: ground friction $0.15$, with the friction of each robot's collision shapes drawn once from $U(0.15,0.30)$. $n=20$, 20, and 12 seeds.\end{minipage}
+\end{table}

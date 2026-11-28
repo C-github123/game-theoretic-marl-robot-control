@@ -1,0 +1,114 @@
+{
+ "E8_same_sign": {
+  "method": "same_sign",
+  "coefficients": [
+   1.0,
+   1.0
+  ],
+  "differs_from_selected_in": {
+   "environment.rewards_mappo.q_swing_coef": [
+    -1.0,
+    1.0
+   ],
+   "environment.rewards_mappo.reward_allocation_group": [
+    "proposed_zero_sum",
+    "same_sign"
+   ],
+   "training.runner.run_name": [
+    "proposed_zero_sum_seed_201",
+    "same_sign_seed_201"
+   ],
+   "training.runner.zero_sum_compare_dir": [
+    "/data/xiuze_xia/jingwen/method_v2_runs/V3_wide_angvel_kappa/seed_201/comparison",
+    "/data/xiuze_xia/jingwen/unitree_rl_gym/runs/unified_retrain/_paper_v3/training/E8_same_sign/seed_201/comparison"
+   ]
+  }
+ },
+ "E8_reversed": {
+  "method": "reversed",
+  "coefficients": [
+   -1.0,
+   1.0
+  ],
+  "differs_from_selected_in": {
+   "environment.rewards_mappo.q_stance_coef": [
+    1.0,
+    -1.0
+   ],
+   "environment.rewards_mappo.q_swing_coef": [
+    -1.0,
+    1.0
+   ],
+   "environment.rewards_mappo.reward_allocation_group": [
+    "proposed_zero_sum",
+    "reversed"
+   ],
+   "training.runner.run_name": [
+    "proposed_zero_sum_seed_201",
+    "reversed_seed_201"
+   ],
+   "training.runner.zero_sum_compare_dir": [
+    "/data/xiuze_xia/jingwen/method_v2_runs/V3_wide_angvel_kappa/seed_201/comparison",
+    "/data/xiuze_xia/jingwen/unitree_rl_gym/runs/unified_retrain/_paper_v3/training/E8_reversed/seed_201/comparison"
+   ]
+  }
+ },
+ "E8_one_sided": {
+  "method": "one_sided",
+  "coefficients": [
+   2.0,
+   0.0
+  ],
+  "differs_from_selected_in": {
+   "environment.rewards_mappo.q_stance_coef": [
+    1.0,
+    2.0
+   ],
+   "environment.rewards_mappo.q_swing_coef": [
+    -1.0,
+    0.0
+   ],
+   "environment.rewards_mappo.reward_allocation_group": [
+    "proposed_zero_sum",
+    "one_sided"
+   ],
+   "training.runner.run_name": [
+    "proposed_zero_sum_seed_201",
+    "one_sided_seed_201"
+   ],
+   "training.runner.zero_sum_compare_dir": [
+    "/data/xiuze_xia/jingwen/method_v2_runs/V3_wide_angvel_kappa/seed_201/comparison",
+    "/data/xiuze_xia/jingwen/unitree_rl_gym/runs/unified_retrain/_paper_v3/training/E8_one_sided/seed_201/comparison"
+   ]
+  }
+ },
+ "E8_swing_only": {
+  "method": "cooperative",
+  "coefficients": [
+   0.0,
+   -2.0
+  ],
+  "differs_from_selected_in": {
+   "environment.rewards_mappo.q_stance_coef": [
+    1.0,
+    0.0
+   ],
+   "environment.rewards_mappo.q_swing_coef": [
+    -1.0,
+    -2.0
+   ],
+   "environment.rewards_mappo.reward_allocation_group": [
+    "proposed_zero_sum",
+    "cooperative"
+   ],
+   "training.runner.run_name": [
+    "proposed_zero_sum_seed_201",
+    "cooperative_seed_201"
+   ],
+   "training.runner.zero_sum_compare_dir": [
+    "/data/xiuze_xia/jingwen/method_v2_runs/V3_wide_angvel_kappa/seed_201/comparison",
+    "/data/xiuze_xia/jingwen/unitree_rl_gym/runs/unified_retrain/_paper_v3/training/E8_swing_only/seed_201/comparison"
+   ]
+  }
+ }
+}

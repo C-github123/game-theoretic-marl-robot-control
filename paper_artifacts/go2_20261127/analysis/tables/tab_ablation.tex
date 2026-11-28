@@ -1,0 +1,22 @@
+\begin{table}[pos=!htbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.05}
+\caption{Ablation and sensitivity of the auxiliary-signal parameters (exploratory). Reverting the posture weight $\kappa$ to $0.2$ raises the low-friction fall rate from 6.7 to 19.6 per 100 episodes; reverting $\sigma_{\mathrm{ori}}$ or $w_\omega$ changes it little. Each variant is compared with the selected configuration trained with the same seeds. Values are mean $\pm$ sample standard deviation across seeds.}
+\label{tab:ablation}
+\begin{tabular}{@{}lccccrcrc@{}}
+\toprule
+ & & & & & \multicolumn{2}{c}{Low friction} & Push $1.5\times$ & Nominal\\\cmidrule(lr){6-7}
+Variant & $n$ & $\kappa$ & $\sigma_{\mathrm{ori}}$ & $w_\omega$ & Falls $\downarrow$ & $p$ & Falls $\downarrow$ & $E_v$ (m/s)\\\midrule
+Selected configuration & 10 & 0.5 & 0.4 & 0.25 & \msd{6.7}{9.1} & -- & \msd{43.1}{35.0} & 0.032\\
+\quad $\kappa$ reverted & 10 & 0.2 & 0.4 & 0.25 & \msd{19.6}{13.0} & $0.020$ & \msd{73.7}{27.2} & 0.033\\
+\quad $\sigma_{\mathrm{ori}}$ reverted & 10 & 0.5 & 0.2 & 0.25 & \msd{3.5}{4.3} & $0.35$ & \msd{49.6}{39.3} & 0.031\\
+\quad $w_\omega$ reverted & 10 & 0.5 & 0.4 & 0 & \msd{11.9}{21.5} & $0.63$ & \msd{42.2}{38.5} & 0.031\\
+\addlinespace[3pt]
+Selected configuration & 5 & 0.5 & 0.4 & 0.25 & \msd{6.1}{8.5} & -- & \msd{44.2}{34.6} & 0.033\\
+\quad $\kappa=0.3$ & 5 & 0.3 & 0.4 & 0.25 & \msd{25.8}{28.8} & $0.18$ & \msd{63.4}{38.1} & 0.031\\
+\quad $\kappa=0.7$ & 5 & 0.7 & 0.4 & 0.25 & \msd{3.0}{5.1} & $0.56$ & \msd{61.2}{26.7} & 0.028\\
+\quad $\sigma_{\mathrm{ori}}=0.3$ & 5 & 0.5 & 0.3 & 0.25 & \msd{4.6}{7.4} & $0.65$ & \msd{64.1}{27.9} & 0.029\\
+\quad $\sigma_{\mathrm{ori}}=0.5$ & 5 & 0.5 & 0.5 & 0.25 & \msd{2.8}{2.3} & $0.60$ & \msd{27.5}{37.9} & 0.030\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize Falls are per 100 episodes. $p$: unadjusted two-sided permutation test against the selected configuration on the same seeds (201--210 for the ablations, 201--205 for the sensitivity settings). Holm adjustment over the three ablation tests gives $p=0.060$ for $\kappa$ and $0.70$ for the other two.\end{minipage}
+\end{table}

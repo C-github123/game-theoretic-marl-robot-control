@@ -1,0 +1,18 @@
+\begin{table}[pos=!htbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.05}
+\caption{Exploratory selection of the auxiliary-signal configuration (four training seeds, 101--104, per row). Candidate~C has the lowest selection score and is the configuration used in the rest of the paper. Values are mean $\pm$ sample standard deviation across seeds.}
+\label{tab:selection}
+\begin{tabular}{@{}lccccrrrr@{}}
+\toprule
+ & & & & & \multicolumn{2}{c}{Falls per 100 episodes $\downarrow$} & & \\\cmidrule(lr){6-7}
+Configuration & $\kappa$ & $\sigma_{\mathrm{ori}}$ & $w_\omega$ & $q_{\mathrm{scale}}$ & Low friction & Push $1.5\times$ & Score $\downarrow$ & \makecell{Nominal\\$E_v$ (m/s)}\\\midrule
+Default configuration & 0.2 & 0.2 & 0 & 0.0015 & \msd{22.9}{21.1} & \msd{52.3}{35.4} & 75.2 & \msd{0.031}{0.003}\\
+Candidate A & 0.2 & 0.4 & 0 & 0.0015 & \msd{13.5}{13.5} & \msd{60.2}{39.0} & 73.8 & \msd{0.035}{0.004}\\
+Candidate B & 0.2 & 0.4 & 0.25 & 0.0015 & \msd{7.9}{8.5} & \msd{73.5}{16.7} & 81.4 & \msd{0.038}{0.003}\\
+Candidate C (selected) & 0.5 & 0.4 & 0.25 & 0.0015 & \msd{5.4}{5.3} & \msd{29.1}{39.0} & 34.5 & \msd{0.031}{0.003}\\
+Candidate D & 0.2 & 0.4 & 0.25 & 0.006 & \msd{10.0}{9.1} & \msd{26.7}{37.8} & 36.7 & \msd{0.032}{0.003}\\
+Cooperative & -- & -- & -- & -- & \msd{33.0}{14.1} & \msd{56.1}{38.0} & 89.1 & \msd{0.036}{0.003}\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize The score is the mean over seeds of the low-friction and push fall rates added per seed. A configuration was eligible only if its mean nominal tracking error $E_v$ did not exceed 1.15 times that of the cooperative baseline; all five were eligible. The cooperative baseline does not use the auxiliary signal.\end{minipage}
+\end{table}

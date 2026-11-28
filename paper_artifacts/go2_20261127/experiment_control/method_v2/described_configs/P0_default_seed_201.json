@@ -1,0 +1,459 @@
+{
+  "environment": {
+    "asset": {
+      "angular_damping": 0.0,
+      "armature": 0.0,
+      "collapse_fixed_joints": true,
+      "default_dof_drive_mode": 3,
+      "density": 0.001,
+      "disable_gravity": false,
+      "file": "/data/xiuze_xia/jingwen/unitree_rl_gym/runs/unified_retrain/_control/20261113_coefficient_fix/snapshot/unified_retrain_src/resources/robots/go2/urdf/go2.urdf",
+      "fix_base_link": false,
+      "flip_visual_attachments": true,
+      "foot_name": "foot",
+      "linear_damping": 0.0,
+      "max_angular_velocity": 1000.0,
+      "max_linear_velocity": 1000.0,
+      "name": "go2",
+      "penalize_contacts_on": [
+        "thigh",
+        "calf"
+      ],
+      "replace_cylinder_with_capsule": true,
+      "self_collisions": 1,
+      "terminate_after_contacts_on": [
+        "base"
+      ],
+      "thickness": 0.01
+    },
+    "commands": {
+      "curriculum": false,
+      "heading_command": false,
+      "max_curriculum": 1.0,
+      "num_commands": 4,
+      "ranges": {
+        "ang_vel_yaw": [
+          0.0,
+          0.0
+        ],
+        "heading": [
+          -3.14,
+          3.14
+        ],
+        "lin_vel_x": [
+          0.3,
+          0.6
+        ],
+        "lin_vel_y": [
+          0.0,
+          0.0
+        ]
+      },
+      "resampling_time": 10.0,
+      "small_command_threshold": 0.2,
+      "zero_small_commands": false
+    },
+    "control": {
+      "action_scale": 0.25,
+      "control_type": "P",
+      "damping": {
+        "joint": 0.5
+      },
+      "decimation": 4,
+      "stiffness": {
+        "joint": 20.0
+      }
+    },
+    "domain_rand": {
+      "added_mass_range": [
+        -1.0,
+        1.0
+      ],
+      "friction_range": [
+        0.5,
+        1.25
+      ],
+      "max_push_vel_xy": 1.0,
+      "push_interval": 751.0,
+      "push_interval_s": 15,
+      "push_robots": true,
+      "randomize_base_mass": false,
+      "randomize_friction": true
+    },
+    "env": {
+      "env_spacing": 3.0,
+      "episode_length_s": 20,
+      "num_actions": 12,
+      "num_envs": 4096,
+      "num_global_observations": 54,
+      "num_local_observations": 54,
+      "num_observations": 54,
+      "num_privileged_obs": 54,
+      "send_timeouts": true,
+      "test": false
+    },
+    "init_state": {
+      "ang_vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "default_joint_angles": {
+        "FL_hip_joint": 0.1,
+        "RL_hip_joint": 0.1,
+        "FR_hip_joint": -0.1,
+        "RR_hip_joint": -0.1,
+        "FL_thigh_joint": 0.8,
+        "RL_thigh_joint": 1.0,
+        "FR_thigh_joint": 0.8,
+        "RR_thigh_joint": 1.0,
+        "FL_calf_joint": -1.5,
+        "RL_calf_joint": -1.5,
+        "FR_calf_joint": -1.5,
+        "RR_calf_joint": -1.5
+      },
+      "lin_vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pos": [
+        0.0,
+        0.0,
+        0.42
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "mappo": {
+      "action_smoothing_phase_window": 0.04
+    },
+    "noise": {
+      "add_noise": true,
+      "noise_level": 1.0,
+      "noise_scales": {
+        "ang_vel": 0.2,
+        "dof_pos": 0.01,
+        "dof_vel": 1.5,
+        "gravity": 0.05,
+        "height_measurements": 0.1,
+        "lin_vel": 0.1
+      }
+    },
+    "normalization": {
+      "clip_actions": 100.0,
+      "clip_observations": 100.0,
+      "obs_scales": {
+        "ang_vel": 0.25,
+        "dof_pos": 1.0,
+        "dof_vel": 0.05,
+        "height_measurements": 5.0,
+        "lin_vel": 2.0
+      }
+    },
+    "rewards": {
+      "base_height_target": 0.32,
+      "gait_period": 0.5,
+      "mappo_logging_roles": {
+        "global_terms": [
+          "termination",
+          "alive",
+          "collision",
+          "torques",
+          "dof_acc",
+          "dof_vel",
+          "action_rate",
+          "dof_pos_limits",
+          "hip_pos",
+          "do_nothing_penalty"
+        ],
+        "stance": [
+          "stance_no_slip",
+          "contact",
+          "adv_stance_load",
+          "dynamics_balance",
+          "tracking_lin_vel",
+          "tracking_ang_vel",
+          "forward_progress",
+          "base_height",
+          "orientation",
+          "pitch",
+          "lin_vel_z",
+          "ang_vel_xy",
+          "action_rate_stance",
+          "torques_stance",
+          "dof_vel_stance",
+          "dof_acc_stance",
+          "dof_pos_limits_stance",
+          "hip_pos_stance",
+          "stance_do_nothing_penalty"
+        ],
+        "swing": [
+          "swing_clearance",
+          "swing_smooth",
+          "feet_air_time",
+          "adv_swing_load",
+          "swing_contact_mismatch",
+          "early_touch_penalty",
+          "late_liftoff_penalty",
+          "action_rate_swing",
+          "torques_swing",
+          "dof_vel_swing",
+          "dof_acc_swing",
+          "dof_pos_limits_swing",
+          "hip_pos_swing",
+          "swing_do_nothing_penalty",
+          "swing_step_progress"
+        ]
+      },
+      "mappo_roles": {
+        "both": [
+          "tracking_lin_vel",
+          "tracking_ang_vel",
+          "alive",
+          "lin_vel_z",
+          "ang_vel_xy",
+          "base_height",
+          "torques",
+          "dof_acc",
+          "dof_vel",
+          "action_rate",
+          "dof_pos_limits",
+          "collision",
+          "dynamics_balance",
+          "orientation",
+          "pitch",
+          "contact",
+          "hip_pos",
+          "forward_progress"
+        ],
+        "stance": [
+          "stance_no_slip",
+          "adv_stance_load"
+        ],
+        "swing": [
+          "swing_clearance",
+          "swing_smooth",
+          "adv_swing_load",
+          "swing_step_progress"
+        ]
+      },
+      "max_contact_force": 100.0,
+      "only_positive_rewards": false,
+      "scales": {
+        "action_rate": -0.01,
+        "adv_stance_load": 1.0,
+        "adv_swing_load": -1.0,
+        "alive": 0.15,
+        "ang_vel_xy": -0.05,
+        "base_height": -10.0,
+        "collision": -1.0,
+        "contact": 0.18,
+        "dof_acc": -2.5e-07,
+        "dof_pos_limits": -10.0,
+        "dof_vel": -0.001,
+        "dynamics_balance": -1.0,
+        "feet_air_time": 0.0,
+        "feet_stumble": -0.0,
+        "forward_progress": 0.25,
+        "gait_contact": -0.5,
+        "hip_pos": -1.0,
+        "lin_vel_z": -2.0,
+        "orientation": -1.0,
+        "pitch": -2.0,
+        "stance_no_slip": -0.2,
+        "stand_still": -0.0,
+        "swing_clearance": -20.0,
+        "swing_smooth": -0.05,
+        "swing_step_progress": 0.1,
+        "termination": -0.0,
+        "torques": -0.0002,
+        "tracking_ang_vel": 0.5,
+        "tracking_lin_vel": 1.0
+      },
+      "soft_dof_pos_limit": 0.9,
+      "soft_dof_vel_limit": 1.0,
+      "soft_torque_limit": 1.0,
+      "stance_phase_threshold": 0.55,
+      "swing_height_target": 0.08,
+      "tracking_sigma": 0.25
+    },
+    "rewards_mappo": {
+      "adv_q_scale": 0.0015,
+      "alpha1": 0.3,
+      "enable_q_reward": true,
+      "enable_role_reward": true,
+      "enable_zero_sum_reward": true,
+      "kappa": 0.2,
+      "lambda_c": 1.0,
+      "normalize_scores": true,
+      "one_sided_zero_sum": false,
+      "q_clip": 0.03,
+      "q_pose_scale": 0.02,
+      "q_prog_scale": 0.02,
+      "q_stance_coef": 1.0,
+      "q_swing_coef": -1.0,
+      "reward_allocation_group": "proposed_zero_sum",
+      "rms_decay": 0.999,
+      "sigma_omega": 0.5,
+      "sigma_rp": 0.2,
+      "sigma_z": 0.05,
+      "v_max": 1.0,
+      "w_pose_angvel": 0.0,
+      "w_pose_height": 1.0,
+      "w_pose_orientation": 1.0,
+      "zero_sum_ramp_end_iter": 140,
+      "zero_sum_warmup_iter": 80
+    },
+    "seed": 201,
+    "sim": {
+      "dt": 0.005,
+      "gravity": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "physx": {
+        "bounce_threshold_velocity": 0.5,
+        "contact_collection": 2,
+        "contact_offset": 0.01,
+        "default_buffer_size_multiplier": 5,
+        "max_depenetration_velocity": 1.0,
+        "max_gpu_contact_pairs": 8388608,
+        "num_position_iterations": 4,
+        "num_threads": 10,
+        "num_velocity_iterations": 0,
+        "rest_offset": 0.0,
+        "solver_type": 1
+      },
+      "substeps": 1,
+      "up_axis": 1
+    },
+    "terrain": {
+      "border_size": 25,
+      "curriculum": true,
+      "dynamic_friction": 1.0,
+      "horizontal_scale": 0.1,
+      "max_init_terrain_level": 5,
+      "measure_heights": true,
+      "measured_points_x": [
+        -0.8,
+        -0.7,
+        -0.6,
+        -0.5,
+        -0.4,
+        -0.3,
+        -0.2,
+        -0.1,
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8
+      ],
+      "measured_points_y": [
+        -0.5,
+        -0.4,
+        -0.3,
+        -0.2,
+        -0.1,
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5
+      ],
+      "mesh_type": "plane",
+      "num_cols": 20,
+      "num_rows": 10,
+      "restitution": 0.0,
+      "selected": false,
+      "slope_treshold": 0.75,
+      "static_friction": 1.0,
+      "terrain_kwargs": null,
+      "terrain_length": 8.0,
+      "terrain_proportions": [
+        0.1,
+        0.1,
+        0.35,
+        0.25,
+        0.2
+      ],
+      "terrain_width": 8.0,
+      "vertical_scale": 0.005
+    },
+    "viewer": {
+      "lookat": [
+        11.0,
+        5,
+        3.0
+      ],
+      "pos": [
+        10,
+        0,
+        6
+      ],
+      "ref_env": 0
+    }
+  },
+  "training": {
+    "algorithm": {
+      "clip_param": 0.2,
+      "critic_target": "role",
+      "desired_kl": 0.01,
+      "entropy_coef": 0.01,
+      "gamma": 0.99,
+      "lam": 0.95,
+      "learning_rate": 0.001,
+      "max_grad_norm": 1.0,
+      "num_learning_epochs": 5,
+      "num_mini_batches": 4,
+      "schedule": "adaptive",
+      "use_clipped_value_loss": true,
+      "value_loss_coef": 1.0,
+      "controller_mode": "analytic_kl_v1"
+    },
+    "init_member_classes": {},
+    "policy": {
+      "activation": "elu",
+      "actor_hidden_dims": [
+        512,
+        256,
+        128
+      ],
+      "critic_hidden_dims": [
+        512,
+        256,
+        128
+      ],
+      "init_noise_std": 1.0
+    },
+    "runner": {
+      "algorithm_class_name": "MAPPO",
+      "checkpoint": -1,
+      "experiment_name": "unified_retrain",
+      "final_metric_window": 300,
+      "load_run": -1,
+      "max_iterations": 3000,
+      "num_steps_per_env": 24,
+      "plot_interval": 10,
+      "policy_class_name": "MultiAgentActorCritic",
+      "resume": false,
+      "resume_path": null,
+      "run_name": "proposed_zero_sum_seed_201",
+      "save_interval": 500,
+      "zero_sum_compare_dir": "/data/xiuze_xia/jingwen/method_v2_runs/P0_default/seed_201/comparison"
+    },
+    "runner_class_name": "MAPPOOnPolicyRunner",
+    "seed": 201
+  }
+}
