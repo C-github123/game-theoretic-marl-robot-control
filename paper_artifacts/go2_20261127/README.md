@@ -1,7 +1,7 @@
 # Go2 reward-allocation experiments, November 2026
 
 This folder holds the code, plans, per-seed results and analysis scripts of the experiments run between
-2026-11-13 and 2026-11-28. They are the basis of the paper and supersede the three-seed comparison in
+2026-11-13 and 2026-11-29. They are the basis of the paper and supersede the three-seed comparison in
 `../go2_20260915/`.
 
 ## What changed relative to `go2_20260915`
@@ -87,8 +87,8 @@ zero-sum. The full rewards are not.
 - `analysis/`: `per_seed_results.csv` (one row per trained policy and test condition), `alt_metrics_per_seed.csv`
   (falls per robot-minute, environments with a fall, time to first fall, computed from the per-episode records by
   `aggregate_alt_metrics.py`), `gen_tables.py`, `gen_metric_sensitivity.py`, `gen_sign_structure.py`,
-  `make_figures.py`, `stats_local.py`, and `verify_claims.py` with `verify_metric_sensitivity.py` and
-  `verify_sign_structure.py`, which recompute every number quoted in the paper, including the permutation p values.
+  `make_figures.py`, `stats_local.py`, and `verify_claims.py` with `verify_metric_sensitivity.py`,
+  `verify_sign_structure.py` and `verify_single_policy.py`, which recompute every number quoted in the paper, including the permutation p values.
   `verify_claims.py` needs the manuscript source, which is not in this repository while the paper is under review.
 - `figs/`: the four result figures.
 - `SHA256SUMS`: digests of the files in this folder.
@@ -97,7 +97,7 @@ In the data and the scripts, `V3_wide_angvel_kappa` is the proposed method, `P0_
 are the same allocation with the default signal parameters, and `C0_cooperative` and `cooperative` are the
 cooperative baseline. `E8_same_sign`, `E8_reversed`, `E8_one_sided` and `E8_swing_only` are the same-sign, reversed,
 stance-only and swing-only allocations with the selected signal parameters. `one_sided` in the benchmark is the
-stance-only allocation with the default parameters.
+stance-only allocation with the default parameters. `E9_single_matched` is the matched single policy.
 
 ## Analysis plans
 
@@ -111,14 +111,25 @@ registry before the runs.
 | H1-H3 | `experiment_control/method_v2/STAGE2_PREREGISTRATION.md` | `6e96e8e8...eb950` |
 | H4-H5 and exploratory analyses | `experiment_control/paper_v3/PAPER_V3_PREREGISTRATION.md` | `0393f1c4...cc83f` |
 | H6-H9 (E8, sign structure) | `experiment_control/paper_v3/PAPER_V3_E8_PREREGISTRATION.md` | `95374f96...20e4c` |
-| H10 (E9, running) | `experiment_control/paper_v3/PAPER_V3_E9_PREREGISTRATION.md` | `286693cd...99d59` |
+| H10 (E9, matched single policy) | `experiment_control/paper_v3/PAPER_V3_E9_PREREGISTRATION.md` | `286693cd...99d59` |
 
-## E9: single policy matched in objective, budget and parameter count (in progress)
+## E9: single policy matched in objective, budget and parameter count (H10)
 
-E9 trains one policy with the mean of the two role rewards, the same training budget and as many actor parameters as
-the two role actors together, with 20 seeds, and compares it with the proposed method on low-friction ground (H10).
-Its plan was locked on 2026-11-28 before any E9 run started and is published here before the results exist. No E9
-outcome is in this folder.
+One policy outputs all 12 joint commands and is trained on the mean of the two base rewards,
+`R_D + 0.5 (C_stance + C_swing)`, with the same budget and an actor of 389,682 parameters against 387,864 for the two
+role actors together (hidden layers 744, 372, 186). Seeds 201-220. The plan was locked on 2026-11-28 before any E9
+run started.
+
+| Low friction, falls per 100 episodes | Mean +/- SD | Proposed minus row [95% CI] | p |
+| --- | ---: | --- | ---: |
+| Proposed (two policies, auxiliary signal) | 4.4 +/- 7.1 | | |
+| Matched single policy, H10 | 12.6 +/- 14.0 | -8.2 [-15.4, -1.0] | 0.025 |
+| Cooperative two-policy baseline | 23.2 +/- 12.6 | -18.8 [-25.4, -12.2] | 3.0e-6 |
+
+H10 is supported, with a smaller effect than H1. The matched single policy also fell less often than the cooperative
+two-policy baseline (p = 0.017, secondary), so the role decomposition alone costs robustness on low friction and the
+auxiliary signal on the stance reward more than recovers it. Under 1.5x pushes there is no difference (p = 0.56).
+The single policy did not receive the auxiliary signal. Report: `experiment_control/paper_v3/PAPER_V3_E9_REPORT.md`.
 
 ## Regenerating tables and figures
 
@@ -147,4 +158,4 @@ account name on the shared server was replaced by `<another account>`.
 符号结构实验（E8）的结果：把辅助信号只给支撑腿策略 (2, 0) 或同号给两个策略 (1, 1)，跌倒率与本文方法相当（3.4、5.0 对 4.4）。
 只给摆动腿策略 (0, -2) 或反号 (-1, 1) 则没有改善（31.5、23.1）。
 因此这一改善并不是零和形式特有的，起作用的是支撑腿策略的系数为正。
-单策略匹配基线（E9）的计划已锁定并随本目录公开，结果尚未产生。
+单策略匹配基线（E9）：目标、训练预算和参数量都对齐的单个策略，低摩擦跌倒率 12.6，本文方法 4.4（p = 0.025），优势比对合作基线小；它比合作的双策略基线（23.2）跌得少。

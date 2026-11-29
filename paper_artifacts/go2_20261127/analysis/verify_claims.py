@@ -352,4 +352,5 @@ for s in ("from 23.2 to 4.4 per 100 episodes", "$p=3\\times10^{-6}$, Hedges' $g=
     in_tex(s)
 exec((HERE / "verify_metric_sensitivity.py").read_text(encoding="utf-8"))
 exec((HERE / "verify_sign_structure.py").read_text(encoding="utf-8"))
+exec((HERE / "verify_single_policy.py").read_text(encoding="utf-8"))
 print("\nALL %d CHECKS PASSED" % n_ok)

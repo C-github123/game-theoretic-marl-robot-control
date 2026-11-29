@@ -116,7 +116,9 @@ H = [("H1", "Low friction", "Cooperative", ("stage2", C0), "low_friction", 2.999
      ("H2", "Push $1.5\\times$", "Cooperative", ("stage2", C0), "push_x1.5", 0.56930243, 0.569302, "No"),
      ("H3", "Low friction", "Default configuration", ("stage2", P0), "low_friction", 4.8999951e-05, 9.79999e-05, "Yes"),
      ("H4", "Low friction", "Coop.\\ + posture $1\\times$", ("E2", "C0_pose_1x"), "low_friction", 6e-06, None, "Yes"),
-     ("H5", "Push $1.5\\times$", "Coop.\\ + posture $1\\times$", ("E2", "C0_pose_1x"), "push_x1.5", 0.371, None, "No")]
+     ("H5", "Push $1.5\\times$", "Coop.\\ + posture $1\\times$", ("E2", "C0_pose_1x"), "push_x1.5", 0.371, None, "No"),
+     # H10: p from PAPER_V3_E9_REPORT.md / paper_v3_e9_analysis.json
+     ("H10", "Low friction", "Matched single policy", ("E9", "E9_single_matched"), "low_friction", 0.02469197530802469, None, "Yes")]
 body = []
 for h, cond, comp, (exp, group), key, p, ph, sup in H:
     a, b = col("stage2", V3, key), col(exp, group, key)
@@ -128,7 +130,7 @@ for h, cond, comp, (exp, group), key, p, ph, sup in H:
 write("tab_hypotheses", """
 \\begin{table}[pos=!htbp]
 %s
-\\caption{Pre-specified tests on falls per 100 episodes. The two low-friction comparisons with cooperative training (H1, H4) and the comparison with the default configuration (H3) are supported; the two push comparisons (H2, H5) are not. $\\Delta$ is the proposed method's mean minus the comparator's mean, so negative values favor the proposed method.}
+\\caption{Pre-specified tests on falls per 100 episodes. The low-friction comparisons with cooperative training (H1, H4), with the default configuration (H3), and with a single policy matched in objective, budget, and parameter count (H10) are supported. The two push comparisons (H2, H5) are not. H6--H9 are reported in Table~\\ref{tab:sign_structure}. $\\Delta$ is the proposed method's mean minus the comparator's mean, so negative values favor the proposed method.}
 \\label{tab:hypotheses}
 \\begin{tabular}{@{}lllcrcrccc@{}}
 \\toprule
@@ -137,7 +139,7 @@ write("tab_hypotheses", """
 \\bottomrule\\end{tabular}
 %s
 \\end{table}
-""" % (HEAD % 3, "\n".join(body), NOTE % "$n$: proposed/comparator training seeds. Two-sided permutation tests with $10^6$ label permutations; Welch 95\\% confidence intervals; $g$ is Hedges' $g$. H1 and H4 are primary and unadjusted; H2 and H3 form a Holm family of size two; H5 is secondary and unadjusted. H4 and H5 were specified after the outcome of H1--H3 was known and before the control policies were trained."))
+""" % (HEAD % 3, "\n".join(body), NOTE % "$n$: proposed/comparator training seeds. Two-sided permutation tests with $10^6$ label permutations; Welch 95\\% confidence intervals; $g$ is Hedges' $g$. H1 and H4 are primary and unadjusted; H2 and H3 form a Holm family of size two; H5 is secondary and unadjusted. H4 and H5 were specified after the outcome of H1--H3 was known and before the control policies were trained. H10 is a single unadjusted test, specified after the outcomes of H1--H9 were known and before the single policies were trained."))
 
 # ---------------------------------------------------------------- friction sweep (Holm p from PAPER_V3_E3_REPORT.md)
 E3P = {0.15: (1.2e-05, 8.4e-05), 0.20: (1.2e-05, 6.4e-05), 0.25: (2e-05, 5.4e-05), 0.40: (0.0241, 0.128),
